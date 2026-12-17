@@ -1,1 +1,111 @@
-# se122-chemstudio--team03
+# 🧪 ChemStudio – Hệ thống hỗ trợ giảng dạy và học tập môn Hóa học
+
+Bài tập lớn **BTL-05 · CSE122 – Phát triển ứng dụng Web cơ bản** · Nhóm 03
+
+ChemStudio giúp giảng viên dựng học liệu Hóa học trực quan (mô hình phân tử, mô phỏng phản ứng, cân bằng phương trình) và giúp sinh viên học dễ hiểu, sinh động. Sản phẩm là **website frontend nhiều trang, nhiều vai trò**, dữ liệu qua **mock API (JSON Server)**.
+
+## Thành viên & phân công
+
+| Mã | Thành viên | Phụ trách | Trách nhiệm chéo |
+|---|---|---|---|
+| SV1 | Lã Anhduy | Khách + Sinh viên (8 màn hình) | Giao diện dùng chung, responsive |
+| SV2 | Đúc Phạm Minh | Giảng viên (4 màn hình) | JavaScript, dữ liệu, mock API; review PR |
+| SV3 | Nguyễn Đức An | Quản trị viên (3 màn hình) + bố cục, điều hướng, xác thực | Nhất quán toàn dự án, kiểm thử, phát hành |
+
+Chi tiết: [docs/team-assignment.md](docs/team-assignment.md) · Bảng kiểm kê màn hình: [docs/screen-list.md](docs/screen-list.md)
+
+## Liên kết
+
+- Bảng công việc Trello: https://trello.com/b/ihLLrFIX
+- Figma: xem [design/figma-link.txt](design/figma-link.txt)
+- Bản demo (GitHub Pages): _cập nhật khi phát hành_
+
+## Cấu trúc thư mục
+
+```
+se122-chemstudio--team03/
+├── README.md
+├── index.html            # Trang chủ (SV1 – TASK-11)
+├── db.json               # Dữ liệu mock API (JSON Server)
+├── package.json          # Script chạy mock API
+├── docs/                 # project-proposal, screen-list, team-assignment, ai-usage-report
+├── design/               # figma-link.txt, mockups/
+├── pages/                # Các trang HTML còn lại
+├── assets/               # images/, icons/, data/
+├── css/                  # style.css, responsive.css
+└── js/                   # main.js, api.js, modules/
+```
+
+## Chạy dự án
+
+Yêu cầu: [Node.js](https://nodejs.org) 18+ và VS Code (extension **Live Server**).
+
+```bash
+npm install        # cài json-server (chỉ cần lần đầu)
+npm run api        # chạy mock API tại http://localhost:3000
+```
+
+Sau đó mở `index.html` bằng Live Server.
+
+## Quy tắc làm việc với Git
+
+### Nhánh
+
+| Nhánh | Mục đích |
+|---|---|
+| `main` | Bản ổn định để nộp / phát hành. **Không commit trực tiếp.** |
+| `dev` | Nơi gộp code của cả nhóm để chạy thử. **Không commit trực tiếp.** |
+| `feature/<tên>` | Mỗi task một nhánh, tạo từ `dev`. Tên nhánh lấy theo ô "Nhánh" trên thẻ Trello. Ví dụ: `feature/lesson-editor` |
+
+Các tiền tố nhánh khác: `fix/` (sửa lỗi), `docs/` (tài liệu), `design/` (mockup), `chore/` (cấu hình), `release/` (phát hành).
+
+### Quy trình cho mỗi task
+
+```
+task → branch → code → commit → push → PR → review → merge dev → test → merge main
+```
+
+1. **Task:** nhận thẻ trên Trello, kéo sang **ĐANG LÀM**.
+2. **Branch:** tạo nhánh từ `dev` mới nhất:
+   ```bash
+   git checkout dev
+   git pull
+   git checkout -b feature/lesson-editor
+   ```
+3. **Commit:** commit từng phần nhỏ, có ý nghĩa (xem quy tắc bên dưới).
+4. **Push + PR:**
+   ```bash
+   git push -u origin feature/lesson-editor
+   ```
+   Mở Pull Request **vào `dev`** trên GitHub, điền mẫu PR, dán link PR vào thẻ Trello và kéo thẻ sang **CHỜ DUYỆT**.
+5. **Review:** SV2 review PR của SV1 và SV3; SV3 review PR của SV2. Người review chạy thử trước khi duyệt.
+6. **Merge dev:** duyệt xong thì merge vào `dev`, xóa nhánh feature, kéo thẻ sang **HOÀN THÀNH**.
+7. **Merge main:** khi `dev` đã đủ chức năng và qua kiểm thử (TASK-29), mở PR `dev → main`.
+
+Trước khi mở PR, cập nhật nhánh với `dev` để tránh xung đột:
+
+```bash
+git checkout dev
+git pull
+git checkout feature/lesson-editor
+git merge dev
+```
+
+### Quy tắc commit (Conventional Commit)
+
+Cú pháp: `<loại>: <mô tả ngắn, viết thường, nói rõ làm gì>`
+
+| Loại | Dùng khi | Ví dụ |
+|---|---|---|
+| `feat` | Thêm chức năng mới | `feat: thêm form tạo bài giảng trong lesson-editor` |
+| `fix` | Sửa lỗi | `fix: sửa lỗi không lưu hệ số khi cân bằng phương trình` |
+| `style` | Chỉ sửa giao diện / CSS | `style: chỉnh khoảng cách card trên mobile` |
+| `refactor` | Viết lại code, không đổi chức năng | `refactor: tách hàm vẽ phân tử ra molecule.js` |
+| `docs` | Sửa tài liệu | `docs: cập nhật bảng kiểm kê màn hình` |
+| `chore` | Cấu hình, công cụ | `chore: thêm script chạy json-server` |
+
+**Không chấp nhận:** `update`, `done`, `final`, `fix code`, `abc`… và không spam nhiều commit vô nghĩa liên tiếp.
+
+## Khai báo sử dụng AI
+
+Mỗi thành viên ghi lại việc dùng AI trong [docs/ai-usage-report.md](docs/ai-usage-report.md).

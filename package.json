@@ -1,0 +1,12 @@
+{
+  "name": "se122-chemstudio-team03",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ChemStudio – Hệ thống hỗ trợ giảng dạy và học tập môn Hóa học (BTL-05 CSE122)",
+  "scripts": {
+    "api": "json-server --watch db.json --port 3000"
+  },
+  "devDependencies": {
+    "json-server": "0.17.4"
+  }
+}
