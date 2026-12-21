@@ -3,6 +3,7 @@
 - **Phụ trách:** SV1 – Lã Anhduy
 - **Nhánh:** `design/sv1-mockups`
 - **Link Figma:** https://www.figma.com/design/VnnNO4kCYEaryOn7X02Eap
+- **Đồng bộ Design System (TASK-03):** Đã đồng bộ bảng màu (`--color-primary: #2563eb`, `--color-success: #16a34a`, `--color-warning: #f59e0b`, `--color-danger: #dc2626`, `--color-bg: #f8fafc`, `--color-surface: #ffffff`, `--color-text: #1e293b`, `--color-muted: #64748b`, `--color-border: #e2e8f0`), spacing (`4/8/12/16/24/32px`) và radius (`6/10/16px`) theo `css/style.css` và `docs/design-system.md`.
 
 ## Danh sách 8 màn hình (Desktop `1440×900` + Mobile `375×812`)
 
@@ -17,6 +18,6 @@
 
 ## Trạng thái UI đã bao phủ
 
-- Đang tải (Loading)
-- Rỗng (Empty)
-- Lỗi (Error)
+- Đang tải (`.loading`)
+- Rỗng (`.empty-state`)
+- Lỗi (`.error-message`)
