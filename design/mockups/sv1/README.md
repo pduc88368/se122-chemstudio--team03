@@ -1,5 +1,11 @@
 # TASK-04 · Mockup Figma – 8 màn hình Khách + Sinh viên (SV1)
 
+[**Mở bản thiết kế bổ sung (SVG)**](./task-04.svg) · [Trello TASK-04](https://trello.com/c/aYJO9GGI) · [PR #5](https://github.com/pduc88368/se122-chemstudio--team03/pull/5)
+
+Mỗi hàng trong SVG trình bày một màn hình theo thứ tự từ trái sang phải gồm wireframe, desktop và mobile. Cuối bản vẽ có ba trạng thái dùng chung. Dữ liệu khóa học, điểm và thời gian làm bài là ví dụ minh họa.
+
+Trên mobile, menu thu gọn thay thanh điều hướng. Nội dung chính đứng trước phần hỗ trợ (đề cương, thông tin nguyên tử, lời giải hoặc lịch sử). Nút chính rộng toàn vùng nội dung. Khi không có kết quả, người học có thể xóa bộ lọc. Khi mất kết nối, người học có thể thử lại.
+
 - **Phụ trách:** SV1 – Lã Anhduy
 - **Nhánh:** `design/sv1-mockups`
 - **Link Figma:** https://www.figma.com/design/VnnNO4kCYEaryOn7X02Eap
