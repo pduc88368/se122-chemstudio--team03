@@ -11,6 +11,12 @@ Bộ thiết kế của SV2 gồm bốn màn hình S09–S12. S11 có hai bố c
 | S11 · Quản lý bài và chấm điểm | [Tạo đề](preview/S11-create.png) · [Chấm bài](preview/S11.png) | [Tạo đề](preview/S11-create-mobile.png) · [Chấm bài](preview/S11-mobile.png) |
 | S12 · Thống kê lớp học | [Xem chi tiết](preview/S12.png) | [Xem tổng quan](preview/S12-mobile.png) |
 
+## Giao diện theo TASK-03
+
+Mỗi chế độ sáng và tối gồm 5 khung máy tính, 5 khung điện thoại và 1 bảng trạng thái. Trong prototype, chọn **Chế độ tối** hoặc **Chế độ sáng** để đổi giao diện. [Xem ảnh S10 nền tối](preview/S10-dark.png).
+
+Mockup tham chiếu [CSS của SV3 tại d49adc7](https://github.com/pduc88368/se122-chemstudio--team03/blob/d49adc7/style.css) với khung nội dung máy tính rộng 1200 px, phông Inter, nút chính xanh lam, bảng màu nguyên tố và nhãn trạng thái. Bản tối dùng chữ sáng hơn cho các nhãn để dễ đọc. Thanh điều khiển HTML nạp `css/style.css` của dự án và có kiểu dự phòng. Các khung là ảnh xuất sẵn nên cần xuất lại khi thiết kế thay đổi.
+
 ## Xem và chỉnh sửa
 
 - Trong Figma, dùng **Import** để mở tệp `ChemStudio-TASK-05.fig`. Các lớp chữ, khung và nút có thể chỉnh riêng. Mô hình phân tử và biểu tượng dùng ảnh. File được xuất bằng OpenPencil và chưa được mở thử trong Figma.
