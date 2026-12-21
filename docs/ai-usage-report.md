@@ -8,6 +8,7 @@ Mỗi thành viên ghi lại theo mẫu dưới đây cho từng lần dùng AI 
 | SV2 – Đúc Phạm Minh | | | | | | | | |
 | SV3 – Nguyễn Đức An | | | | | | | | |
 | Cả nhóm | TASK-01 | Claude Code | Khởi tạo repo, cấu trúc thư mục, README quy tắc Git | Cấu trúc thư mục, README, mẫu PR, các file docs khởi tạo | | | | |
+| Cả nhóm | TASK-02 | Claude Code | Lập bảng kiểm kê màn hình, sơ đồ trang, luồng người dùng từ đề bài | screen-list.md, sitemap.md, user-flows.md (sơ đồ Mermaid) | | | | |
 
 ## Tính năng mock và thật
 

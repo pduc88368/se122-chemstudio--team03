@@ -12,7 +12,7 @@ ChemStudio giúp giảng viên dựng học liệu Hóa học trực quan (mô h
 | SV2 | Đúc Phạm Minh | Giảng viên (4 màn hình) | JavaScript, dữ liệu, mock API; review PR |
 | SV3 | Nguyễn Đức An | Quản trị viên (3 màn hình) + bố cục, điều hướng, xác thực | Nhất quán toàn dự án, kiểm thử, phát hành |
 
-Chi tiết: [docs/team-assignment.md](docs/team-assignment.md) · Bảng kiểm kê màn hình: [docs/screen-list.md](docs/screen-list.md)
+Chi tiết: [docs/team-assignment.md](docs/team-assignment.md) · Bảng kiểm kê màn hình: [docs/screen-list.md](docs/screen-list.md) · Sơ đồ trang: [docs/sitemap.md](docs/sitemap.md) · Luồng người dùng: [docs/user-flows.md](docs/user-flows.md)
 
 ## Liên kết
 
@@ -28,7 +28,7 @@ se122-chemstudio--team03/
 ├── index.html            # Trang chủ (SV1 – TASK-11)
 ├── db.json               # Dữ liệu mock API (JSON Server)
 ├── package.json          # Script chạy mock API
-├── docs/                 # project-proposal, screen-list, team-assignment, ai-usage-report
+├── docs/                 # project-proposal, screen-list, sitemap, user-flows, team-assignment, ai-usage-report
 ├── design/               # figma-link.txt, mockups/
 ├── pages/                # Các trang HTML còn lại
 ├── assets/               # images/, icons/, data/
