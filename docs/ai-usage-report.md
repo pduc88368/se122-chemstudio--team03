@@ -9,6 +9,7 @@ Mỗi thành viên ghi lại theo mẫu dưới đây cho từng lần dùng AI 
 | SV3 – Nguyễn Đức An | | | | | | | | |
 | Cả nhóm | TASK-01 | Claude Code | Khởi tạo repo, cấu trúc thư mục, README quy tắc Git | Cấu trúc thư mục, README, mẫu PR, các file docs khởi tạo | | | | |
 | Cả nhóm | TASK-02 | Claude Code | Lập bảng kiểm kê màn hình, sơ đồ trang, luồng người dùng từ đề bài | screen-list.md, sitemap.md, user-flows.md (sơ đồ Mermaid) | | | | |
+| SV2 | TASK-02 | OpenAI Codex | Bổ sung các điểm thiếu của Task 2 | Quyền xem trước, điều hướng, trạng thái lỗi, đăng ký khóa và tiến độ học tập | | | Đối chiếu bảng màn hình, sơ đồ trang, luồng và db.json | |
 
 ## Tính năng mock và thật
 

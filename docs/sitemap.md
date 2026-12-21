@@ -50,19 +50,30 @@ flowchart TB
     E404["S23 404"]
 
     HOME --> COURSES & LIB & LOGIN & REG
-    LOGIN --> FORGOT
+    COURSES --> LOGIN & REG & LESSON
+    LIB --> LOGIN & LESSON
+    REG --> LOGIN
+    LOGIN <--> FORGOT
     LOGIN --> REG
     LOGIN -- "vai trò SV" --> LESSON
     LOGIN -- "vai trò GV" --> LEDIT
     LOGIN -- "vai trò Admin" --> DASH
 
     LESSON --> BAL & PRAC & PROG
-    PROG --> EXAM
+    LESSON --> COURSES
+    BAL --> PRAC
+    PRAC --> PROG
+    PROG --> LESSON
+    PROG <--> EXAM
 
     LEDIT <--> MEDIT
-    ASSIGN --> STATS
+    LEDIT <-->|Menu giảng viên| ASSIGN
+    ASSIGN <--> STATS
 
-    DASH --> USERS & TOPICS
+    DASH <--> USERS
+    DASH <--> TOPICS
+    PROFILE <--> SETTINGS
+    E404 --> HOME
 ```
 
 - Trang chính sau khi đăng nhập: Sinh viên → **S04 Học bài**, Giảng viên → **S09 Soạn bài giảng**, Quản trị viên → **S15 Bảng điều khiển**.
@@ -93,5 +104,7 @@ Menu "Tài khoản": Hồ sơ · Cài đặt · Đăng xuất.
 | S13 → S15 (trang Quản trị) | ❌ | ❌ | ❌ | ✅ |
 | S20 Hồ sơ, S21 Cài đặt, S22 Thông báo | ❌ | ✅ | ✅ | ✅ |
 | S19 403, S23 404 | ✅ | ✅ | ✅ | ✅ |
+
+**Xem trước bài giảng.** Giảng viên xem bản nháp ngay trong S09 bằng phần hiển thị nội dung dùng chung với S04. Đóng bản xem trước để tiếp tục soạn bài. Giảng viên truy cập trực tiếp S04 vẫn chuyển đến S19. Xem trước không ghi tiến độ học tập.
 
 Ma trận này là đầu vào cho TASK-26 (xác thực & phân quyền).
