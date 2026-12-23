@@ -4,7 +4,7 @@ Mỗi thành viên ghi lại theo mẫu dưới đây cho từng lần dùng AI 
 
 | Thành viên | Task | Công cụ | Prompt chính | Phần AI sinh | Phần tự chỉnh sửa | Lỗi gặp phải | Cách kiểm chứng | Điều học được |
 |---|---|---|---|---|---|---|---|---|
-| SV1 – Lã Anhduy | | | | | | | | |
+| SV1 – Lã Anhduy | TASK-11 | ChatGPT Codex | Làm tiếp task sau TASK-04 theo Trello | HTML, CSS, JS, JSON, kiểm thử và tài liệu trang chủ | Chưa ghi nhận | Chưa có dữ liệu khóa học và trang đăng ký trên dev | Edge 320–1440 px, lọc, câu hỏi, biểu mẫu, lỗi và tải lại | |
 | SV2 – Đúc Phạm Minh | | | | | | | | |
 | SV3 – Nguyễn Đức An | | | | | | | | |
 | Cả nhóm | TASK-01 | Claude Code | Khởi tạo repo, cấu trúc thư mục, README quy tắc Git | Cấu trúc thư mục, README, mẫu PR, các file docs khởi tạo | | | | |
