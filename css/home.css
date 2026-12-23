@@ -1,0 +1,418 @@
+.home {
+  --ink: #102449;
+  --soft: #475e7b;
+  background: #fbfcff;
+  color: var(--ink);
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.55;
+}
+.home :is(a, button) {
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+.home button:not(.btn) {
+  border: 0;
+  background: none;
+  color: inherit;
+}
+.home a:not(.btn) {
+  color: inherit;
+}
+.home :focus-visible {
+  outline: 3px solid #1451bf;
+  outline-offset: 3px;
+}
+.home .btn {
+  gap: 14px;
+  min-height: 46px;
+  padding: 10px 22px;
+  transition: box-shadow 0.2s;
+}
+.home .btn:hover {
+  box-shadow: 0 5px 16px #2563eb33;
+}
+.home .skip {
+  position: absolute;
+  top: -6rem;
+  background: white;
+  padding: 1rem;
+  z-index: 4;
+}
+.home .skip:focus {
+  top: 0;
+}
+.wrap {
+  width: min(1180px, 91%);
+  margin: auto;
+}
+.home header {
+  background: white;
+  border-bottom: 1px solid var(--color-border);
+}
+.top,
+.brand,
+nav,
+.actions,
+.section-head,
+footer .wrap,
+.switch,
+#search label {
+  display: flex;
+  align-items: center;
+}
+.top {
+  min-height: 78px;
+  gap: 24px;
+  position: relative;
+}
+.home .brand {
+  font-size: 24px;
+  letter-spacing: -1px;
+  font-weight: 750;
+}
+.brand span,
+.brand svg,
+.intro span,
+.home nav a[aria-current],
+.home nav :is(a, button):hover,
+small {
+  color: var(--color-primary);
+}
+.brand svg {
+  margin-right: 10px;
+}
+.home nav {
+  margin: auto;
+  gap: clamp(18px, 3vw, 44px);
+  color: var(--soft);
+}
+.home nav > * {
+  padding: 12px 0;
+}
+.home nav a[aria-current] {
+  border-bottom: 2px solid;
+}
+#menu {
+  display: none;
+}
+.hero {
+  margin: 32px auto 44px;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  background:
+    radial-gradient(ellipse at 82% 60%, #c8ddff, transparent 58%),
+    linear-gradient(120deg, #f1f7ff, #e2eeff);
+  border: 1px solid #dceafe;
+  border-radius: 26px;
+  overflow: hidden;
+  align-items: center;
+}
+.intro {
+  padding: clamp(32px, 4vw, 60px) 0 clamp(32px, 4vw, 60px) 9%;
+}
+.eyebrow,
+small {
+  color: #1d55bc;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+.eyebrow i {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2563eb;
+  margin: 0 8px 2px 3px;
+  box-shadow: 0 0 0 5px #dbeafe;
+}
+.home h1 {
+  font-size: clamp(36px, 4.3vw, 57px);
+  line-height: 1.14;
+  letter-spacing: -0.045em;
+  margin: 19px 0;
+}
+.home p {
+  color: var(--soft);
+  margin: 12px 0 22px;
+}
+.intro p {
+  max-width: 455px;
+  font-size: 18px;
+}
+.actions {
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+.intro .btn span {
+  color: white;
+  font-size: 22px;
+  line-height: 1;
+}
+.home .secondary {
+  background: white;
+  color: #174dc0;
+  border: 1px solid #bed3f8;
+}
+.home .secondary:hover {
+  background: #f8fbff;
+}
+.home figure {
+  margin: 0;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  padding: 28px 5%;
+  background-image: radial-gradient(#81a7de55 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+.switch {
+  padding: 4px;
+  background: #ffffffa8;
+  border-radius: 30px;
+}
+.home .switch button {
+  border-radius: 24px;
+  min-width: 64px;
+  height: 40px;
+}
+.home .switch [aria-pressed="true"],
+.home fieldset [aria-pressed="true"] {
+  background: #205cda;
+  color: white;
+}
+#model {
+  width: 100%;
+  max-width: 470px;
+  display: block;
+}
+.home figcaption {
+  text-align: center;
+  color: #254470;
+  font-weight: 600;
+}
+.section-head,
+footer .wrap {
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.home h2 {
+  margin: 0;
+  font-size: clamp(25px, 2.4vw, 32px);
+  letter-spacing: -0.03em;
+  line-height: 1.25;
+}
+#search label {
+  background: white;
+  gap: 10px;
+  padding: 0 14px;
+  border-radius: 12px;
+  border: 1px solid #cdd9ea;
+  color: var(--soft);
+}
+#query {
+  border: 0;
+  background: transparent;
+  font: inherit;
+  min-height: 44px;
+  min-width: 0;
+  width: 100%;
+}
+#courses {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 22px;
+  margin: 22px 0 54px;
+}
+.home .card {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 6px 20px #132d5f08;
+}
+.cover {
+  position: relative;
+  height: 137px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--tint);
+  color: var(--tone);
+}
+.cover svg {
+  height: 100%;
+  width: 100%;
+}
+.cover b {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  background: #ffffffde;
+  font-size: 13px;
+  padding: 4px 10px;
+  border-radius: 9px;
+}
+.home article h3 {
+  font-size: 21px;
+  margin: 20px 22px 0;
+}
+.home article p {
+  margin: 8px 22px 16px;
+}
+.home article details {
+  margin: auto 22px 18px;
+}
+.home summary {
+  color: #1d4ed8;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 12px 0;
+}
+.home article ol {
+  padding-left: 22px;
+}
+.home footer {
+  border-top: 1px solid var(--color-border);
+  padding: 24px 0;
+  color: var(--soft);
+}
+.home dialog {
+  width: min(92%, 490px);
+  color: inherit;
+  border: 0;
+  padding: 32px;
+  border-radius: 22px;
+}
+.home dialog::backdrop {
+  background: #0b1c3e88;
+}
+.home .close {
+  float: right;
+  font-size: 26px;
+  line-height: 1;
+  width: 40px;
+  height: 40px;
+}
+.home dialog h2 {
+  margin-top: 14px;
+}
+.home fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+.home fieldset button:not(.btn) {
+  border: 1px solid #cdd9ea;
+  border-radius: 10px;
+  padding: 11px;
+  margin: 10px 6px 0 0;
+}
+.home fieldset button[aria-pressed="true"]:not(.btn) {
+  background: #205cda;
+  color: white;
+}
+#register label {
+  display: block;
+  font-weight: 600;
+}
+#register .form-control {
+  font: inherit;
+  margin: 6px 0 16px;
+}
+.home #status {
+  text-align: center;
+  padding: 24px;
+}
+#status button:not(.btn) {
+  color: #164dc4;
+  text-decoration: underline;
+  padding: 12px;
+}
+@media (max-width: 920px) {
+  .home nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    background: white;
+    width: 100%;
+    z-index: 2;
+    box-shadow: 0 12px 24px #10244918;
+    padding: 16px;
+  }
+  .home nav.open {
+    display: grid;
+    gap: 0;
+  }
+  .home nav > * {
+    text-align: left;
+  }
+  #menu {
+    display: block;
+    font-size: 22px;
+    width: 44px;
+    height: 44px;
+  }
+  .top {
+    gap: 6px;
+    min-height: 68px;
+  }
+  .top .btn {
+    margin-left: auto;
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+  .home .brand {
+    font-size: 20px;
+  }
+  .brand svg {
+    width: 28px;
+    margin-right: 5px;
+  }
+  .intro .btn {
+    padding: 10px 14px;
+  }
+}
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: 1fr;
+    margin: 18px auto 30px;
+    border-radius: 18px;
+  }
+  .intro {
+    padding: 28px 20px 12px;
+  }
+  .intro p {
+    font-size: 16px;
+    margin-bottom: 16px;
+  }
+  .home h1 {
+    font-size: clamp(27px, 7.7vw, 40px);
+  }
+  .actions {
+    margin-top: 18px;
+    gap: 8px;
+  }
+  .home figure {
+    padding: 18px 10px;
+  }
+  #model {
+    max-width: 340px;
+  }
+  #search {
+    width: 100%;
+  }
+  .home .actions .btn {
+    font-size: 14px;
+    flex: auto;
+    padding: 10px;
+    gap: 5px;
+  }
+  .home dialog {
+    padding: 24px;
+  }
+}
