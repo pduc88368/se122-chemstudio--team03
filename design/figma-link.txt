@@ -1,1 +1,6 @@
-Figma: (dán link Figma của nhóm vào đây)
+TASK-03 · ChemStudio · Hệ thống thiết kế
+https://www.figma.com/design/DhQTm7bmYsMsuelvJCQWWL/ChemStudio?node-id=2-116
+
+Bản dự phòng để nhập vào Figma · design/ChemStudio-TASK-03.fig
+Bảng mẫu SVG · design/task-03.svg
+Tài liệu · docs/design-system.md

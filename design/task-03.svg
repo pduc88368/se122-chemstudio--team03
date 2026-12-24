@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="960" viewBox="0 0 1320 960" font-family="Arial, sans-serif"><title>TASK-03     •     THƯ VIỆN GIAO DIỆN</title>
+<rect x="0" y="0" width="1320" height="960" rx="0" fill="#f8fafc" stroke="none"/>
+<text x="48" y="56" font-size="17" fill="#2563eb" font-weight="700" text-anchor="start">CHEMSTUDIO    /    TASK-03     •     THƯ VIỆN GIAO DIỆN</text>
+<text x="48" y="117" font-size="44" fill="#1e293b" font-weight="700" text-anchor="start">Hệ thống thiết kế</text>
+<text x="1272" y="112" font-size="20" fill="#475569" font-weight="400" text-anchor="end">Arial    /    14 · 16 · 20 px</text>
+<rect x="48" y="160" width="189" height="75" rx="12" fill="#2563eb" stroke="none"/>
+<text x="48" y="264" font-size="18" fill="#1e293b" font-weight="700" text-anchor="start">Chủ đạo</text>
+<text x="48" y="290" font-size="16" fill="#475569" font-weight="400" text-anchor="start">#2563eb</text>
+<rect x="255" y="160" width="189" height="75" rx="12" fill="#16a34a" stroke="none"/>
+<text x="255" y="264" font-size="18" fill="#1e293b" font-weight="700" text-anchor="start">Thành công</text>
+<text x="255" y="290" font-size="16" fill="#475569" font-weight="400" text-anchor="start">#16a34a</text>
+<rect x="462" y="160" width="189" height="75" rx="12" fill="#f59e0b" stroke="none"/>
+<text x="462" y="264" font-size="18" fill="#1e293b" font-weight="700" text-anchor="start">Cảnh báo</text>
+<text x="462" y="290" font-size="16" fill="#475569" font-weight="400" text-anchor="start">#f59e0b</text>
+<rect x="669" y="160" width="189" height="75" rx="12" fill="#dc2626" stroke="none"/>
+<text x="669" y="264" font-size="18" fill="#1e293b" font-weight="700" text-anchor="start">Lỗi</text>
+<text x="669" y="290" font-size="16" fill="#475569" font-weight="400" text-anchor="start">#dc2626</text>
+<rect x="876" y="160" width="189" height="75" rx="12" fill="#1e293b" stroke="none"/>
+<text x="876" y="264" font-size="18" fill="#1e293b" font-weight="700" text-anchor="start">Chữ</text>
+<text x="876" y="290" font-size="16" fill="#475569" font-weight="400" text-anchor="start">#1e293b</text>
+<rect x="1083" y="160" width="189" height="75" rx="12" fill="#e2e8f0" stroke="none"/>
+<text x="1083" y="264" font-size="18" fill="#1e293b" font-weight="700" text-anchor="start">Viền</text>
+<text x="1083" y="290" font-size="16" fill="#475569" font-weight="400" text-anchor="start">#e2e8f0</text>
+<rect x="48" y="330" width="570" height="257" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="76" y="377" font-size="23" fill="#1e293b" font-weight="700" text-anchor="start">Nguyên tố</text>
+<rect x="94" y="409" width="68" height="68" rx="34" fill="#ffffff" stroke="#64748b"/>
+<text x="128" y="451" font-size="24" fill="#1e293b" font-weight="700" text-anchor="middle">H</text>
+<text x="128" y="512" font-size="18" fill="#1e293b" font-weight="700" text-anchor="middle">Hiđro</text>
+<text x="128" y="542" font-size="16" fill="#475569" font-weight="400" text-anchor="middle">#ffffff</text>
+<rect x="228" y="409" width="68" height="68" rx="34" fill="#dc2626" stroke="#64748b"/>
+<text x="262" y="451" font-size="24" fill="#ffffff" font-weight="700" text-anchor="middle">O</text>
+<text x="262" y="512" font-size="18" fill="#1e293b" font-weight="700" text-anchor="middle">Oxi</text>
+<text x="262" y="542" font-size="16" fill="#475569" font-weight="400" text-anchor="middle">#dc2626</text>
+<rect x="362" y="409" width="68" height="68" rx="34" fill="#475569" stroke="#64748b"/>
+<text x="396" y="451" font-size="24" fill="#ffffff" font-weight="700" text-anchor="middle">C</text>
+<text x="396" y="512" font-size="18" fill="#1e293b" font-weight="700" text-anchor="middle">Cacbon</text>
+<text x="396" y="542" font-size="16" fill="#475569" font-weight="400" text-anchor="middle">#475569</text>
+<rect x="496" y="409" width="68" height="68" rx="34" fill="#2563eb" stroke="#64748b"/>
+<text x="530" y="451" font-size="24" fill="#ffffff" font-weight="700" text-anchor="middle">N</text>
+<text x="530" y="512" font-size="18" fill="#1e293b" font-weight="700" text-anchor="middle">Nitơ</text>
+<text x="530" y="542" font-size="16" fill="#475569" font-weight="400" text-anchor="middle">#2563eb</text>
+<rect x="642" y="330" width="630" height="257" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="672" y="377" font-size="23" fill="#1e293b" font-weight="700" text-anchor="start">Biểu mẫu và bảng</text>
+<text x="672" y="415" font-size="16" fill="#475569" font-weight="400" text-anchor="start">Tên bài giảng</text>
+<rect x="672" y="429" width="380" height="48" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="690" y="459" font-size="18" fill="#1e293b" font-weight="400" text-anchor="start">Liên kết hóa học</text>
+<rect x="1064" y="429" width="176" height="48" rx="8" fill="#2563eb" stroke="none"/>
+<text x="1152" y="459" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">Lưu bài</text>
+<text x="672" y="518" font-size="14" fill="#475569" font-weight="700" text-anchor="start">BÀI GIẢNG</text>
+<text x="1064" y="518" font-size="14" fill="#475569" font-weight="700" text-anchor="start">TRẠNG THÁI</text>
+<text x="672" y="555" font-size="18" fill="#1e293b" font-weight="400" text-anchor="start">Liên kết hóa học</text>
+<rect x="1064" y="529" width="155" height="36" rx="8" fill="#dcfce7" stroke="none"/>
+<text x="1141.5" y="553" font-size="16" fill="#166534" font-weight="700" text-anchor="middle">Đã xuất bản</text>
+<rect x="48" y="616" width="600" height="242" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="74" y="656" font-size="22" fill="#1e293b" font-weight="700" text-anchor="start">Giao diện sáng</text>
+<text x="74" y="702" font-size="17" fill="#1e293b" font-weight="400" text-anchor="start">Đang tải danh sách…</text>
+<text x="74" y="744" font-size="17" fill="#1e293b" font-weight="400" text-anchor="start">Chưa có bài giảng</text>
+<rect x="466" y="720" width="154" height="34" rx="8" fill="#2563eb" stroke="none"/>
+<text x="543" y="743" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">Tạo bài</text>
+<text x="74" y="786" font-size="17" fill="#b91c1c" font-weight="400" text-anchor="start">Không tải được dữ liệu</text>
+<rect x="466" y="762" width="154" height="34" rx="8" fill="#2563eb" stroke="none"/>
+<text x="543" y="785" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">Thử lại</text>
+<text x="74" y="831" font-size="16" fill="#166534" font-weight="700" text-anchor="start">✓   Đã lưu bản nháp</text>
+<rect x="672" y="616" width="600" height="242" rx="12" fill="#1e293b" stroke="#cbd5e1"/>
+<text x="698" y="656" font-size="22" fill="#f1f5f9" font-weight="700" text-anchor="start">Giao diện tối</text>
+<text x="698" y="702" font-size="17" fill="#f1f5f9" font-weight="400" text-anchor="start">Đang tải danh sách…</text>
+<text x="698" y="744" font-size="17" fill="#f1f5f9" font-weight="400" text-anchor="start">Chưa có bài giảng</text>
+<rect x="1090" y="720" width="154" height="34" rx="8" fill="#2563eb" stroke="none"/>
+<text x="1167" y="743" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">Tạo bài</text>
+<text x="698" y="786" font-size="17" fill="#fca5a5" font-weight="400" text-anchor="start">Không tải được dữ liệu</text>
+<rect x="1090" y="762" width="154" height="34" rx="8" fill="#2563eb" stroke="none"/>
+<text x="1167" y="785" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">Thử lại</text>
+<text x="698" y="831" font-size="16" fill="#86efac" font-weight="700" text-anchor="start">✓   Đã lưu bản nháp</text>
+<text x="48" y="917" font-size="18" fill="#475569" font-weight="400" text-anchor="start">Khoảng cách    4   /   8   /   12   /   16   /   24   /   32 px</text>
+<text x="1272" y="917" font-size="18" fill="#475569" font-weight="400" text-anchor="end">Bo góc    6   /   10   /   16 px</text>
+</svg>
