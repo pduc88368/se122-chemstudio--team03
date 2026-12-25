@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChemStudio · Giảng viên</title>
+<link rel="stylesheet" href="../../../css/style.css">
+<style>
+  :root[data-theme="dark"] {color-scheme:dark}
+  [hidden]{display:none!important}
+  #screen{width:auto}
+  .toolbar{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;padding:12px;background:var(--color-surface,#fff);border-bottom:1px solid var(--color-border,#e2e8f0)}
+  [data-theme=dark] .toolbar{background:var(--color-surface,#111c2e);color:var(--color-text,#e5edf7)}
+  [data-theme=dark] body{background:var(--color-bg,#0b1220)}
+  [data-theme=dark] .toolbar :is(button,select){background:var(--color-surface-muted,#18263b);border-color:var(--color-border-strong,#40516a)}
+  .toolbar button[aria-pressed=true], [data-theme=dark] .toolbar button[aria-pressed=true]{background:var(--color-brand-500,#2563eb);color:white}
+
+  * {box-sizing:border-box}
+  body {margin:0;background:var(--color-bg,#f5f7fb);font:14px Inter,"Segoe UI",sans-serif;color:var(--color-text,#0f172a)}
+  select,button {font:inherit;color:inherit;border:1px solid var(--color-border,#e2e8f0);border-radius:var(--radius-md,10px);background:var(--color-surface,#fff);padding:8px 16px;cursor:pointer;min-height:40px}
+  main {display:grid;place-items:center;padding:18px 12px}
+  figure {position:relative;margin:0;width:min(100%,1440px);box-shadow:0 5px 24px #143b4014}
+  figure.mobile {width:min(100%,375px)}
+  img {display:block;width:100%}
+  a {position:absolute;border-radius:10px;cursor:pointer}
+  a:focus-visible,a:hover,.hint a {outline:2px solid var(--color-brand-500,#2563eb);outline-offset:-2px;background:#2563eb26}
+  @media(max-width:640px) {header{gap:6px;font-size:13px} main{padding:8px 0} header strong{display:none}}
+</style>
+<header class="toolbar cluster">
+  <strong>ChemStudio · TASK-05</strong>
+  <select class="form-control" id="screen" aria-label="Màn hình">
+    <option value="S09">S09 · Soạn bài giảng</option>
+    <option value="S10">S10 · Thiết kế phân tử</option>
+    <option value="S11-create">S11 · Tạo đề kiểm tra</option>
+    <option value="S11">S11 · Chấm bài</option>
+    <option value="S12">S12 · Thống kê lớp</option>
+    <option value="states">Trạng thái giao diện</option>
+  </select>
+  <button class="btn btn-secondary" id="device" type="button">Điện thoại</button>
+  <button class="btn btn-secondary" id="theme" type="button">Chế độ tối</button>
+  <button class="btn btn-secondary" id="hint" type="button" aria-pressed="false">Hiện vùng bấm</button>
+</header>
+<main><figure><img alt=""></figure></main>
+<script>
+  const links = {
+ "S09": [
+  [517, 0, 92, 74, "S10", "Phân tử"],
+  [650, 0, 145, 74, "S11", "Bài tập và đề thi"],
+  [837, 0, 102, 74, "S12", "Thống kê"],
+  [971, 387, 324, 370, "S10", "Thiết kế phân tử"]
+ ],
+ "S09-mobile": [
+  [95, 738, 92, 74, "S10-mobile", "Phân tử"],
+  [188, 738, 92, 74, "S11-mobile", "Bài và đề"],
+  [282, 738, 92, 74, "S12-mobile", "Thống kê"],
+  [16, 496, 343, 142, "S10-mobile", "Thiết kế phân tử"]
+ ],
+ "S10": [
+  [373, 0, 101, 74, "S09", "Bài giảng"],
+  [650, 0, 145, 74, "S11", "Bài tập và đề thi"],
+  [837, 0, 102, 74, "S12", "Thống kê"],
+  [964, 121, 160, 40, "S09", "Về bài giảng"],
+  [1135, 121, 185, 40, "S09", "Chèn mô hình"]
+ ],
+ "S10-mobile": [
+  [1, 738, 92, 74, "S09-mobile", "Bài giảng"],
+  [188, 738, 92, 74, "S11-mobile", "Bài và đề"],
+  [282, 738, 92, 74, "S12-mobile", "Thống kê"],
+  [16, 671, 343, 44, "S09-mobile", "Chèn mô hình"]
+ ],
+ "S11": [
+  [373, 0, 101, 74, "S09", "Bài giảng"],
+  [517, 0, 92, 74, "S10", "Phân tử"],
+  [837, 0, 102, 74, "S12", "Thống kê"],
+  [1006, 121, 162, 40, "S12", "Thống kê"],
+  [1178, 121, 142, 40, "S11-create", "Tạo đề mới"],
+  [448, 199, 103, 50, "S11-create", "Đề kiểm tra"]
+ ],
+ "S11-mobile": [
+  [1, 738, 92, 74, "S09-mobile", "Bài giảng"],
+  [95, 738, 92, 74, "S10-mobile", "Phân tử"],
+  [282, 738, 92, 74, "S12-mobile", "Thống kê"],
+  [235, 76, 124, 37, "S11-create-mobile", "Tạo đề mới"]
+ ],
+ "S11-create": [
+  [373, 0, 101, 74, "S09", "Bài giảng"],
+  [517, 0, 92, 74, "S10", "Phân tử"],
+  [650, 0, 145, 74, "S11", "Bài tập và đề thi"],
+  [837, 0, 102, 74, "S12", "Thống kê"],
+  [1025, 121, 120, 40, "S11", "Quay lại"],
+  [1157, 121, 163, 40, "S11", "Giao cho lớp"],
+  [600, 199, 114, 50, "S11", "Chấm bài"]
+ ],
+ "S11-create-mobile": [
+  [1, 738, 92, 74, "S09-mobile", "Bài giảng"],
+  [95, 738, 92, 74, "S10-mobile", "Phân tử"],
+  [188, 738, 92, 74, "S11-mobile", "Bài và đề"],
+  [282, 738, 92, 74, "S12-mobile", "Thống kê"],
+  [306, 75, 53, 38, "S11-mobile", "Hủy"],
+  [16, 671, 343, 44, "S11-mobile", "Giao cho lớp"]
+ ],
+ "S12": [
+  [373, 0, 101, 74, "S09", "Bài giảng"],
+  [517, 0, 92, 74, "S10", "Phân tử"],
+  [650, 0, 145, 74, "S11", "Bài tập và đề thi"],
+  [1193, 121, 127, 42, "S11", "Chấm bài"]
+ ],
+ "S12-mobile": [
+  [1, 738, 92, 74, "S09-mobile", "Bài giảng"],
+  [95, 738, 92, 74, "S10-mobile", "Phân tử"],
+  [188, 738, 92, 74, "S11-mobile", "Bài và đề"]
+ ],
+ "states": []
+}
+  const picker = document.querySelector('#screen')
+  const device = document.querySelector('#device')
+  const hint = document.querySelector('#hint')
+  const frame = document.querySelector('figure')
+  const img = frame.querySelector('img')
+  let mobile = matchMedia('(max-width: 640px)').matches
+  const theme = document.querySelector('#theme')
+  let dark = matchMedia('(prefers-color-scheme: dark)').matches
+  theme.onclick = () => { dark = !dark; showScreen() }
+  function showScreen() {
+    const route = location.hash.slice(1)
+    const key = Object.hasOwn(links, route) ? route : mobile ? 'S09-mobile' : 'S09'
+    const phone = key.endsWith('-mobile')
+    device.hidden = key === 'states'
+    if (!device.hidden) mobile = phone
+    picker.value = key.replace('-mobile','')
+    device.textContent = mobile ? 'Xem bản máy tính' : 'Xem bản điện thoại'
+    frame.classList.toggle('mobile', phone)
+    frame.replaceChildren(img)
+    img.alt = picker.selectedOptions[0].text
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+    theme.textContent = dark ? 'Chế độ sáng' : 'Chế độ tối'
+    const file = key + (dark ? '-dark' : '')
+    img.src = 'preview/' + file + '.png'
+    for (const [x,y,w,h,target,label] of links[key]) {
+      const a = document.createElement('a')
+      a.href = '#' + target
+      a.title = label
+      a.setAttribute('aria-label', label)
+      Object.assign(a.style, {
+        left: x / (phone ? 375 : 1440) * 100 + '%',
+        top: y / (phone ? 812 : 900) * 100 + '%',
+        width: w / (phone ? 375 : 1440) * 100 + '%',
+        height: h / (phone ? 812 : 900) * 100 + '%'
+      })
+      frame.append(a)
+    }
+    scrollTo(0,0)
+  }
+  function navigate() {
+    location.hash = picker.value + (mobile && picker.value !== 'states' ? '-mobile' : '')
+  }
+  picker.onchange = navigate
+  device.onclick = () => { mobile = !mobile; navigate() }
+  hint.onclick = () => {
+    const on = frame.classList.toggle('hint')
+    hint.setAttribute('aria-pressed', String(on))
+    hint.textContent = on ? 'Ẩn vùng bấm' : 'Hiện vùng bấm'
+  }
+  addEventListener('hashchange', showScreen)
+  showScreen()
+</script>
+</html>
