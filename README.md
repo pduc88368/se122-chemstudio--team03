@@ -94,7 +94,7 @@ se122-chemstudio--team03/
 Mở terminal tại thư mục gốc của repository:
 
 ```bash
-# 1. Cài đặt json-server (chỉ cần lần đầu)
+# 1. Cài đặt json-server (chỉ cần chạy lần đầu)
 npm install
 
 # 2. Khởi chạy mock API tại http://localhost:3000
