@@ -9,8 +9,8 @@ Các dòng có đánh dấu **`[SV tự bổ sung]`** là phần cá nhân mà c
 
 ## 1. Bảng tổng hợp khai báo sử dụng AI
 
-| Thành viên | Task | Công cụ | Prompt chính | Phần AI sinh | Phần tự chỉnh sửa | Lỗi gặp phải | Cách kiểm chứng | Điều học được |
-|---|---|---|---|---|---|---|---|---|
+| Thành viên | Task | Nguồn / Nhánh | Công cụ | Prompt chính | Phần AI sinh | Phần tự chỉnh sửa | Lỗi gặp phải | Cách kiểm chứng | Điều học được |
+|---|---|---|---|---|---|---|---|---|---|
 | Cả nhóm | TASK-01 | `dev` | Claude Code | Khởi tạo repo, cấu trúc thư mục, README quy tắc Git | Cấu trúc thư mục, README, mẫu PR, các file docs khởi tạo | `[SV tự bổ sung]` | `[SV tự bổ sung]` | `[SV tự bổ sung]` | `[SV tự bổ sung]` |
 | Cả nhóm | TASK-02 | `dev` | Claude Code | Lập bảng kiểm kê màn hình, sơ đồ trang, luồng người dùng từ đề bài | `screen-list.md`, `sitemap.md`, `user-flows.md` (sơ đồ Mermaid) | `[SV tự bổ sung]` | `[SV tự bổ sung]` | `[SV tự bổ sung]` | `[SV tự bổ sung]` |
 | SV1 – Lã Anhduy | TASK-04 | `design/sv1-mockups` (PR #5) | `[SV tự bổ sung]` | `[SV tự bổ sung]` | `[SV tự bổ sung]` | `[SV tự bổ sung]` | `[SV tự bổ sung]` | `[SV tự bổ sung]` | `[SV tự bổ sung]` |
