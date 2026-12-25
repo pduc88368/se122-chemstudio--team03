@@ -1,0 +1,972 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2380" height="8660" viewBox="0 0 2380 8660" font-family="Arial, sans-serif">
+<title>ChemStudio • TASK-04 • Khách và sinh viên</title>
+<rect x="0" y="0" width="2380" height="8660" rx="0" fill="#e2e8f0" stroke="none"/>
+<g transform="translate(0 0)">
+<title>index</title>
+<text x="32" y="54" fill="#475569" font-size="21" font-weight="700" text-anchor="start">01    /    WIREFRAME</text>
+<text x="490" y="54" fill="#1e293b" font-size="28" font-weight="700" text-anchor="start">index.html     /     Khám phá hóa học</text>
+<text x="1970" y="54" fill="#475569" font-size="20" font-weight="700" text-anchor="start">MOBILE    /    375 PX</text>
+<g transform="translate(32 86)">
+<title>Wireframe</title>
+<rect x="0" y="0" width="420" height="812" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="20" width="380" height="50" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="36" y="51" fill="#475569" font-size="16" font-weight="600" text-anchor="start">Logo                                  Điều hướng</text>
+<text x="20" y="115" fill="#1e293b" font-size="23" font-weight="700" text-anchor="start">Khám phá hóa học</text>
+<rect x="20" y="138" width="260" height="9" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="176" width="380" height="74" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="210" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Học thử bài đầu tiên</text>
+<rect x="40" y="226" width="315" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="266" width="380" height="205" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="300" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Mô hình bài mẫu</text>
+<path d="M40 320 L380 449 M40 449 L380 320" stroke="#94a3b8"/>
+<rect x="20" y="487" width="380" height="148" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="521" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Khóa học nổi bật</text>
+<rect x="40" y="537" width="315" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="40" y="567" width="276" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="40" y="597" width="237" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="664" width="380" height="54" rx="6" fill="#475569" stroke="none"/>
+<text x="210" y="698" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">Đăng ký miễn phí</text>
+<text x="210" y="765" fill="#475569" font-size="16" font-weight="600" text-anchor="middle">Mở bài mẫu</text>
+</g>
+<g transform="translate(490 86)">
+<title>Desktop 1440 × 900</title>
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#f8fafc" stroke="none"/>
+<rect x="0" y="0" width="1440" height="84" rx="0" fill="#ffffff" stroke="none"/>
+<circle cx="93" cy="42" r="13" fill="#2563eb"/>
+<text x="93" y="48" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">C</text>
+<text x="116" y="49" fill="#1e293b" font-size="21" font-weight="700" text-anchor="start">ChemStudio</text>
+<text x="317" y="49" fill="#2563eb" font-size="16" font-weight="700" text-anchor="start">Trang chủ</text>
+<rect x="317" y="79" width="68" height="4" rx="1" fill="#2563eb" stroke="none"/>
+<text x="431" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Khóa học</text>
+<text x="545" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Thư viện</text>
+<text x="659" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Học bài</text>
+<text x="773" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Cân bằng</text>
+<text x="887" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Luyện tập</text>
+<text x="1001" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Kiểm tra</text>
+<text x="1115" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Tiến độ</text>
+<rect x="1230" y="18" width="130" height="48" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="1295" y="48" fill="#2563eb" font-size="16" font-weight="700" text-anchor="middle">Đăng nhập</text>
+<text x="80" y="151" fill="#1e293b" font-size="38" font-weight="700" text-anchor="start">Khám phá hóa học</text>
+<text x="80" y="192" fill="#475569" font-size="20" font-weight="400" text-anchor="start">Học bằng mô hình và bài tập tương tác</text>
+<rect x="80" y="234" width="792" height="574" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="116" y="291" fill="#1e293b" font-size="27" font-weight="700" text-anchor="start">Học thử bài đầu tiên</text>
+<text x="116" y="338" fill="#2563eb" font-size="22" font-weight="600" text-anchor="start">Cấu tạo phân tử nước</text>
+<text x="116" y="373" fill="#475569" font-size="18" font-weight="400" text-anchor="start">Xoay mô hình để xem góc liên kết.</text>
+<g transform="translate(116 405)">
+<title>Minh họa</title>
+<rect x="0" y="0" width="720" height="268" rx="16" fill="#eff6ff" stroke="none"/>
+<g transform="translate(360 111.9) scale(1.7)">
+<path d="M-74 54 L0 -4 L74 54" fill="none" stroke="#64748b" stroke-width="10"/>
+<circle cx="-74" cy="54" r="20" fill="#bfdbfe"/>
+<text x="-74" y="60" fill="#1e293b" font-size="17" font-weight="700" text-anchor="middle">H</text>
+<circle cx="74" cy="54" r="20" fill="#bfdbfe"/>
+<text x="74" y="60" fill="#1e293b" font-size="17" font-weight="700" text-anchor="middle">H</text>
+<circle cx="0" cy="-4" r="30" fill="#dc2626"/>
+<text x="0" y="3" fill="#ffffff" font-size="21" font-weight="700" text-anchor="middle">O</text>
+<text x="0" y="55" fill="#475569" font-size="13" font-weight="600" text-anchor="middle">104,5°</text>
+</g>
+</g>
+<rect x="116" y="715" width="280" height="48" rx="10" fill="#2563eb" stroke="#2563eb"/>
+<text x="256" y="745" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">Đăng ký miễn phí</text>
+<rect x="418" y="715" width="228" height="48" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="532" y="745" fill="#2563eb" font-size="16" font-weight="700" text-anchor="middle">Mở bài mẫu</text>
+<rect x="904" y="234" width="456" height="442" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="934" y="290" fill="#1e293b" font-size="24" font-weight="700" text-anchor="start">Khóa học nổi bật</text>
+<rect x="934" y="323" width="396" height="78" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="948" y="369" fill="#1e293b" font-size="19" font-weight="600" text-anchor="start">Hóa đại cương · 12 bài</text>
+<rect x="934" y="420" width="396" height="78" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="948" y="466" fill="#1e293b" font-size="19" font-weight="600" text-anchor="start">Hóa hữu cơ · 10 bài</text>
+<rect x="934" y="517" width="396" height="78" rx="8" fill="#f0fdf4" stroke="none"/>
+<text x="948" y="563" fill="#15803d" font-size="19" font-weight="600" text-anchor="start">Xem tất cả khóa học</text>
+<text x="904" y="734" fill="#475569" font-size="14" font-weight="700" text-anchor="start">KHÁCH   /   KHÁM PHÁ</text>
+
+
+</g>
+<g transform="translate(1970 86)">
+<title>Mobile 375 × 812</title>
+<rect x="0" y="0" width="375" height="812" rx="0" fill="#f8fafc" stroke="none"/>
+<rect x="0" y="0" width="375" height="60" rx="0" fill="#ffffff" stroke="none"/>
+<circle cx="29" cy="30" r="13" fill="#2563eb"/>
+<text x="29" y="36" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">C</text>
+<text x="52" y="37" fill="#1e293b" font-size="21" font-weight="700" text-anchor="start">ChemStudio</text>
+<text x="355" y="36" fill="#2563eb" font-size="15" font-weight="600" text-anchor="end">Menu   ☰</text>
+<text x="16" y="99" fill="#1e293b" font-size="23" font-weight="700" text-anchor="start">Khám phá hóa học</text>
+<text x="16" y="129" fill="#475569" font-size="15" font-weight="400" text-anchor="start">Học bằng mô hình và bài tập tương tác</text>
+<rect x="16" y="157" width="343" height="313" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="32" y="189" fill="#1e293b" font-size="18" font-weight="700" text-anchor="start">Học thử bài đầu tiên</text>
+<text x="32" y="217" fill="#2563eb" font-size="16" font-weight="600" text-anchor="start">Cấu tạo phân tử nước</text>
+<text x="32" y="241" fill="#475569" font-size="15" font-weight="400" text-anchor="start">Xoay mô hình để xem góc liên kết.</text>
+<g transform="translate(32 258)">
+<title>Minh họa</title>
+<rect x="0" y="0" width="311" height="157" rx="16" fill="#eff6ff" stroke="none"/>
+<g transform="translate(155.5 65.5) scale(1)">
+<path d="M-74 54 L0 -4 L74 54" fill="none" stroke="#64748b" stroke-width="10"/>
+<circle cx="-74" cy="54" r="20" fill="#bfdbfe"/>
+<text x="-74" y="60" fill="#1e293b" font-size="17" font-weight="700" text-anchor="middle">H</text>
+<circle cx="74" cy="54" r="20" fill="#bfdbfe"/>
+<text x="74" y="60" fill="#1e293b" font-size="17" font-weight="700" text-anchor="middle">H</text>
+<circle cx="0" cy="-4" r="30" fill="#dc2626"/>
+<text x="0" y="3" fill="#ffffff" font-size="21" font-weight="700" text-anchor="middle">O</text>
+<text x="0" y="55" fill="#475569" font-size="13" font-weight="600" text-anchor="middle">104,5°</text>
+</g>
+</g>
+<text x="32" y="448" fill="#2563eb" font-size="15" font-weight="700" text-anchor="start">Mở bài mẫu  →</text>
+<rect x="16" y="483" width="343" height="229" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="32" y="517" fill="#1e293b" font-size="19" font-weight="700" text-anchor="start">Khóa học nổi bật</text>
+<rect x="32" y="537" width="311" height="43" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="46" y="564" fill="#1e293b" font-size="15" font-weight="600" text-anchor="start">Hóa đại cương · 12 bài</text>
+<rect x="32" y="588" width="311" height="43" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="46" y="615" fill="#1e293b" font-size="15" font-weight="600" text-anchor="start">Hóa hữu cơ · 10 bài</text>
+<rect x="32" y="639" width="311" height="43" rx="8" fill="#f0fdf4" stroke="none"/>
+<text x="46" y="666" fill="#15803d" font-size="15" font-weight="600" text-anchor="start">Xem tất cả khóa học</text>
+<rect x="16" y="739" width="343" height="48" rx="10" fill="#2563eb" stroke="#2563eb"/>
+<text x="187.5" y="769" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">Đăng ký miễn phí</text>
+</g>
+</g>
+<g transform="translate(0 1030)">
+<title>courses</title>
+<text x="32" y="54" fill="#475569" font-size="21" font-weight="700" text-anchor="start">02    /    WIREFRAME</text>
+<text x="490" y="54" fill="#1e293b" font-size="28" font-weight="700" text-anchor="start">courses.html     /     Danh sách khóa học</text>
+<text x="1970" y="54" fill="#475569" font-size="20" font-weight="700" text-anchor="start">MOBILE    /    375 PX</text>
+<g transform="translate(32 86)">
+<title>Wireframe</title>
+<rect x="0" y="0" width="420" height="812" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="20" width="380" height="50" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="36" y="51" fill="#475569" font-size="16" font-weight="600" text-anchor="start">Logo                                  Điều hướng</text>
+<text x="20" y="115" fill="#1e293b" font-size="23" font-weight="700" text-anchor="start">Danh sách khóa học</text>
+<rect x="20" y="138" width="260" height="9" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="176" width="380" height="74" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="210" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Hóa đại cương</text>
+<rect x="40" y="226" width="315" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="266" width="380" height="205" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="300" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Bộ lọc và danh sách</text>
+<path d="M40 320 L380 449 M40 449 L380 320" stroke="#94a3b8"/>
+<rect x="20" y="487" width="380" height="148" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="521" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Đề cương học phần</text>
+<rect x="40" y="537" width="315" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="40" y="567" width="276" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="40" y="597" width="237" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="664" width="380" height="54" rx="6" fill="#475569" stroke="none"/>
+<text x="210" y="698" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">Xem đề cương</text>
+<text x="210" y="765" fill="#475569" font-size="16" font-weight="600" text-anchor="middle">Đổi học kỳ</text>
+</g>
+<g transform="translate(490 86)">
+<title>Desktop 1440 × 900</title>
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#f8fafc" stroke="none"/>
+<rect x="0" y="0" width="1440" height="84" rx="0" fill="#ffffff" stroke="none"/>
+<circle cx="93" cy="42" r="13" fill="#2563eb"/>
+<text x="93" y="48" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">C</text>
+<text x="116" y="49" fill="#1e293b" font-size="21" font-weight="700" text-anchor="start">ChemStudio</text>
+<text x="317" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Trang chủ</text>
+<text x="431" y="49" fill="#2563eb" font-size="16" font-weight="700" text-anchor="start">Khóa học</text>
+<rect x="431" y="79" width="68" height="4" rx="1" fill="#2563eb" stroke="none"/>
+<text x="545" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Thư viện</text>
+<text x="659" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Học bài</text>
+<text x="773" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Cân bằng</text>
+<text x="887" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Luyện tập</text>
+<text x="1001" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Kiểm tra</text>
+<text x="1115" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Tiến độ</text>
+<rect x="1230" y="18" width="130" height="48" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="1295" y="48" fill="#2563eb" font-size="16" font-weight="700" text-anchor="middle">Đăng nhập</text>
+<text x="80" y="151" fill="#1e293b" font-size="38" font-weight="700" text-anchor="start">Danh sách khóa học</text>
+<text x="80" y="192" fill="#475569" font-size="20" font-weight="400" text-anchor="start">Học kỳ 1   ▾       Môn học   ▾</text>
+<rect x="80" y="234" width="792" height="574" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="116" y="291" fill="#1e293b" font-size="27" font-weight="700" text-anchor="start">Hóa đại cương</text>
+<text x="116" y="338" fill="#2563eb" font-size="22" font-weight="600" text-anchor="start">12 bài   ·   3 tín chỉ</text>
+<text x="116" y="373" fill="#475569" font-size="18" font-weight="400" text-anchor="start">Giảng viên   Nguyễn Minh An</text>
+<g transform="translate(116 405)">
+<title>Minh họa</title>
+<rect x="0" y="0" width="720" height="268" rx="16" fill="#eff6ff" stroke="none"/>
+<rect x="10" y="9" width="700" height="74.33333333333333" rx="8" fill="#2563eb" stroke="none"/>
+<text x="24" y="58.666666666666664" fill="#ffffff" font-size="21" font-weight="600" text-anchor="start">Hóa đại cương</text>
+<text x="696" y="58.666666666666664" fill="#ffffff" font-size="15" font-weight="400" text-anchor="end">12 bài</text>
+<rect x="10" y="98.33333333333333" width="700" height="74.33333333333333" rx="8" fill="#ffffff" stroke="none"/>
+<text x="24" y="148" fill="#1e293b" font-size="21" font-weight="600" text-anchor="start">Hóa vô cơ</text>
+<text x="696" y="148" fill="#475569" font-size="15" font-weight="400" text-anchor="end">8 bài</text>
+<rect x="10" y="187.66666666666666" width="700" height="74.33333333333333" rx="8" fill="#ffffff" stroke="none"/>
+<text x="24" y="237.33333333333331" fill="#1e293b" font-size="21" font-weight="600" text-anchor="start">Hóa phân tích</text>
+<text x="696" y="237.33333333333331" fill="#475569" font-size="15" font-weight="400" text-anchor="end">10 bài</text>
+</g>
+<rect x="116" y="715" width="280" height="48" rx="10" fill="#2563eb" stroke="#2563eb"/>
+<text x="256" y="745" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">Xem đề cương</text>
+<rect x="418" y="715" width="228" height="48" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="532" y="745" fill="#2563eb" font-size="16" font-weight="700" text-anchor="middle">Đổi học kỳ</text>
+<rect x="904" y="234" width="456" height="442" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="934" y="290" fill="#1e293b" font-size="24" font-weight="700" text-anchor="start">Đề cương học phần</text>
+<rect x="934" y="323" width="396" height="78" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="948" y="369" fill="#1e293b" font-size="19" font-weight="600" text-anchor="start">01   Cấu tạo nguyên tử</text>
+<rect x="934" y="420" width="396" height="78" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="948" y="466" fill="#1e293b" font-size="19" font-weight="600" text-anchor="start">02   Liên kết hóa học</text>
+<rect x="934" y="517" width="396" height="78" rx="8" fill="#f0fdf4" stroke="none"/>
+<text x="948" y="563" fill="#15803d" font-size="19" font-weight="600" text-anchor="start">03   Phản ứng hóa học</text>
+<text x="904" y="734" fill="#475569" font-size="14" font-weight="700" text-anchor="start">KHÁCH   /   KHÁM PHÁ</text>
+
+
+</g>
+<g transform="translate(1970 86)">
+<title>Mobile 375 × 812</title>
+<rect x="0" y="0" width="375" height="812" rx="0" fill="#f8fafc" stroke="none"/>
+<rect x="0" y="0" width="375" height="60" rx="0" fill="#ffffff" stroke="none"/>
+<circle cx="29" cy="30" r="13" fill="#2563eb"/>
+<text x="29" y="36" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">C</text>
+<text x="52" y="37" fill="#1e293b" font-size="21" font-weight="700" text-anchor="start">ChemStudio</text>
+<text x="355" y="36" fill="#2563eb" font-size="15" font-weight="600" text-anchor="end">Menu   ☰</text>
+<text x="16" y="99" fill="#1e293b" font-size="23" font-weight="700" text-anchor="start">Danh sách khóa học</text>
+<text x="16" y="129" fill="#475569" font-size="15" font-weight="400" text-anchor="start">Học kỳ 1   ▾       Môn học   ▾</text>
+<rect x="16" y="157" width="343" height="313" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="32" y="189" fill="#1e293b" font-size="18" font-weight="700" text-anchor="start">Hóa đại cương</text>
+<text x="32" y="217" fill="#2563eb" font-size="16" font-weight="600" text-anchor="start">12 bài   ·   3 tín chỉ</text>
+<text x="32" y="241" fill="#475569" font-size="15" font-weight="400" text-anchor="start">Giảng viên   Nguyễn Minh An</text>
+<g transform="translate(32 258)">
+<title>Minh họa</title>
+<rect x="0" y="0" width="311" height="157" rx="16" fill="#eff6ff" stroke="none"/>
+<rect x="10" y="9" width="291" height="37.333333333333336" rx="8" fill="#2563eb" stroke="none"/>
+<text x="24" y="40.16666666666667" fill="#ffffff" font-size="15" font-weight="600" text-anchor="start">Hóa đại cương</text>
+<text x="287" y="40.16666666666667" fill="#ffffff" font-size="15" font-weight="400" text-anchor="end">12 bài</text>
+<rect x="10" y="61.333333333333336" width="291" height="37.333333333333336" rx="8" fill="#ffffff" stroke="none"/>
+<text x="24" y="92.5" fill="#1e293b" font-size="15" font-weight="600" text-anchor="start">Hóa vô cơ</text>
+<text x="287" y="92.5" fill="#475569" font-size="15" font-weight="400" text-anchor="end">8 bài</text>
+<rect x="10" y="113.66666666666667" width="291" height="37.333333333333336" rx="8" fill="#ffffff" stroke="none"/>
+<text x="24" y="144.83333333333334" fill="#1e293b" font-size="15" font-weight="600" text-anchor="start">Hóa phân tích</text>
+<text x="287" y="144.83333333333334" fill="#475569" font-size="15" font-weight="400" text-anchor="end">10 bài</text>
+</g>
+<text x="32" y="448" fill="#2563eb" font-size="15" font-weight="700" text-anchor="start">Đổi học kỳ  →</text>
+<rect x="16" y="483" width="343" height="229" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="32" y="517" fill="#1e293b" font-size="19" font-weight="700" text-anchor="start">Đề cương học phần</text>
+<rect x="32" y="537" width="311" height="43" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="46" y="564" fill="#1e293b" font-size="15" font-weight="600" text-anchor="start">01   Cấu tạo nguyên tử</text>
+<rect x="32" y="588" width="311" height="43" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="46" y="615" fill="#1e293b" font-size="15" font-weight="600" text-anchor="start">02   Liên kết hóa học</text>
+<rect x="32" y="639" width="311" height="43" rx="8" fill="#f0fdf4" stroke="none"/>
+<text x="46" y="666" fill="#15803d" font-size="15" font-weight="600" text-anchor="start">03   Phản ứng hóa học</text>
+<rect x="16" y="739" width="343" height="48" rx="10" fill="#2563eb" stroke="#2563eb"/>
+<text x="187.5" y="769" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">Xem đề cương</text>
+</g>
+</g>
+<g transform="translate(0 2060)">
+<title>molecule-library</title>
+<text x="32" y="54" fill="#475569" font-size="21" font-weight="700" text-anchor="start">03    /    WIREFRAME</text>
+<text x="490" y="54" fill="#1e293b" font-size="28" font-weight="700" text-anchor="start">molecule-library.html     /     Thư viện phân tử</text>
+<text x="1970" y="54" fill="#475569" font-size="20" font-weight="700" text-anchor="start">MOBILE    /    375 PX</text>
+<g transform="translate(32 86)">
+<title>Wireframe</title>
+<rect x="0" y="0" width="420" height="812" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="20" width="380" height="50" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="36" y="51" fill="#475569" font-size="16" font-weight="600" text-anchor="start">Logo                                  Điều hướng</text>
+<text x="20" y="115" fill="#1e293b" font-size="23" font-weight="700" text-anchor="start">Thư viện phân tử</text>
+<rect x="20" y="138" width="260" height="9" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="176" width="380" height="74" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="210" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Nước   ·   H₂O</text>
+<rect x="40" y="226" width="315" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="266" width="380" height="205" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="300" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Khung 2D / 3D</text>
+<path d="M40 320 L380 449 M40 449 L380 320" stroke="#94a3b8"/>
+<rect x="20" y="487" width="380" height="148" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="521" fill="#475569" font-size="17" font-weight="600" text-anchor="start">O   ·   Oxi</text>
+<rect x="40" y="537" width="315" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="40" y="567" width="276" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="40" y="597" width="237" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="664" width="380" height="54" rx="6" fill="#475569" stroke="none"/>
+<text x="210" y="698" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">Xem mô hình 3D</text>
+<text x="210" y="765" fill="#475569" font-size="16" font-weight="600" text-anchor="middle">Đặt lại góc nhìn</text>
+</g>
+<g transform="translate(490 86)">
+<title>Desktop 1440 × 900</title>
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#f8fafc" stroke="none"/>
+<rect x="0" y="0" width="1440" height="84" rx="0" fill="#ffffff" stroke="none"/>
+<circle cx="93" cy="42" r="13" fill="#2563eb"/>
+<text x="93" y="48" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">C</text>
+<text x="116" y="49" fill="#1e293b" font-size="21" font-weight="700" text-anchor="start">ChemStudio</text>
+<text x="317" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Trang chủ</text>
+<text x="431" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Khóa học</text>
+<text x="545" y="49" fill="#2563eb" font-size="16" font-weight="700" text-anchor="start">Thư viện</text>
+<rect x="545" y="79" width="68" height="4" rx="1" fill="#2563eb" stroke="none"/>
+<text x="659" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Học bài</text>
+<text x="773" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Cân bằng</text>
+<text x="887" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Luyện tập</text>
+<text x="1001" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Kiểm tra</text>
+<text x="1115" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Tiến độ</text>
+<rect x="1230" y="18" width="130" height="48" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="1295" y="48" fill="#2563eb" font-size="16" font-weight="700" text-anchor="middle">Đăng nhập</text>
+<text x="80" y="151" fill="#1e293b" font-size="38" font-weight="700" text-anchor="start">Thư viện phân tử</text>
+<text x="80" y="192" fill="#475569" font-size="20" font-weight="400" text-anchor="start">Tìm tên hoặc công thức hóa học</text>
+<rect x="80" y="234" width="792" height="574" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="116" y="291" fill="#1e293b" font-size="27" font-weight="700" text-anchor="start">Nước   ·   H₂O</text>
+<text x="116" y="338" fill="#2563eb" font-size="22" font-weight="600" text-anchor="start">Mô hình     2D   /   3D</text>
+<text x="116" y="373" fill="#475569" font-size="18" font-weight="400" text-anchor="start">Chọn nguyên tử để xem thông tin.</text>
+<g transform="translate(116 405)">
+<title>Minh họa</title>
+<rect x="0" y="0" width="720" height="268" rx="16" fill="#eff6ff" stroke="none"/>
+<g transform="translate(360 111.9) scale(1.7)">
+<path d="M-74 54 L0 -4 L74 54" fill="none" stroke="#64748b" stroke-width="10"/>
+<circle cx="-74" cy="54" r="20" fill="#bfdbfe"/>
+<text x="-74" y="60" fill="#1e293b" font-size="17" font-weight="700" text-anchor="middle">H</text>
+<circle cx="74" cy="54" r="20" fill="#bfdbfe"/>
+<text x="74" y="60" fill="#1e293b" font-size="17" font-weight="700" text-anchor="middle">H</text>
+<circle cx="0" cy="-4" r="30" fill="#dc2626"/>
+<text x="0" y="3" fill="#ffffff" font-size="21" font-weight="700" text-anchor="middle">O</text>
+<text x="0" y="55" fill="#475569" font-size="13" font-weight="600" text-anchor="middle">104,5°</text>
+</g>
+</g>
+<rect x="116" y="715" width="280" height="48" rx="10" fill="#2563eb" stroke="#2563eb"/>
+<text x="256" y="745" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">Xem mô hình 3D</text>
+<rect x="418" y="715" width="228" height="48" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="532" y="745" fill="#2563eb" font-size="16" font-weight="700" text-anchor="middle">Đặt lại góc nhìn</text>
+<rect x="904" y="234" width="456" height="442" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="934" y="290" fill="#1e293b" font-size="24" font-weight="700" text-anchor="start">O   ·   Oxi</text>
+<rect x="934" y="323" width="396" height="78" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="948" y="369" fill="#1e293b" font-size="19" font-weight="600" text-anchor="start">Số hiệu nguyên tử     8</text>
+<rect x="934" y="420" width="396" height="78" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="948" y="466" fill="#1e293b" font-size="19" font-weight="600" text-anchor="start">Khối lượng     15,999 u</text>
+<rect x="934" y="517" width="396" height="78" rx="8" fill="#f0fdf4" stroke="none"/>
+<text x="948" y="563" fill="#15803d" font-size="19" font-weight="600" text-anchor="start">Cấu hình     1s² 2s² 2p⁴</text>
+<text x="904" y="734" fill="#475569" font-size="14" font-weight="700" text-anchor="start">KHÁCH   /   KHÁM PHÁ</text>
+
+
+</g>
+<g transform="translate(1970 86)">
+<title>Mobile 375 × 812</title>
+<rect x="0" y="0" width="375" height="812" rx="0" fill="#f8fafc" stroke="none"/>
+<rect x="0" y="0" width="375" height="60" rx="0" fill="#ffffff" stroke="none"/>
+<circle cx="29" cy="30" r="13" fill="#2563eb"/>
+<text x="29" y="36" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">C</text>
+<text x="52" y="37" fill="#1e293b" font-size="21" font-weight="700" text-anchor="start">ChemStudio</text>
+<text x="355" y="36" fill="#2563eb" font-size="15" font-weight="600" text-anchor="end">Menu   ☰</text>
+<text x="16" y="99" fill="#1e293b" font-size="23" font-weight="700" text-anchor="start">Thư viện phân tử</text>
+<text x="16" y="129" fill="#475569" font-size="15" font-weight="400" text-anchor="start">Tìm tên hoặc công thức hóa học</text>
+<rect x="16" y="157" width="343" height="313" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="32" y="189" fill="#1e293b" font-size="18" font-weight="700" text-anchor="start">Nước   ·   H₂O</text>
+<text x="32" y="217" fill="#2563eb" font-size="16" font-weight="600" text-anchor="start">Mô hình     2D   /   3D</text>
+<text x="32" y="241" fill="#475569" font-size="15" font-weight="400" text-anchor="start">Chọn nguyên tử để xem thông tin.</text>
+<g transform="translate(32 258)">
+<title>Minh họa</title>
+<rect x="0" y="0" width="311" height="157" rx="16" fill="#eff6ff" stroke="none"/>
+<g transform="translate(155.5 65.5) scale(1)">
+<path d="M-74 54 L0 -4 L74 54" fill="none" stroke="#64748b" stroke-width="10"/>
+<circle cx="-74" cy="54" r="20" fill="#bfdbfe"/>
+<text x="-74" y="60" fill="#1e293b" font-size="17" font-weight="700" text-anchor="middle">H</text>
+<circle cx="74" cy="54" r="20" fill="#bfdbfe"/>
+<text x="74" y="60" fill="#1e293b" font-size="17" font-weight="700" text-anchor="middle">H</text>
+<circle cx="0" cy="-4" r="30" fill="#dc2626"/>
+<text x="0" y="3" fill="#ffffff" font-size="21" font-weight="700" text-anchor="middle">O</text>
+<text x="0" y="55" fill="#475569" font-size="13" font-weight="600" text-anchor="middle">104,5°</text>
+</g>
+</g>
+<text x="32" y="448" fill="#2563eb" font-size="15" font-weight="700" text-anchor="start">Đặt lại góc nhìn  →</text>
+<rect x="16" y="483" width="343" height="229" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="32" y="517" fill="#1e293b" font-size="19" font-weight="700" text-anchor="start">O   ·   Oxi</text>
+<rect x="32" y="537" width="311" height="43" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="46" y="564" fill="#1e293b" font-size="15" font-weight="600" text-anchor="start">Số hiệu nguyên tử     8</text>
+<rect x="32" y="588" width="311" height="43" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="46" y="615" fill="#1e293b" font-size="15" font-weight="600" text-anchor="start">Khối lượng     15,999 u</text>
+<rect x="32" y="639" width="311" height="43" rx="8" fill="#f0fdf4" stroke="none"/>
+<text x="46" y="666" fill="#15803d" font-size="15" font-weight="600" text-anchor="start">Cấu hình     1s² 2s² 2p⁴</text>
+<rect x="16" y="739" width="343" height="48" rx="10" fill="#2563eb" stroke="#2563eb"/>
+<text x="187.5" y="769" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">Xem mô hình 3D</text>
+</g>
+</g>
+<g transform="translate(0 3090)">
+<title>lesson-view</title>
+<text x="32" y="54" fill="#475569" font-size="21" font-weight="700" text-anchor="start">04    /    WIREFRAME</text>
+<text x="490" y="54" fill="#1e293b" font-size="28" font-weight="700" text-anchor="start">lesson-view.html     /     Liên kết cộng hóa trị</text>
+<text x="1970" y="54" fill="#475569" font-size="20" font-weight="700" text-anchor="start">MOBILE    /    375 PX</text>
+<g transform="translate(32 86)">
+<title>Wireframe</title>
+<rect x="0" y="0" width="420" height="812" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="20" width="380" height="50" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="36" y="51" fill="#475569" font-size="16" font-weight="600" text-anchor="start">Logo                                  Điều hướng</text>
+<text x="20" y="115" fill="#1e293b" font-size="23" font-weight="700" text-anchor="start">Liên kết cộng hóa trị</text>
+<rect x="20" y="138" width="260" height="9" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="176" width="380" height="74" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="210" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Phân tử nước</text>
+<rect x="40" y="226" width="315" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="266" width="380" height="205" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="300" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Mô hình tương tác</text>
+<path d="M40 320 L380 449 M40 449 L380 320" stroke="#94a3b8"/>
+<rect x="20" y="487" width="380" height="148" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="521" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Nội dung bài học</text>
+<rect x="40" y="537" width="315" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="40" y="567" width="276" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="40" y="597" width="237" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="664" width="380" height="54" rx="6" fill="#475569" stroke="none"/>
+<text x="210" y="698" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">Đánh dấu đã học</text>
+<text x="210" y="765" fill="#475569" font-size="16" font-weight="600" text-anchor="middle">Bài tiếp theo</text>
+</g>
+<g transform="translate(490 86)">
+<title>Desktop 1440 × 900</title>
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#f8fafc" stroke="none"/>
+<rect x="0" y="0" width="1440" height="84" rx="0" fill="#ffffff" stroke="none"/>
+<circle cx="93" cy="42" r="13" fill="#2563eb"/>
+<text x="93" y="48" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">C</text>
+<text x="116" y="49" fill="#1e293b" font-size="21" font-weight="700" text-anchor="start">ChemStudio</text>
+<text x="317" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Trang chủ</text>
+<text x="431" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Khóa học</text>
+<text x="545" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Thư viện</text>
+<text x="659" y="49" fill="#2563eb" font-size="16" font-weight="700" text-anchor="start">Học bài</text>
+<rect x="659" y="79" width="68" height="4" rx="1" fill="#2563eb" stroke="none"/>
+<text x="773" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Cân bằng</text>
+<text x="887" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Luyện tập</text>
+<text x="1001" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Kiểm tra</text>
+<text x="1115" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Tiến độ</text>
+<rect x="1230" y="18" width="130" height="48" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="1295" y="48" fill="#2563eb" font-size="16" font-weight="700" text-anchor="middle">Hồ sơ</text>
+<text x="80" y="151" fill="#1e293b" font-size="38" font-weight="700" text-anchor="start">Liên kết cộng hóa trị</text>
+<text x="80" y="192" fill="#475569" font-size="20" font-weight="400" text-anchor="start">Hóa đại cương   /   Chương 2   /   Bài 3</text>
+<rect x="80" y="234" width="792" height="574" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="116" y="291" fill="#1e293b" font-size="27" font-weight="700" text-anchor="start">Phân tử nước</text>
+<text x="116" y="338" fill="#2563eb" font-size="22" font-weight="600" text-anchor="start">Hai liên kết O–H</text>
+<text x="116" y="373" fill="#475569" font-size="18" font-weight="400" text-anchor="start">Mỗi liên kết có một cặp electron chung.</text>
+<g transform="translate(116 405)">
+<title>Minh họa</title>
+<rect x="0" y="0" width="720" height="268" rx="16" fill="#eff6ff" stroke="none"/>
+<g transform="translate(360 111.9) scale(1.7)">
+<path d="M-74 54 L0 -4 L74 54" fill="none" stroke="#64748b" stroke-width="10"/>
+<circle cx="-74" cy="54" r="20" fill="#bfdbfe"/>
+<text x="-74" y="60" fill="#1e293b" font-size="17" font-weight="700" text-anchor="middle">H</text>
+<circle cx="74" cy="54" r="20" fill="#bfdbfe"/>
+<text x="74" y="60" fill="#1e293b" font-size="17" font-weight="700" text-anchor="middle">H</text>
+<circle cx="0" cy="-4" r="30" fill="#dc2626"/>
+<text x="0" y="3" fill="#ffffff" font-size="21" font-weight="700" text-anchor="middle">O</text>
+<text x="0" y="55" fill="#475569" font-size="13" font-weight="600" text-anchor="middle">104,5°</text>
+</g>
+</g>
+<rect x="116" y="715" width="280" height="48" rx="10" fill="#2563eb" stroke="#2563eb"/>
+<text x="256" y="745" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">Đánh dấu đã học</text>
+<rect x="418" y="715" width="228" height="48" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="532" y="745" fill="#2563eb" font-size="16" font-weight="700" text-anchor="middle">Bài tiếp theo</text>
+<rect x="904" y="234" width="456" height="442" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="934" y="290" fill="#1e293b" font-size="24" font-weight="700" text-anchor="start">Nội dung bài học</text>
+<rect x="934" y="323" width="396" height="78" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="948" y="369" fill="#1e293b" font-size="19" font-weight="600" text-anchor="start">01   Cặp electron chung</text>
+<rect x="934" y="420" width="396" height="78" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="948" y="466" fill="#1e293b" font-size="19" font-weight="600" text-anchor="start">02   Mô hình H₂O</text>
+<rect x="934" y="517" width="396" height="78" rx="8" fill="#f0fdf4" stroke="none"/>
+<text x="948" y="563" fill="#15803d" font-size="19" font-weight="600" text-anchor="start">03   Câu hỏi ôn tập</text>
+<text x="904" y="734" fill="#475569" font-size="14" font-weight="700" text-anchor="start">SINH VIÊN   /   HỌC TẬP</text>
+
+
+</g>
+<g transform="translate(1970 86)">
+<title>Mobile 375 × 812</title>
+<rect x="0" y="0" width="375" height="812" rx="0" fill="#f8fafc" stroke="none"/>
+<rect x="0" y="0" width="375" height="60" rx="0" fill="#ffffff" stroke="none"/>
+<circle cx="29" cy="30" r="13" fill="#2563eb"/>
+<text x="29" y="36" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">C</text>
+<text x="52" y="37" fill="#1e293b" font-size="21" font-weight="700" text-anchor="start">ChemStudio</text>
+<text x="355" y="36" fill="#2563eb" font-size="15" font-weight="600" text-anchor="end">Menu   ☰</text>
+<text x="16" y="99" fill="#1e293b" font-size="23" font-weight="700" text-anchor="start">Liên kết cộng hóa trị</text>
+<text x="16" y="129" fill="#475569" font-size="15" font-weight="400" text-anchor="start">Hóa đại cương   /   Chương 2   /   Bài 3</text>
+<rect x="16" y="157" width="343" height="313" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="32" y="189" fill="#1e293b" font-size="18" font-weight="700" text-anchor="start">Phân tử nước</text>
+<text x="32" y="217" fill="#2563eb" font-size="16" font-weight="600" text-anchor="start">Hai liên kết O–H</text>
+<text x="32" y="241" fill="#475569" font-size="15" font-weight="400" text-anchor="start">Mỗi liên kết có một cặp electron chung.</text>
+<g transform="translate(32 258)">
+<title>Minh họa</title>
+<rect x="0" y="0" width="311" height="157" rx="16" fill="#eff6ff" stroke="none"/>
+<g transform="translate(155.5 65.5) scale(1)">
+<path d="M-74 54 L0 -4 L74 54" fill="none" stroke="#64748b" stroke-width="10"/>
+<circle cx="-74" cy="54" r="20" fill="#bfdbfe"/>
+<text x="-74" y="60" fill="#1e293b" font-size="17" font-weight="700" text-anchor="middle">H</text>
+<circle cx="74" cy="54" r="20" fill="#bfdbfe"/>
+<text x="74" y="60" fill="#1e293b" font-size="17" font-weight="700" text-anchor="middle">H</text>
+<circle cx="0" cy="-4" r="30" fill="#dc2626"/>
+<text x="0" y="3" fill="#ffffff" font-size="21" font-weight="700" text-anchor="middle">O</text>
+<text x="0" y="55" fill="#475569" font-size="13" font-weight="600" text-anchor="middle">104,5°</text>
+</g>
+</g>
+<text x="32" y="448" fill="#2563eb" font-size="15" font-weight="700" text-anchor="start">Bài tiếp theo  →</text>
+<rect x="16" y="483" width="343" height="229" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="32" y="517" fill="#1e293b" font-size="19" font-weight="700" text-anchor="start">Nội dung bài học</text>
+<rect x="32" y="537" width="311" height="43" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="46" y="564" fill="#1e293b" font-size="15" font-weight="600" text-anchor="start">01   Cặp electron chung</text>
+<rect x="32" y="588" width="311" height="43" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="46" y="615" fill="#1e293b" font-size="15" font-weight="600" text-anchor="start">02   Mô hình H₂O</text>
+<rect x="32" y="639" width="311" height="43" rx="8" fill="#f0fdf4" stroke="none"/>
+<text x="46" y="666" fill="#15803d" font-size="15" font-weight="600" text-anchor="start">03   Câu hỏi ôn tập</text>
+<rect x="16" y="739" width="343" height="48" rx="10" fill="#2563eb" stroke="#2563eb"/>
+<text x="187.5" y="769" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">Đánh dấu đã học</text>
+</g>
+</g>
+<g transform="translate(0 4120)">
+<title>equation-balancer</title>
+<text x="32" y="54" fill="#475569" font-size="21" font-weight="700" text-anchor="start">05    /    WIREFRAME</text>
+<text x="490" y="54" fill="#1e293b" font-size="28" font-weight="700" text-anchor="start">equation-balancer.html     /     Cân bằng phương trình</text>
+<text x="1970" y="54" fill="#475569" font-size="20" font-weight="700" text-anchor="start">MOBILE    /    375 PX</text>
+<g transform="translate(32 86)">
+<title>Wireframe</title>
+<rect x="0" y="0" width="420" height="812" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="20" width="380" height="50" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="36" y="51" fill="#475569" font-size="16" font-weight="600" text-anchor="start">Logo                                  Điều hướng</text>
+<text x="20" y="115" fill="#1e293b" font-size="23" font-weight="700" text-anchor="start">Cân bằng phương trình</text>
+<rect x="20" y="138" width="260" height="9" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="176" width="380" height="74" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="210" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Phản ứng tạo nước</text>
+<rect x="40" y="226" width="315" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="266" width="380" height="205" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="300" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Ô nhập và hệ số</text>
+<path d="M40 320 L380 449 M40 449 L380 320" stroke="#94a3b8"/>
+<rect x="20" y="487" width="380" height="148" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="521" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Kiểm tra hai vế</text>
+<rect x="40" y="537" width="315" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="40" y="567" width="276" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="40" y="597" width="237" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="664" width="380" height="54" rx="6" fill="#475569" stroke="none"/>
+<text x="210" y="698" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">Kiểm tra hệ số</text>
+<text x="210" y="765" fill="#475569" font-size="16" font-weight="600" text-anchor="middle">Sửa phản ứng</text>
+</g>
+<g transform="translate(490 86)">
+<title>Desktop 1440 × 900</title>
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#f8fafc" stroke="none"/>
+<rect x="0" y="0" width="1440" height="84" rx="0" fill="#ffffff" stroke="none"/>
+<circle cx="93" cy="42" r="13" fill="#2563eb"/>
+<text x="93" y="48" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">C</text>
+<text x="116" y="49" fill="#1e293b" font-size="21" font-weight="700" text-anchor="start">ChemStudio</text>
+<text x="317" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Trang chủ</text>
+<text x="431" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Khóa học</text>
+<text x="545" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Thư viện</text>
+<text x="659" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Học bài</text>
+<text x="773" y="49" fill="#2563eb" font-size="16" font-weight="700" text-anchor="start">Cân bằng</text>
+<rect x="773" y="79" width="68" height="4" rx="1" fill="#2563eb" stroke="none"/>
+<text x="887" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Luyện tập</text>
+<text x="1001" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Kiểm tra</text>
+<text x="1115" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Tiến độ</text>
+<rect x="1230" y="18" width="130" height="48" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="1295" y="48" fill="#2563eb" font-size="16" font-weight="700" text-anchor="middle">Hồ sơ</text>
+<text x="80" y="151" fill="#1e293b" font-size="38" font-weight="700" text-anchor="start">Cân bằng phương trình</text>
+<text x="80" y="192" fill="#475569" font-size="20" font-weight="400" text-anchor="start">Nhập phản ứng và kiểm tra hệ số</text>
+<rect x="80" y="234" width="792" height="574" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="116" y="291" fill="#1e293b" font-size="27" font-weight="700" text-anchor="start">Phản ứng tạo nước</text>
+<text x="116" y="338" fill="#2563eb" font-size="22" font-weight="600" text-anchor="start">H₂ + O₂ → H₂O</text>
+<text x="116" y="373" fill="#475569" font-size="18" font-weight="400" text-anchor="start">Hệ số lần lượt là 2, 1 và 2.</text>
+<g transform="translate(116 405)">
+<title>Minh họa</title>
+<rect x="0" y="0" width="720" height="268" rx="16" fill="#eff6ff" stroke="none"/>
+<text x="360" y="105" fill="#475569" font-size="13" font-weight="700" text-anchor="middle">PHƯƠNG TRÌNH SAU CÂN BẰNG</text>
+<rect x="16" y="125" width="688" height="64" rx="10" fill="#ffffff" stroke="#93c5fd"/>
+<text x="360" y="165" fill="#2563eb" font-size="32" font-weight="700" text-anchor="middle">2H₂ + O₂ → 2H₂O</text>
+</g>
+<rect x="116" y="715" width="280" height="48" rx="10" fill="#2563eb" stroke="#2563eb"/>
+<text x="256" y="745" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">Kiểm tra hệ số</text>
+<rect x="418" y="715" width="228" height="48" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="532" y="745" fill="#2563eb" font-size="16" font-weight="700" text-anchor="middle">Sửa phản ứng</text>
+<rect x="904" y="234" width="456" height="442" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="934" y="290" fill="#1e293b" font-size="24" font-weight="700" text-anchor="start">Kiểm tra hai vế</text>
+<rect x="934" y="323" width="396" height="78" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="948" y="369" fill="#1e293b" font-size="19" font-weight="600" text-anchor="start">H     4 nguyên tử mỗi vế</text>
+<rect x="934" y="420" width="396" height="78" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="948" y="466" fill="#1e293b" font-size="19" font-weight="600" text-anchor="start">O     2 nguyên tử mỗi vế</text>
+<rect x="934" y="517" width="396" height="78" rx="8" fill="#f0fdf4" stroke="none"/>
+<text x="948" y="563" fill="#15803d" font-size="19" font-weight="600" text-anchor="start">Đã cân bằng</text>
+<text x="904" y="734" fill="#475569" font-size="14" font-weight="700" text-anchor="start">SINH VIÊN   /   HỌC TẬP</text>
+
+
+</g>
+<g transform="translate(1970 86)">
+<title>Mobile 375 × 812</title>
+<rect x="0" y="0" width="375" height="812" rx="0" fill="#f8fafc" stroke="none"/>
+<rect x="0" y="0" width="375" height="60" rx="0" fill="#ffffff" stroke="none"/>
+<circle cx="29" cy="30" r="13" fill="#2563eb"/>
+<text x="29" y="36" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">C</text>
+<text x="52" y="37" fill="#1e293b" font-size="21" font-weight="700" text-anchor="start">ChemStudio</text>
+<text x="355" y="36" fill="#2563eb" font-size="15" font-weight="600" text-anchor="end">Menu   ☰</text>
+<text x="16" y="99" fill="#1e293b" font-size="23" font-weight="700" text-anchor="start">Cân bằng phương trình</text>
+<text x="16" y="129" fill="#475569" font-size="15" font-weight="400" text-anchor="start">Nhập phản ứng và kiểm tra hệ số</text>
+<rect x="16" y="157" width="343" height="313" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="32" y="189" fill="#1e293b" font-size="18" font-weight="700" text-anchor="start">Phản ứng tạo nước</text>
+<text x="32" y="217" fill="#2563eb" font-size="16" font-weight="600" text-anchor="start">H₂ + O₂ → H₂O</text>
+<text x="32" y="241" fill="#475569" font-size="15" font-weight="400" text-anchor="start">Hệ số lần lượt là 2, 1 và 2.</text>
+<g transform="translate(32 258)">
+<title>Minh họa</title>
+<rect x="0" y="0" width="311" height="157" rx="16" fill="#eff6ff" stroke="none"/>
+<text x="155.5" y="49.5" fill="#475569" font-size="13" font-weight="700" text-anchor="middle">PHƯƠNG TRÌNH SAU CÂN BẰNG</text>
+<rect x="16" y="69.5" width="279" height="64" rx="10" fill="#ffffff" stroke="#93c5fd"/>
+<text x="155.5" y="109.5" fill="#2563eb" font-size="22" font-weight="700" text-anchor="middle">2H₂ + O₂ → 2H₂O</text>
+</g>
+<text x="32" y="448" fill="#2563eb" font-size="15" font-weight="700" text-anchor="start">Sửa phản ứng  →</text>
+<rect x="16" y="483" width="343" height="229" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="32" y="517" fill="#1e293b" font-size="19" font-weight="700" text-anchor="start">Kiểm tra hai vế</text>
+<rect x="32" y="537" width="311" height="43" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="46" y="564" fill="#1e293b" font-size="15" font-weight="600" text-anchor="start">H     4 nguyên tử mỗi vế</text>
+<rect x="32" y="588" width="311" height="43" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="46" y="615" fill="#1e293b" font-size="15" font-weight="600" text-anchor="start">O     2 nguyên tử mỗi vế</text>
+<rect x="32" y="639" width="311" height="43" rx="8" fill="#f0fdf4" stroke="none"/>
+<text x="46" y="666" fill="#15803d" font-size="15" font-weight="600" text-anchor="start">Đã cân bằng</text>
+<rect x="16" y="739" width="343" height="48" rx="10" fill="#2563eb" stroke="#2563eb"/>
+<text x="187.5" y="769" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">Kiểm tra hệ số</text>
+</g>
+</g>
+<g transform="translate(0 5150)">
+<title>practice</title>
+<text x="32" y="54" fill="#475569" font-size="21" font-weight="700" text-anchor="start">06    /    WIREFRAME</text>
+<text x="490" y="54" fill="#1e293b" font-size="28" font-weight="700" text-anchor="start">practice.html     /     Luyện tập tính mol</text>
+<text x="1970" y="54" fill="#475569" font-size="20" font-weight="700" text-anchor="start">MOBILE    /    375 PX</text>
+<g transform="translate(32 86)">
+<title>Wireframe</title>
+<rect x="0" y="0" width="420" height="812" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="20" width="380" height="50" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="36" y="51" fill="#475569" font-size="16" font-weight="600" text-anchor="start">Logo                                  Điều hướng</text>
+<text x="20" y="115" fill="#1e293b" font-size="23" font-weight="700" text-anchor="start">Luyện tập tính mol</text>
+<rect x="20" y="138" width="260" height="9" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="176" width="380" height="74" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="210" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Tính số mol NaCl</text>
+<rect x="40" y="226" width="315" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="266" width="380" height="205" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="300" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Ô trả lời</text>
+<path d="M40 320 L380 449 M40 449 L380 320" stroke="#94a3b8"/>
+<rect x="20" y="487" width="380" height="148" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="521" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Lời giải</text>
+<rect x="40" y="537" width="315" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="40" y="567" width="276" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="40" y="597" width="237" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="664" width="380" height="54" rx="6" fill="#475569" stroke="none"/>
+<text x="210" y="698" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">Kiểm tra đáp án</text>
+<text x="210" y="765" fill="#475569" font-size="16" font-weight="600" text-anchor="middle">Bài tiếp theo</text>
+</g>
+<g transform="translate(490 86)">
+<title>Desktop 1440 × 900</title>
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#f8fafc" stroke="none"/>
+<rect x="0" y="0" width="1440" height="84" rx="0" fill="#ffffff" stroke="none"/>
+<circle cx="93" cy="42" r="13" fill="#2563eb"/>
+<text x="93" y="48" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">C</text>
+<text x="116" y="49" fill="#1e293b" font-size="21" font-weight="700" text-anchor="start">ChemStudio</text>
+<text x="317" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Trang chủ</text>
+<text x="431" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Khóa học</text>
+<text x="545" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Thư viện</text>
+<text x="659" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Học bài</text>
+<text x="773" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Cân bằng</text>
+<text x="887" y="49" fill="#2563eb" font-size="16" font-weight="700" text-anchor="start">Luyện tập</text>
+<rect x="887" y="79" width="68" height="4" rx="1" fill="#2563eb" stroke="none"/>
+<text x="1001" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Kiểm tra</text>
+<text x="1115" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Tiến độ</text>
+<rect x="1230" y="18" width="130" height="48" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="1295" y="48" fill="#2563eb" font-size="16" font-weight="700" text-anchor="middle">Hồ sơ</text>
+<text x="80" y="151" fill="#1e293b" font-size="38" font-weight="700" text-anchor="start">Luyện tập tính mol</text>
+<text x="80" y="192" fill="#475569" font-size="20" font-weight="400" text-anchor="start">Bài tập 03 / 10   ·   Dung dịch</text>
+<rect x="80" y="234" width="792" height="574" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="116" y="291" fill="#1e293b" font-size="27" font-weight="700" text-anchor="start">Tính số mol NaCl</text>
+<text x="116" y="338" fill="#2563eb" font-size="22" font-weight="600" text-anchor="start">V = 250 mL    ·    C = 0,4 mol/L</text>
+<text x="116" y="373" fill="#475569" font-size="18" font-weight="400" text-anchor="start">Nhập số mol, làm tròn đến 0,01.</text>
+<g transform="translate(116 405)">
+<title>Minh họa</title>
+<rect x="0" y="0" width="720" height="268" rx="16" fill="#eff6ff" stroke="none"/>
+<text x="360" y="105" fill="#475569" font-size="13" font-weight="700" text-anchor="middle">ĐÁP ÁN CỦA BẠN</text>
+<rect x="16" y="125" width="688" height="64" rx="10" fill="#ffffff" stroke="#93c5fd"/>
+<text x="360" y="165" fill="#2563eb" font-size="32" font-weight="700" text-anchor="middle">0,10 mol</text>
+</g>
+<rect x="116" y="715" width="280" height="48" rx="10" fill="#2563eb" stroke="#2563eb"/>
+<text x="256" y="745" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">Kiểm tra đáp án</text>
+<rect x="418" y="715" width="228" height="48" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="532" y="745" fill="#2563eb" font-size="16" font-weight="700" text-anchor="middle">Bài tiếp theo</text>
+<rect x="904" y="234" width="456" height="442" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="934" y="290" fill="#1e293b" font-size="24" font-weight="700" text-anchor="start">Lời giải</text>
+<rect x="934" y="323" width="396" height="78" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="948" y="369" fill="#1e293b" font-size="19" font-weight="600" text-anchor="start">Đổi 250 mL = 0,25 L</text>
+<rect x="934" y="420" width="396" height="78" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="948" y="466" fill="#1e293b" font-size="19" font-weight="600" text-anchor="start">n = C × V</text>
+<rect x="934" y="517" width="396" height="78" rx="8" fill="#f0fdf4" stroke="none"/>
+<text x="948" y="563" fill="#15803d" font-size="19" font-weight="600" text-anchor="start">0,4 × 0,25 = 0,10 mol</text>
+<text x="904" y="734" fill="#475569" font-size="14" font-weight="700" text-anchor="start">SINH VIÊN   /   HỌC TẬP</text>
+
+
+</g>
+<g transform="translate(1970 86)">
+<title>Mobile 375 × 812</title>
+<rect x="0" y="0" width="375" height="812" rx="0" fill="#f8fafc" stroke="none"/>
+<rect x="0" y="0" width="375" height="60" rx="0" fill="#ffffff" stroke="none"/>
+<circle cx="29" cy="30" r="13" fill="#2563eb"/>
+<text x="29" y="36" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">C</text>
+<text x="52" y="37" fill="#1e293b" font-size="21" font-weight="700" text-anchor="start">ChemStudio</text>
+<text x="355" y="36" fill="#2563eb" font-size="15" font-weight="600" text-anchor="end">Menu   ☰</text>
+<text x="16" y="99" fill="#1e293b" font-size="23" font-weight="700" text-anchor="start">Luyện tập tính mol</text>
+<text x="16" y="129" fill="#475569" font-size="15" font-weight="400" text-anchor="start">Bài tập 03 / 10   ·   Dung dịch</text>
+<rect x="16" y="157" width="343" height="313" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="32" y="189" fill="#1e293b" font-size="18" font-weight="700" text-anchor="start">Tính số mol NaCl</text>
+<text x="32" y="217" fill="#2563eb" font-size="16" font-weight="600" text-anchor="start">V = 250 mL    ·    C = 0,4 mol/L</text>
+<text x="32" y="241" fill="#475569" font-size="15" font-weight="400" text-anchor="start">Nhập số mol, làm tròn đến 0,01.</text>
+<g transform="translate(32 258)">
+<title>Minh họa</title>
+<rect x="0" y="0" width="311" height="157" rx="16" fill="#eff6ff" stroke="none"/>
+<text x="155.5" y="49.5" fill="#475569" font-size="13" font-weight="700" text-anchor="middle">ĐÁP ÁN CỦA BẠN</text>
+<rect x="16" y="69.5" width="279" height="64" rx="10" fill="#ffffff" stroke="#93c5fd"/>
+<text x="155.5" y="109.5" fill="#2563eb" font-size="22" font-weight="700" text-anchor="middle">0,10 mol</text>
+</g>
+<text x="32" y="448" fill="#2563eb" font-size="15" font-weight="700" text-anchor="start">Bài tiếp theo  →</text>
+<rect x="16" y="483" width="343" height="229" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="32" y="517" fill="#1e293b" font-size="19" font-weight="700" text-anchor="start">Lời giải</text>
+<rect x="32" y="537" width="311" height="43" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="46" y="564" fill="#1e293b" font-size="15" font-weight="600" text-anchor="start">Đổi 250 mL = 0,25 L</text>
+<rect x="32" y="588" width="311" height="43" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="46" y="615" fill="#1e293b" font-size="15" font-weight="600" text-anchor="start">n = C × V</text>
+<rect x="32" y="639" width="311" height="43" rx="8" fill="#f0fdf4" stroke="none"/>
+<text x="46" y="666" fill="#15803d" font-size="15" font-weight="600" text-anchor="start">0,4 × 0,25 = 0,10 mol</text>
+<rect x="16" y="739" width="343" height="48" rx="10" fill="#2563eb" stroke="#2563eb"/>
+<text x="187.5" y="769" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">Kiểm tra đáp án</text>
+</g>
+</g>
+<g transform="translate(0 6180)">
+<title>exam-taking</title>
+<text x="32" y="54" fill="#475569" font-size="21" font-weight="700" text-anchor="start">07    /    WIREFRAME</text>
+<text x="490" y="54" fill="#1e293b" font-size="28" font-weight="700" text-anchor="start">exam-taking.html     /     Kiểm tra chương 2</text>
+<text x="1970" y="54" fill="#475569" font-size="20" font-weight="700" text-anchor="start">MOBILE    /    375 PX</text>
+<g transform="translate(32 86)">
+<title>Wireframe</title>
+<rect x="0" y="0" width="420" height="812" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="20" width="380" height="50" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="36" y="51" fill="#475569" font-size="16" font-weight="600" text-anchor="start">Logo                                  Điều hướng</text>
+<text x="20" y="115" fill="#1e293b" font-size="23" font-weight="700" text-anchor="start">Kiểm tra chương 2</text>
+<rect x="20" y="138" width="260" height="9" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="176" width="380" height="74" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="210" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Chọn một đáp án</text>
+<rect x="40" y="226" width="315" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="266" width="380" height="205" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="300" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Bốn lựa chọn</text>
+<path d="M40 320 L380 449 M40 449 L380 320" stroke="#94a3b8"/>
+<rect x="20" y="487" width="380" height="148" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="521" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Tiến độ làm bài</text>
+<rect x="40" y="537" width="315" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="40" y="567" width="276" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="40" y="597" width="237" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="664" width="380" height="54" rx="6" fill="#475569" stroke="none"/>
+<text x="210" y="698" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">Câu tiếp theo</text>
+<text x="210" y="765" fill="#475569" font-size="16" font-weight="600" text-anchor="middle">Nộp bài</text>
+</g>
+<g transform="translate(490 86)">
+<title>Desktop 1440 × 900</title>
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#f8fafc" stroke="none"/>
+<rect x="0" y="0" width="1440" height="84" rx="0" fill="#ffffff" stroke="none"/>
+<circle cx="93" cy="42" r="13" fill="#2563eb"/>
+<text x="93" y="48" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">C</text>
+<text x="116" y="49" fill="#1e293b" font-size="21" font-weight="700" text-anchor="start">ChemStudio</text>
+<text x="317" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Trang chủ</text>
+<text x="431" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Khóa học</text>
+<text x="545" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Thư viện</text>
+<text x="659" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Học bài</text>
+<text x="773" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Cân bằng</text>
+<text x="887" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Luyện tập</text>
+<text x="1001" y="49" fill="#2563eb" font-size="16" font-weight="700" text-anchor="start">Kiểm tra</text>
+<rect x="1001" y="79" width="68" height="4" rx="1" fill="#2563eb" stroke="none"/>
+<text x="1115" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Tiến độ</text>
+<rect x="1230" y="18" width="130" height="48" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="1295" y="48" fill="#2563eb" font-size="16" font-weight="700" text-anchor="middle">Hồ sơ</text>
+<text x="80" y="151" fill="#1e293b" font-size="38" font-weight="700" text-anchor="start">Kiểm tra chương 2</text>
+<text x="80" y="192" fill="#475569" font-size="20" font-weight="400" text-anchor="start">Câu 04 / 10   ·   Còn lại 12 phút 30 giây</text>
+<rect x="80" y="234" width="792" height="574" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="116" y="291" fill="#1e293b" font-size="27" font-weight="700" text-anchor="start">Chọn một đáp án</text>
+<text x="116" y="338" fill="#2563eb" font-size="22" font-weight="600" text-anchor="start">Khối lượng mol của H₂O?</text>
+<text x="116" y="373" fill="#475569" font-size="18" font-weight="400" text-anchor="start">Cho H = 1 và O = 16.</text>
+<g transform="translate(116 405)">
+<title>Minh họa</title>
+<rect x="0" y="0" width="720" height="268" rx="16" fill="#eff6ff" stroke="none"/>
+<rect x="9" y="10" width="346" height="118" rx="8" fill="#ffffff" stroke="none"/>
+<text x="19" y="75" fill="#1e293b" font-size="20" font-weight="600" text-anchor="start">A    16 g/mol</text>
+<rect x="365" y="10" width="346" height="118" rx="8" fill="#2563eb" stroke="none"/>
+<text x="375" y="75" fill="#ffffff" font-size="20" font-weight="600" text-anchor="start">B    18 g/mol</text>
+<rect x="9" y="140" width="346" height="118" rx="8" fill="#ffffff" stroke="none"/>
+<text x="19" y="205" fill="#1e293b" font-size="20" font-weight="600" text-anchor="start">C    20 g/mol</text>
+<rect x="365" y="140" width="346" height="118" rx="8" fill="#ffffff" stroke="none"/>
+<text x="375" y="205" fill="#1e293b" font-size="20" font-weight="600" text-anchor="start">D    32 g/mol</text>
+</g>
+<rect x="116" y="715" width="280" height="48" rx="10" fill="#2563eb" stroke="#2563eb"/>
+<text x="256" y="745" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">Câu tiếp theo</text>
+<rect x="418" y="715" width="228" height="48" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="532" y="745" fill="#2563eb" font-size="16" font-weight="700" text-anchor="middle">Nộp bài</text>
+<rect x="904" y="234" width="456" height="442" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="934" y="290" fill="#1e293b" font-size="24" font-weight="700" text-anchor="start">Tiến độ làm bài</text>
+<rect x="934" y="323" width="396" height="78" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="948" y="369" fill="#1e293b" font-size="19" font-weight="600" text-anchor="start">Đã trả lời     4 / 10</text>
+<rect x="934" y="420" width="396" height="78" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="948" y="466" fill="#1e293b" font-size="19" font-weight="600" text-anchor="start">Chưa trả lời     6 câu</text>
+<rect x="934" y="517" width="396" height="78" rx="8" fill="#f0fdf4" stroke="none"/>
+<text x="948" y="563" fill="#15803d" font-size="19" font-weight="600" text-anchor="start">Nộp bài để xem điểm</text>
+<text x="904" y="734" fill="#475569" font-size="14" font-weight="700" text-anchor="start">SINH VIÊN   /   HỌC TẬP</text>
+
+
+</g>
+<g transform="translate(1970 86)">
+<title>Mobile 375 × 812</title>
+<rect x="0" y="0" width="375" height="812" rx="0" fill="#f8fafc" stroke="none"/>
+<rect x="0" y="0" width="375" height="60" rx="0" fill="#ffffff" stroke="none"/>
+<circle cx="29" cy="30" r="13" fill="#2563eb"/>
+<text x="29" y="36" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">C</text>
+<text x="52" y="37" fill="#1e293b" font-size="21" font-weight="700" text-anchor="start">ChemStudio</text>
+<text x="355" y="36" fill="#2563eb" font-size="15" font-weight="600" text-anchor="end">Menu   ☰</text>
+<text x="16" y="99" fill="#1e293b" font-size="23" font-weight="700" text-anchor="start">Kiểm tra chương 2</text>
+<text x="16" y="129" fill="#475569" font-size="15" font-weight="400" text-anchor="start">Câu 04 / 10   ·   Còn lại 12 phút 30 giây</text>
+<rect x="16" y="157" width="343" height="313" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="32" y="189" fill="#1e293b" font-size="18" font-weight="700" text-anchor="start">Chọn một đáp án</text>
+<text x="32" y="217" fill="#2563eb" font-size="16" font-weight="600" text-anchor="start">Khối lượng mol của H₂O?</text>
+<text x="32" y="241" fill="#475569" font-size="15" font-weight="400" text-anchor="start">Cho H = 1 và O = 16.</text>
+<g transform="translate(32 258)">
+<title>Minh họa</title>
+<rect x="0" y="0" width="311" height="157" rx="16" fill="#eff6ff" stroke="none"/>
+<rect x="9" y="10" width="141.5" height="62.5" rx="8" fill="#ffffff" stroke="none"/>
+<text x="19" y="47.25" fill="#1e293b" font-size="14" font-weight="600" text-anchor="start">A    16 g/mol</text>
+<rect x="160.5" y="10" width="141.5" height="62.5" rx="8" fill="#2563eb" stroke="none"/>
+<text x="170.5" y="47.25" fill="#ffffff" font-size="14" font-weight="600" text-anchor="start">B    18 g/mol</text>
+<rect x="9" y="84.5" width="141.5" height="62.5" rx="8" fill="#ffffff" stroke="none"/>
+<text x="19" y="121.75" fill="#1e293b" font-size="14" font-weight="600" text-anchor="start">C    20 g/mol</text>
+<rect x="160.5" y="84.5" width="141.5" height="62.5" rx="8" fill="#ffffff" stroke="none"/>
+<text x="170.5" y="121.75" fill="#1e293b" font-size="14" font-weight="600" text-anchor="start">D    32 g/mol</text>
+</g>
+<text x="32" y="448" fill="#2563eb" font-size="15" font-weight="700" text-anchor="start">Nộp bài  →</text>
+<rect x="16" y="483" width="343" height="229" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="32" y="517" fill="#1e293b" font-size="19" font-weight="700" text-anchor="start">Tiến độ làm bài</text>
+<rect x="32" y="537" width="311" height="43" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="46" y="564" fill="#1e293b" font-size="15" font-weight="600" text-anchor="start">Đã trả lời     4 / 10</text>
+<rect x="32" y="588" width="311" height="43" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="46" y="615" fill="#1e293b" font-size="15" font-weight="600" text-anchor="start">Chưa trả lời     6 câu</text>
+<rect x="32" y="639" width="311" height="43" rx="8" fill="#f0fdf4" stroke="none"/>
+<text x="46" y="666" fill="#15803d" font-size="15" font-weight="600" text-anchor="start">Nộp bài để xem điểm</text>
+<rect x="16" y="739" width="343" height="48" rx="10" fill="#2563eb" stroke="#2563eb"/>
+<text x="187.5" y="769" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">Câu tiếp theo</text>
+</g>
+</g>
+<g transform="translate(0 7210)">
+<title>my-progress</title>
+<text x="32" y="54" fill="#475569" font-size="21" font-weight="700" text-anchor="start">08    /    WIREFRAME</text>
+<text x="490" y="54" fill="#1e293b" font-size="28" font-weight="700" text-anchor="start">my-progress.html     /     Điểm và tiến độ</text>
+<text x="1970" y="54" fill="#475569" font-size="20" font-weight="700" text-anchor="start">MOBILE    /    375 PX</text>
+<g transform="translate(32 86)">
+<title>Wireframe</title>
+<rect x="0" y="0" width="420" height="812" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="20" width="380" height="50" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="36" y="51" fill="#475569" font-size="16" font-weight="600" text-anchor="start">Logo                                  Điều hướng</text>
+<text x="20" y="115" fill="#1e293b" font-size="23" font-weight="700" text-anchor="start">Điểm và tiến độ</text>
+<rect x="20" y="138" width="260" height="9" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="176" width="380" height="74" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="210" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Tiến độ theo chương</text>
+<rect x="40" y="226" width="315" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="266" width="380" height="205" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="300" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Biểu đồ theo chương</text>
+<path d="M40 320 L380 449 M40 449 L380 320" stroke="#94a3b8"/>
+<rect x="20" y="487" width="380" height="148" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="521" fill="#475569" font-size="17" font-weight="600" text-anchor="start">Lịch sử kiểm tra</text>
+<rect x="40" y="537" width="315" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="40" y="567" width="276" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="40" y="597" width="237" height="8" rx="3" fill="#cbd5e1" stroke="none"/>
+<rect x="20" y="664" width="380" height="54" rx="6" fill="#475569" stroke="none"/>
+<text x="210" y="698" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">Tiếp tục học</text>
+<text x="210" y="765" fill="#475569" font-size="16" font-weight="600" text-anchor="middle">Xem bảng điểm</text>
+</g>
+<g transform="translate(490 86)">
+<title>Desktop 1440 × 900</title>
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#f8fafc" stroke="none"/>
+<rect x="0" y="0" width="1440" height="84" rx="0" fill="#ffffff" stroke="none"/>
+<circle cx="93" cy="42" r="13" fill="#2563eb"/>
+<text x="93" y="48" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">C</text>
+<text x="116" y="49" fill="#1e293b" font-size="21" font-weight="700" text-anchor="start">ChemStudio</text>
+<text x="317" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Trang chủ</text>
+<text x="431" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Khóa học</text>
+<text x="545" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Thư viện</text>
+<text x="659" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Học bài</text>
+<text x="773" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Cân bằng</text>
+<text x="887" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Luyện tập</text>
+<text x="1001" y="49" fill="#475569" font-size="16" font-weight="400" text-anchor="start">Kiểm tra</text>
+<text x="1115" y="49" fill="#2563eb" font-size="16" font-weight="700" text-anchor="start">Tiến độ</text>
+<rect x="1115" y="79" width="68" height="4" rx="1" fill="#2563eb" stroke="none"/>
+<rect x="1230" y="18" width="130" height="48" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="1295" y="48" fill="#2563eb" font-size="16" font-weight="700" text-anchor="middle">Hồ sơ</text>
+<text x="80" y="151" fill="#1e293b" font-size="38" font-weight="700" text-anchor="start">Điểm và tiến độ</text>
+<text x="80" y="192" fill="#475569" font-size="20" font-weight="400" text-anchor="start">Hóa đại cương   ·   Học kỳ 1</text>
+<rect x="80" y="234" width="792" height="574" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="116" y="291" fill="#1e293b" font-size="27" font-weight="700" text-anchor="start">Tiến độ theo chương</text>
+<text x="116" y="338" fill="#2563eb" font-size="22" font-weight="600" text-anchor="start">Hoàn thành 9 / 12 bài</text>
+<text x="116" y="373" fill="#475569" font-size="18" font-weight="400" text-anchor="start">Điểm trung bình     8,5 / 10</text>
+<g transform="translate(116 405)">
+<title>Minh họa</title>
+<rect x="0" y="0" width="720" height="268" rx="16" fill="#eff6ff" stroke="none"/>
+<text x="18" y="26" fill="#1e293b" font-size="18" font-weight="600" text-anchor="start">Chương 1     100%</text>
+<rect x="18" y="35" width="684" height="9" rx="4" fill="#dbeafe" stroke="none"/>
+<rect x="18" y="35" width="684" height="9" rx="4" fill="#2563eb" stroke="none"/>
+<text x="18" y="115.33333333333333" fill="#1e293b" font-size="18" font-weight="600" text-anchor="start">Chương 2     75%</text>
+<rect x="18" y="124.33333333333333" width="684" height="9" rx="4" fill="#dbeafe" stroke="none"/>
+<rect x="18" y="124.33333333333333" width="513" height="9" rx="4" fill="#2563eb" stroke="none"/>
+<text x="18" y="204.66666666666666" fill="#1e293b" font-size="18" font-weight="600" text-anchor="start">Chương 3     50%</text>
+<rect x="18" y="213.66666666666666" width="684" height="9" rx="4" fill="#dbeafe" stroke="none"/>
+<rect x="18" y="213.66666666666666" width="342" height="9" rx="4" fill="#2563eb" stroke="none"/>
+</g>
+<rect x="116" y="715" width="280" height="48" rx="10" fill="#2563eb" stroke="#2563eb"/>
+<text x="256" y="745" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">Tiếp tục học</text>
+<rect x="418" y="715" width="228" height="48" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="532" y="745" fill="#2563eb" font-size="16" font-weight="700" text-anchor="middle">Xem bảng điểm</text>
+<rect x="904" y="234" width="456" height="442" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="934" y="290" fill="#1e293b" font-size="24" font-weight="700" text-anchor="start">Lịch sử kiểm tra</text>
+<rect x="934" y="323" width="396" height="78" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="948" y="369" fill="#1e293b" font-size="19" font-weight="600" text-anchor="start">Chương 1     9,0 / 10</text>
+<rect x="934" y="420" width="396" height="78" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="948" y="466" fill="#1e293b" font-size="19" font-weight="600" text-anchor="start">Chương 2     8,0 / 10</text>
+<rect x="934" y="517" width="396" height="78" rx="8" fill="#f0fdf4" stroke="none"/>
+<text x="948" y="563" fill="#15803d" font-size="19" font-weight="600" text-anchor="start">Xem chi tiết từng bài</text>
+<text x="904" y="734" fill="#475569" font-size="14" font-weight="700" text-anchor="start">SINH VIÊN   /   HỌC TẬP</text>
+
+
+</g>
+<g transform="translate(1970 86)">
+<title>Mobile 375 × 812</title>
+<rect x="0" y="0" width="375" height="812" rx="0" fill="#f8fafc" stroke="none"/>
+<rect x="0" y="0" width="375" height="60" rx="0" fill="#ffffff" stroke="none"/>
+<circle cx="29" cy="30" r="13" fill="#2563eb"/>
+<text x="29" y="36" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">C</text>
+<text x="52" y="37" fill="#1e293b" font-size="21" font-weight="700" text-anchor="start">ChemStudio</text>
+<text x="355" y="36" fill="#2563eb" font-size="15" font-weight="600" text-anchor="end">Menu   ☰</text>
+<text x="16" y="99" fill="#1e293b" font-size="23" font-weight="700" text-anchor="start">Điểm và tiến độ</text>
+<text x="16" y="129" fill="#475569" font-size="15" font-weight="400" text-anchor="start">Hóa đại cương   ·   Học kỳ 1</text>
+<rect x="16" y="157" width="343" height="313" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="32" y="189" fill="#1e293b" font-size="18" font-weight="700" text-anchor="start">Tiến độ theo chương</text>
+<text x="32" y="217" fill="#2563eb" font-size="16" font-weight="600" text-anchor="start">Hoàn thành 9 / 12 bài</text>
+<text x="32" y="241" fill="#475569" font-size="15" font-weight="400" text-anchor="start">Điểm trung bình     8,5 / 10</text>
+<g transform="translate(32 258)">
+<title>Minh họa</title>
+<rect x="0" y="0" width="311" height="157" rx="16" fill="#eff6ff" stroke="none"/>
+<text x="18" y="26" fill="#1e293b" font-size="14" font-weight="600" text-anchor="start">Chương 1     100%</text>
+<rect x="18" y="35" width="275" height="9" rx="4" fill="#dbeafe" stroke="none"/>
+<rect x="18" y="35" width="275" height="9" rx="4" fill="#2563eb" stroke="none"/>
+<text x="18" y="78.33333333333334" fill="#1e293b" font-size="14" font-weight="600" text-anchor="start">Chương 2     75%</text>
+<rect x="18" y="87.33333333333334" width="275" height="9" rx="4" fill="#dbeafe" stroke="none"/>
+<rect x="18" y="87.33333333333334" width="206.25" height="9" rx="4" fill="#2563eb" stroke="none"/>
+<text x="18" y="130.66666666666669" fill="#1e293b" font-size="14" font-weight="600" text-anchor="start">Chương 3     50%</text>
+<rect x="18" y="139.66666666666669" width="275" height="9" rx="4" fill="#dbeafe" stroke="none"/>
+<rect x="18" y="139.66666666666669" width="137.5" height="9" rx="4" fill="#2563eb" stroke="none"/>
+</g>
+<text x="32" y="448" fill="#2563eb" font-size="15" font-weight="700" text-anchor="start">Xem bảng điểm  →</text>
+<rect x="16" y="483" width="343" height="229" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="32" y="517" fill="#1e293b" font-size="19" font-weight="700" text-anchor="start">Lịch sử kiểm tra</text>
+<rect x="32" y="537" width="311" height="43" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="46" y="564" fill="#1e293b" font-size="15" font-weight="600" text-anchor="start">Chương 1     9,0 / 10</text>
+<rect x="32" y="588" width="311" height="43" rx="8" fill="#f8fafc" stroke="none"/>
+<text x="46" y="615" fill="#1e293b" font-size="15" font-weight="600" text-anchor="start">Chương 2     8,0 / 10</text>
+<rect x="32" y="639" width="311" height="43" rx="8" fill="#f0fdf4" stroke="none"/>
+<text x="46" y="666" fill="#15803d" font-size="15" font-weight="600" text-anchor="start">Xem chi tiết từng bài</text>
+<rect x="16" y="739" width="343" height="48" rx="10" fill="#2563eb" stroke="#2563eb"/>
+<text x="187.5" y="769" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">Tiếp tục học</text>
+</g>
+</g>
+<g transform="translate(0 8240)">
+<title>UI States</title>
+<text x="32" y="55" fill="#1e293b" font-size="28" font-weight="700" text-anchor="start">Trạng thái dùng chung</text>
+<g transform="translate(32 94)">
+<title>Đang tải khóa học</title>
+<rect x="0" y="0" width="752" height="260" rx="16" fill="#ffffff" stroke="none"/>
+<text x="32" y="62" fill="#1e293b" font-size="25" font-weight="700" text-anchor="start">Đang tải khóa học</text>
+<text x="32" y="107" fill="#475569" font-size="20" font-weight="400" text-anchor="start">Đang lấy dữ liệu…</text>
+<rect x="32" y="152" width="624" height="18" rx="10" fill="#cbd5e1" stroke="none"/>
+<rect x="32" y="194" width="428" height="18" rx="10" fill="#cbd5e1" stroke="none"/>
+</g>
+<g transform="translate(812 94)">
+<title>Chưa có khóa học</title>
+<rect x="0" y="0" width="752" height="260" rx="16" fill="#ffffff" stroke="none"/>
+<text x="32" y="62" fill="#1e293b" font-size="25" font-weight="700" text-anchor="start">Chưa có khóa học</text>
+<text x="32" y="107" fill="#475569" font-size="20" font-weight="400" text-anchor="start">Không có kết quả cho học kỳ đã chọn.</text>
+<rect x="32" y="160" width="214" height="48" rx="10" fill="#2563eb" stroke="#2563eb"/>
+<text x="139" y="190" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">Xóa bộ lọc</text>
+</g>
+<g transform="translate(1592 94)">
+<title>Không tải được khóa học</title>
+<rect x="0" y="0" width="752" height="260" rx="16" fill="#ffffff" stroke="none"/>
+<text x="32" y="62" fill="#b91c1c" font-size="25" font-weight="700" text-anchor="start">Không tải được khóa học</text>
+<text x="32" y="107" fill="#475569" font-size="20" font-weight="400" text-anchor="start">Kiểm tra kết nối và thử lại.</text>
+<rect x="32" y="160" width="214" height="48" rx="10" fill="#2563eb" stroke="#2563eb"/>
+<text x="139" y="190" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">Thử lại</text>
+</g>
+</g>
+</svg>
