@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Module mô hình phân tử · ChemStudio</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/molecule.css">
+  <style>
+    /* Chỉ dùng cho trang xem thử TASK-09 */
+    .md-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: var(--space-4); margin-bottom: var(--space-5); }
+    .md-head h1 { margin: 0 0 var(--space-1); font-size: 28px; }
+    .md-head p { margin: 0; color: var(--color-muted); }
+    .md-grid { display: grid; grid-template-columns: 240px minmax(0, 1fr) 300px; gap: var(--space-5); align-items: start; }
+    .md-grid h2 { margin: 0 0 var(--space-4); font-size: var(--font-size-lg); }
+    .md-grid h3 { margin: var(--space-5) 0 var(--space-3); font-size: var(--font-size-md); }
+    .md-list { display: grid; gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
+    .md-list button {
+      width: 100%; display: flex; justify-content: space-between; gap: var(--space-2); padding: 10px 12px;
+      border: 1px solid transparent; border-radius: var(--radius-md); background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer;
+    }
+    .md-list button:hover { background: var(--color-bg); }
+    .md-list button[aria-current="true"] { border-color: var(--color-primary); color: var(--color-primary); font-weight: 600; }
+    .md-list small { color: var(--color-muted); font-weight: 400; }
+    .md-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-3); }
+    .md-actions .btn { min-height: 40px; font-size: var(--font-size-sm); }
+    .btn-outline { background: var(--color-surface); color: var(--color-text); border: 1px solid var(--color-border); }
+    .btn-outline:hover { background: var(--color-bg); }
+    .md-props { display: grid; grid-template-columns: auto 1fr; gap: var(--space-2) var(--space-4); margin: 0; padding: var(--space-4); border-radius: var(--radius-md); background: var(--color-bg); font-size: var(--font-size-sm); }
+    .md-props dt { color: var(--color-muted); }
+    .md-props dd { margin: 0; text-align: right; font-weight: 600; }
+    .md-field { display: grid; gap: var(--space-1); margin-bottom: var(--space-3); font-size: var(--font-size-sm); font-weight: 600; }
+    .md-check { margin: var(--space-3) 0 0; font-size: var(--font-size-sm); }
+    .md-check.is-ok { color: var(--color-success); }
+    .md-check.is-bad { color: var(--color-danger); }
+    .md-check ul { margin: var(--space-1) 0 0; padding-left: 18px; }
+    .md-palette { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-2); }
+    .md-palette button, .md-bonds button {
+      min-height: 44px; border: 2px solid transparent; border-radius: var(--radius-md); font: inherit; font-weight: 700; cursor: pointer;
+    }
+    .md-palette button[aria-pressed="true"], .md-bonds button[aria-pressed="true"] { border-color: var(--color-text); box-shadow: 0 0 0 2px var(--color-surface) inset; }
+    .md-bonds { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-2); }
+    .md-bonds button { background: var(--color-surface); color: var(--color-text); border-color: var(--color-border); font-weight: 400; }
+    .md-note { margin: var(--space-2) 0 0; font-size: var(--font-size-sm); color: var(--color-muted); }
+    @media (max-width: 1200px) { .md-grid { grid-template-columns: 220px minmax(0, 1fr); } .md-side-right { grid-column: 1 / -1; } }
+    @media (max-width: 760px) { .md-grid { grid-template-columns: minmax(0, 1fr); } .md-viewer { order: -1; } }
+  </style>
+  <script src="../js/main.js"></script>
+</head>
+<body>
+<main id="main">
+  <div class="md-head">
+    <div>
+      <h1>Module mô hình phân tử</h1>
+      <p>TASK-09 · Trang xem thử module <code>js/modules/molecule.js</code>, dữ liệu lấy từ mock API.</p>
+    </div>
+    <button type="button" class="btn btn-outline" id="theme">Chế độ tối</button>
+  </div>
+
+  <div class="md-grid">
+    <!-- Cột trái: danh sách mô hình từ API -->
+    <section class="card" aria-labelledby="list-title">
+      <h2 id="list-title">Mô hình mẫu</h2>
+      <p class="loading" id="list-status" role="status">Đang tải mô hình…</p>
+      <ul class="md-list" id="list" hidden></ul>
+      <div id="list-error" hidden>
+        <p class="error-message" role="alert" id="list-error-text"></p>
+        <div class="md-actions">
+          <button type="button" class="btn" id="retry">Thử lại</button>
+          <button type="button" class="btn btn-outline" id="use-sample">Dùng dữ liệu mẫu</button>
+        </div>
+      </div>
+      <h3>Vẽ thử</h3>
+      <div class="md-palette" id="palette" aria-label="Chọn nguyên tố"></div>
+      <h3>Liên kết</h3>
+      <div class="md-bonds" id="bonds">
+        <button type="button" data-order="1" aria-pressed="true">Đơn</button>
+        <button type="button" data-order="2" aria-pressed="false">Đôi</button>
+        <button type="button" data-order="3" aria-pressed="false">Ba</button>
+      </div>
+      <p class="md-note">Bấm một nguyên tử để chọn, rồi bấm <strong>Thêm</strong> để nối nguyên tố mới vào nó.</p>
+      <div class="md-actions">
+        <button type="button" class="btn" id="add-atom">Thêm</button>
+        <button type="button" class="btn btn-outline" id="remove-atom">Xóa nguyên tử</button>
+        <button type="button" class="btn btn-outline" id="undo">Hoàn tác</button>
+        <button type="button" class="btn btn-outline" id="clear">Vẽ mới</button>
+      </div>
+    </section>
+
+    <!-- Cột giữa: khung xem -->
+    <section class="md-viewer" aria-label="Khung xem mô hình">
+      <div id="viewer"></div>
+    </section>
+
+    <!-- Cột phải: thuộc tính và kiểm tra -->
+    <section class="card md-side-right" aria-labelledby="props-title">
+      <h2 id="props-title">Thuộc tính</h2>
+      <label class="md-field">Tên phân tử
+        <input class="form-control" id="name" autocomplete="off">
+      </label>
+      <label class="md-field">Hình dạng
+        <select class="form-control" id="shape"></select>
+      </label>
+      <dl class="md-props" id="props"></dl>
+      <div class="md-check" id="check" role="status"></div>
+      <div class="md-actions">
+        <button type="button" class="btn btn-outline" id="download">Tải ảnh SVG</button>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script src="../js/api.js"></script>
+<script src="../js/modules/molecule.js"></script>
+<script>
+  // Trang xem thử: không ghi dữ liệu vào API (việc lưu thuộc TASK-20 – S10).
+  const M = window.ChemMolecule;
+  const $ = selector => document.querySelector(selector);
+  const notify = (message, kind) => (window.ChemLayout ? ChemLayout.toast(message, kind) : console.info(message));
+  if (window.ChemLayout) ChemLayout.mount({ role: 'teacher', onLogout: () => notify('Trang xem thử không có đăng xuất.', 'info') });
+
+  // Dữ liệu dự phòng: giống phần "molecules" và "elements" của db.json (TASK-07).
+  const SAMPLE = {
+    molecules: [
+      { id: 1, name: 'Nước', formula: 'H2O', shape: 'Gấp khúc', atoms: [{ id: 1, symbol: 'O' }, { id: 2, symbol: 'H' }, { id: 3, symbol: 'H' }], bonds: [{ from: 1, to: 2, order: 1 }, { from: 1, to: 3, order: 1 }] },
+      { id: 2, name: 'Carbon dioxide', formula: 'CO2', shape: 'Thẳng', atoms: [{ id: 1, symbol: 'C' }, { id: 2, symbol: 'O' }, { id: 3, symbol: 'O' }], bonds: [{ from: 1, to: 2, order: 2 }, { from: 1, to: 3, order: 2 }] },
+      { id: 3, name: 'Methane', formula: 'CH4', shape: 'Tứ diện', atoms: [{ id: 1, symbol: 'C' }, { id: 2, symbol: 'H' }, { id: 3, symbol: 'H' }, { id: 4, symbol: 'H' }, { id: 5, symbol: 'H' }], bonds: [2, 3, 4, 5].map(to => ({ from: 1, to, order: 1 })) },
+      { id: 4, name: 'Ammonia', formula: 'NH3', shape: 'Chóp tam giác', atoms: [{ id: 1, symbol: 'N' }, { id: 2, symbol: 'H' }, { id: 3, symbol: 'H' }, { id: 4, symbol: 'H' }], bonds: [2, 3, 4].map(to => ({ from: 1, to, order: 1 })) },
+      { id: 5, name: 'Oxygen', formula: 'O2', shape: 'Thẳng', atoms: [{ id: 1, symbol: 'O' }, { id: 2, symbol: 'O' }], bonds: [{ from: 1, to: 2, order: 2 }] }
+    ],
+    elements: [
+      { id: 1, symbol: 'H', name: 'Hydrogen', atomicNumber: 1, atomicMass: 1.008 },
+      { id: 2, symbol: 'C', name: 'Carbon', atomicNumber: 6, atomicMass: 12.011 },
+      { id: 3, symbol: 'N', name: 'Nitrogen', atomicNumber: 7, atomicMass: 14.007 },
+      { id: 4, symbol: 'O', name: 'Oxygen', atomicNumber: 8, atomicMass: 15.999 },
+      { id: 5, symbol: 'Na', name: 'Sodium', atomicNumber: 11, atomicMass: 22.99 },
+      { id: 6, symbol: 'Cl', name: 'Chlorine', atomicNumber: 17, atomicMass: 35.45 }
+    ]
+  };
+
+  const state = { molecules: [], current: null, history: [], element: 'H', order: 1, view: null };
+
+  /* ---------- Tải dữ liệu từ mock API ---------- */
+  async function load() {
+    $('#list-status').hidden = false;
+    $('#list-status').textContent = 'Đang tải mô hình…';
+    $('#list').hidden = true;
+    $('#list-error').hidden = true;
+    try {
+      if (!window.api) throw new Error('Chưa có js/api.js của TASK-07.');
+      const [molecules, elements] = await Promise.all([api.get('molecules'), api.get('elements')]);
+      start(molecules, elements);
+    } catch (error) {
+      $('#list-status').hidden = true;
+      $('#list-error').hidden = false;
+      $('#list-error-text').textContent = error.status
+        ? error.message
+        : 'Không kết nối được mock API. Chạy "npm run api" rồi bấm Thử lại, hoặc xem bằng dữ liệu mẫu.';
+    }
+  }
+
+  function start(molecules, elements) {
+    state.molecules = molecules;
+    $('#list-status').hidden = true;
+    $('#list-error').hidden = true;
+    state.view = M.render('#viewer', null, { elements, selectable: true, onAtomClick: updatePanel });
+    renderList();
+    if (molecules.length) open(molecules[0]);
+    else {
+      $('#list-status').hidden = false;
+      $('#list-status').className = 'empty-state';
+      $('#list-status').textContent = 'Chưa có mô hình nào. Dùng phần Vẽ thử để tạo mới.';
+      setMolecule({ name: 'Mô hình mới', atoms: [], bonds: [] }, false);
+    }
+  }
+
+  function renderList() {
+    const list = $('#list');
+    list.hidden = !state.molecules.length;
+    list.innerHTML = '';
+    state.molecules.forEach(m => {
+      const li = document.createElement('li');
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.dataset.id = m.id;
+      b.innerHTML = '<span>' + M.formulaHTML(m.formula || M.formula(m)) + '</span><small></small>';
+      b.querySelector('small').textContent = m.name;
+      b.onclick = () => open(m);
+      li.append(b);
+      list.append(li);
+    });
+  }
+
+  function open(molecule) {
+    state.history = [];
+    setMolecule(structuredClone(molecule), false);
+    document.querySelectorAll('#list button').forEach(b => b.setAttribute('aria-current', String(String(b.dataset.id) === String(molecule.id))));
+  }
+
+  /* ---------- Cập nhật mô hình + bảng thuộc tính ---------- */
+  function setMolecule(next, record = true) {
+    if (record && state.current) state.history.push(state.current);
+    state.current = next;
+    state.view.update(next);
+    $('#name').value = next.name || '';
+    updatePanel();
+  }
+
+  function updatePanel() {
+    const m = state.current;
+    const s = M.stats(m);
+    const check = M.validate(m);
+    const inferred = M.inferShape(m);
+    const declared = M.shapeKeyFromLabel(m.shape);
+    $('#shape').value = declared || '';
+    $('#shape').options[0].textContent = 'Tự nhận dạng' + (inferred ? ' (' + inferred.label + ')' : '');
+    const selected = state.view.selected;
+    const rows = [
+      ['Công thức', M.formulaHTML(M.displayFormula(m) || '—')],
+      ['Nguyên tử', s.atomCount],
+      ['Liên kết đơn', s.bonds[1]],
+      ['Liên kết đôi', s.bonds[2]],
+      ['Liên kết ba', s.bonds[3]],
+      ['Đang chọn', selected != null ? (m.atoms.find(a => String(a.id) === String(selected)) || {}).symbol + ' #' + selected : '—']
+    ];
+    if (inferred && inferred.angle) rows.splice(1, 0, ['Góc liên kết', inferred.angle.toLocaleString('vi-VN') + '°']);
+    $('#props').innerHTML = rows.map(([k, v]) => '<dt>' + k + '</dt><dd>' + v + '</dd>').join('');
+    const box = $('#check');
+    box.className = 'md-check ' + (check.valid ? 'is-ok' : 'is-bad');
+    const notes = [...(check.valid ? [] : check.errors), ...check.warnings];
+    box.innerHTML = '<strong></strong>' + (notes.length ? '<ul>' + notes.map(() => '<li></li>').join('') + '</ul>' : '');
+    box.querySelector('strong').textContent = (check.valid ? '✓ ' : '✗ ') + (check.valid ? check.message : 'Mô hình chưa hợp lệ');
+    box.querySelectorAll('li').forEach((li, i) => { li.textContent = notes[i]; });
+  }
+
+  /* ---------- Công cụ vẽ thử (dùng API soạn thảo của module) ---------- */
+  ['H', 'C', 'N', 'O', 'S', 'Cl'].forEach((symbol, i) => {
+    const el = M.ELEMENTS[symbol];
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = symbol;
+    b.title = el.vi;
+    b.style.cssText = 'background:' + el.color + ';color:' + el.text + (el.outline ? ';border-color:#64748b' : '');
+    b.setAttribute('aria-pressed', String(i === 0));
+    b.setAttribute('aria-label', el.vi + ' (' + symbol + ')');
+    b.onclick = () => {
+      state.element = symbol;
+      document.querySelectorAll('#palette button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    };
+    $('#palette').append(b);
+  });
+  document.querySelectorAll('#bonds button').forEach(b => {
+    b.onclick = () => {
+      state.order = Number(b.dataset.order);
+      document.querySelectorAll('#bonds button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    };
+  });
+
+  // Khi chưa tải được dữ liệu, các nút soạn thảo chỉ nhắc người dùng chứ không làm gì.
+  const ready = () => {
+    if (state.view) return true;
+    notify('Hãy tải mô hình (Thử lại hoặc Dùng dữ liệu mẫu) trước khi vẽ.', 'info');
+    return false;
+  };
+  ['#add-atom', '#remove-atom', '#undo', '#clear', '#download'].forEach(sel => {
+    $(sel).addEventListener('click', event => { if (!ready()) event.stopImmediatePropagation(); }, true);
+  });
+
+  $('#add-atom').onclick = () => {
+    const m = state.current;
+    const target = state.view.selected;
+    if (m.atoms.length && target == null) return notify('Hãy bấm chọn một nguyên tử để nối vào.', 'info');
+    const next = M.addAtom(m, state.element, target != null ? { bondTo: target, order: state.order } : {});
+    next.formula = M.formula(next);
+    setMolecule(next);
+  };
+  $('#remove-atom').onclick = () => {
+    const target = state.view.selected;
+    if (target == null) return notify('Hãy bấm chọn nguyên tử cần xóa.', 'info');
+    const next = M.removeAtom(state.current, target);
+    next.formula = M.formula(next);
+    state.view.select(null);
+    setMolecule(next);
+  };
+  $('#undo').onclick = () => {
+    if (!state.history.length) return notify('Không còn thao tác để hoàn tác.', 'info');
+    setMolecule(state.history.pop(), false);
+  };
+  $('#clear').onclick = () => setMolecule({ name: 'Mô hình mới', shape: '', atoms: [], bonds: [] });
+  $('#name').oninput = () => { if (!state.view) return; state.current = { ...state.current, name: $('#name').value }; state.view.update(state.current); };
+
+  const shapeSelect = $('#shape');
+  shapeSelect.add(new Option('Tự nhận dạng', ''));
+  M.SHAPES.forEach(s => shapeSelect.add(new Option(s.label, s.key)));
+  shapeSelect.onchange = () => {
+    if (!ready()) return;
+    const shape = M.SHAPES.find(s => s.key === shapeSelect.value);
+    setMolecule({ ...state.current, shape: shape ? shape.label : '' });
+  };
+
+  $('#download').onclick = () => {
+    const blob = new Blob([state.view.toSVG()], { type: 'image/svg+xml' });
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(blob);
+    link.download = (M.formula(state.current) || 'phan-tu') + '.svg';
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+  };
+
+  $('#retry').onclick = load;
+  $('#use-sample').onclick = () => { start(SAMPLE.molecules, SAMPLE.elements); notify('Đang xem bằng dữ liệu mẫu.', 'info'); };
+  $('#theme').onclick = () => {
+    const dark = document.documentElement.dataset.theme !== 'dark';
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    $('#theme').textContent = dark ? 'Chế độ sáng' : 'Chế độ tối';
+  };
+
+  load();
+</script>
+</body>
+</html>

@@ -118,3 +118,32 @@ Cú pháp: `<loại>: <mô tả ngắn, viết thường, nói rõ làm gì>`
 ## Khai báo sử dụng AI
 
 Mỗi thành viên ghi lại việc dùng AI trong [docs/ai-usage-report.md](docs/ai-usage-report.md).
+
+## API dùng chung (TASK-07)
+
+Sau khi chạy `npm run api`, nạp `js/api.js` trước script của trang.
+Nếu cần đổi máy chủ, đặt `window.CHEM_API_URL` trước khi nạp.
+Ví dụ trong thư mục `pages/`
+
+```html
+<p id="status" role="status"></p>
+<script src="../js/api.js"></script>
+<script type="module">
+  const status = document.querySelector("#status");
+  window.addEventListener("api:loading", ({ detail }) => {
+    status.setAttribute("aria-busy", String(detail.loading));
+    if (detail.loading) status.textContent = "Đang tải…";
+  });
+  try {
+    const lessons = await window.api.get("lessons?chapterId=1");
+    status.textContent = lessons.length ? lessons[0].title : "Chưa có bài giảng";
+  } catch (error) {
+    status.textContent = error.status ? error.message : "Kiểm tra kết nối đến API";
+  }
+</script>
+```
+
+- `api.post("lessons", data)` tạo mới. Dùng `api.put("lessons/1", data)` để thay toàn bộ hoặc `api.patch("lessons/1", changes)` để sửa một phần. `api.delete("lessons/1")` xóa bản ghi. Các thao tác ghi làm thay đổi trực tiếp `db.json`.
+- Mỗi hàm trả về Promise, nhận thêm tùy chọn cuối `{ signal }` để hủy. Sự kiện `api:loading` kết thúc khi mọi yêu cầu đã xong. `api:error` chứa `detail.error`, `method` và `path`, bỏ qua thao tác hủy.
+- ID dạng số. `correctIndex` và `optionIndex` tính từ 0. Điểm theo thang 10, `null` khi chờ chấm.
+- Tài khoản thử gồm `demo1@example.test` (admin), `demo2@example.test` (teacher), `demo3@example.test` (student), mật khẩu mẫu `Demo123!`. Chỉ dùng dữ liệu giả trên máy cá nhân vì JSON Server không kiểm soát quyền truy cập.
