@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ChemStudio · Điều hướng</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <style>
+    .preview {display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+    .preview label {font-weight:bold}
+    .preview select,.preview button {font:inherit;width:auto;min-height:44px}
+    .preview button {cursor:pointer}
+    .hero {display:grid;grid-template-columns:3fr 2fr;align-items:center;padding:clamp(24px,4vw,58px);border-radius:22px;color:white;background:linear-gradient(118deg,#102754,#1d4ec2)}
+    .hero small {font-weight:bold;letter-spacing:2px;color:#bfdbfe}
+    h1 {font-size:clamp(28px,3.5vw,52px);letter-spacing:-.03em;line-height:1.16;margin:16px 0}
+    .hero p {color:#e0edff;margin:0 0 24px;max-width:40ch}
+    .hero .btn {background:white;color:#153c9c;font-weight:bold;min-height:46px}
+    .hero .btn:focus-visible {outline-color:white}
+    .hero svg {width:100%;max-width:350px;justify-self:center}
+    .routes {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:14px}
+    .routes a {color:inherit;text-decoration:none;display:grid;gap:18px;font-weight:bold}
+    .routes a:hover,.routes [aria-current] {border-color:var(--cs-link);background:var(--cs-hover)}
+    .routes small {color:var(--cs-link)}
+    h2 {font-size:21px;margin:28px 0 14px}
+    @media(max-width:640px){.hero{grid-template-columns:1fr}.hero svg{max-width:155px;grid-row:1}.preview{gap:8px}.preview label{width:100%}.preview select,.preview button{font-size:14px}}
+  </style>
+  <script src="../js/main.js"></script>
+</head>
+<body>
+<main id="main">
+  <div class="preview">
+    <label for="role">Xem thử với vai trò</label>
+    <select id="role" class="form-control"></select>
+    <button id="theme" type="button" class="form-control">Chế độ tối</button>
+  </div>
+  <section class="hero">
+    <div>
+      <small id="tag"></small>
+      <h1></h1>
+      <p id="description"></p>
+      <button type="button" class="btn" id="notify">Thử thông báo</button>
+    </div>
+    <svg role="img" aria-label="Mô hình phân tử nước gồm một nguyên tử oxi và hai nguyên tử hiđro" viewBox="0 0 340 260">
+      <defs>
+        <radialGradient id="oxygen" cx=".32" cy=".22" r=".8"><stop stop-color="#ffdfda"/><stop offset=".45" stop-color="#ff6d64"/><stop offset="1" stop-color="#b52249"/></radialGradient>
+        <radialGradient id="hydrogen" cx=".3" cy=".25" r=".8"><stop stop-color="white"/><stop offset=".55" stop-color="#e1f3ff"/><stop offset="1" stop-color="#85abe4"/></radialGradient>
+      </defs>
+      <g fill="none" stroke="#ffffff40"><ellipse cx="170" cy="130" rx="164" ry="74" transform="rotate(-23 170 130)"/><circle cx="170" cy="130" r="116" stroke-dasharray="3 7"/></g>
+      <path d="M56 188L170 100 284 188" stroke="#adc8f6" stroke-width="17" fill="none"/>
+      <circle cx="170" cy="100" r="59" fill="url(#oxygen)"/>
+      <g fill="url(#hydrogen)"><circle cx="56" cy="188" r="35"/><circle cx="284" cy="188" r="35"/></g>
+      <g font-size="24" font-weight="bold" text-anchor="middle" fill="#153367"><text x="170" y="110" fill="white" font-size="32">O</text><text x="56" y="196">H</text><text x="284" y="196">H</text></g>
+    </svg>
+  </section>
+  <h2>Trang theo vai trò</h2>
+  <div class="routes"></div>
+  <noscript>Hãy bật JavaScript để xem thử điều hướng.</noscript>
+</main>
+<script>
+  const {menus, roles, pages, mount, toast} = window.ChemLayout;
+  const roleSelect = document.querySelector('#role');
+  const themeButton = document.querySelector('#theme');
+  for (const [value, name] of Object.entries(roles)) roleSelect.add(new Option(name,value));
+  function draw() {
+    const role = roleSelect.value;
+    const hash = location.hash.slice(1);
+    const routes = menus[role];
+    const common = role === 'guest' ? ['forgot-password'] : ['profile','settings','notifications'];
+    const page = [...routes,...common,'index','403','404'].includes(hash) ? hash : routes[0];
+    mount({role, page, preview:true, onLogout:()=>changeRole('guest')});
+    document.querySelector('h1').textContent = pages[page];
+    document.title = pages[page] + ' · ChemStudio';
+    document.querySelector('#tag').textContent = 'TASK-08   /   ' + roles[role].toUpperCase();
+    document.querySelector('#description').textContent = 'Bản xem thử điều hướng. Trang đích khi tích hợp là ' +
+      (page === 'index' ? '' : 'pages/') + page + '.html';
+    const cards = document.querySelector('.routes');
+    cards.replaceChildren();
+    routes.forEach((key,i)=>{
+      const a = document.createElement('a');
+      a.className = 'card';
+      a.href = '#' + key;
+      if (key === page) a.setAttribute('aria-current','page');
+      a.innerHTML = '<small>0'+(i+1)+' &nbsp; ↗</small>'+pages[key];
+      cards.append(a);
+    });
+  }
+  function changeRole(role) {
+    roleSelect.value = role;
+    history.replaceState(null,'','#'+menus[role][0]);
+    draw();
+    roleSelect.focus();
+    toast('Đang xem với vai trò '+roles[role]);
+  }
+  roleSelect.onchange = () => changeRole(roleSelect.value);
+  themeButton.onclick = () => {
+    const dark = document.documentElement.dataset.theme !== 'dark';
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    themeButton.textContent = dark ? 'Chế độ sáng' : 'Chế độ tối';
+  };
+  document.querySelector('#notify').onclick = () => toast('Đã hiển thị thông báo mẫu.', 'success');
+  addEventListener('hashchange',()=>{
+    if (['main','cs-top'].includes(location.hash.slice(1))) return;
+    draw();
+    document.querySelector('main').focus();
+  });
+  draw();
+</script>
+</body>
+</html>

@@ -1,1 +1,5 @@
 Figma: (dán link Figma của nhóm vào đây)
+
+TASK-05 · SV2 · Giảng viên (S09–S12)
+Tệp thiết kế: design/mockups/sv2/ChemStudio-TASK-05.fig
+Ảnh và hướng dẫn: design/mockups/sv2/README.md
