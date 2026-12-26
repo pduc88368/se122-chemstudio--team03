@@ -118,7 +118,7 @@
   const M = window.ChemMolecule;
   const $ = selector => document.querySelector(selector);
   const notify = (message, kind) => (window.ChemLayout ? ChemLayout.toast(message, kind) : console.info(message));
-  if (window.ChemLayout) ChemLayout.mount({ role: 'teacher', page: 'molecule-editor', onLogout: () => notify('Trang xem thử không có đăng xuất.', 'info') });
+  if (window.ChemLayout) ChemLayout.mount({ role: 'teacher', onLogout: () => notify('Trang xem thử không có đăng xuất.', 'info') });
 
   // Dữ liệu dự phòng: giống phần "molecules" và "elements" của db.json (TASK-07).
   const SAMPLE = {
