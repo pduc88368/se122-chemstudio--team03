@@ -1,0 +1,165 @@
+/* ChemStudio – bảng tuần hoàn tương tác (TASK-10 – SV2).
+   Nạp sau css/style.css. Mọi lớp có tiền tố ptb- để không đụng CSS của trang. */
+
+.ptb {
+  --ptb-cell: 46px;
+  --ptb-accent: var(--color-primary, #2563eb);
+  /* Màu nhóm nguyên tố: nền nhạt, viền đậm, chữ luôn đạt tương phản AA */
+  --ptb-alkali: #fee2e2;        --ptb-alkali-b: #ef4444;
+  --ptb-alkaline: #ffedd5;      --ptb-alkaline-b: #f97316;
+  --ptb-transition: #fef9c3;    --ptb-transition-b: #ca8a04;
+  --ptb-post: #dcfce7;          --ptb-post-b: #16a34a;
+  --ptb-metalloid: #ccfbf1;     --ptb-metalloid-b: #0d9488;
+  --ptb-nonmetal: #dbeafe;      --ptb-nonmetal-b: #2563eb;
+  --ptb-halogen: #e0e7ff;       --ptb-halogen-b: #4f46e5;
+  --ptb-noble: #f3e8ff;         --ptb-noble-b: #9333ea;
+  --ptb-lanthanide: #fce7f3;    --ptb-lanthanide-b: #db2777;
+  --ptb-actinide: #f1f5f9;      --ptb-actinide-b: #64748b;
+  display: grid;
+  gap: var(--space-3, 12px);
+  color: var(--color-text, #1e293b);
+  font-family: var(--font-family, Arial, sans-serif);
+}
+
+[data-theme="dark"] .ptb {
+  --ptb-accent: #93c5fd;
+  --ptb-alkali: #450a0a;        --ptb-alkali-b: #f87171;
+  --ptb-alkaline: #431407;      --ptb-alkaline-b: #fb923c;
+  --ptb-transition: #422006;    --ptb-transition-b: #facc15;
+  --ptb-post: #052e16;          --ptb-post-b: #4ade80;
+  --ptb-metalloid: #042f2e;     --ptb-metalloid-b: #2dd4bf;
+  --ptb-nonmetal: #172554;      --ptb-nonmetal-b: #60a5fa;
+  --ptb-halogen: #1e1b4b;       --ptb-halogen-b: #818cf8;
+  --ptb-noble: #3b0764;         --ptb-noble-b: #c084fc;
+  --ptb-lanthanide: #500724;    --ptb-lanthanide-b: #f472b6;
+  --ptb-actinide: #1e293b;      --ptb-actinide-b: #94a3b8;
+}
+
+.ptb-c-alkali-metal          { --c: var(--ptb-alkali);     --cb: var(--ptb-alkali-b); }
+.ptb-c-alkaline-earth-metal  { --c: var(--ptb-alkaline);   --cb: var(--ptb-alkaline-b); }
+.ptb-c-transition-metal      { --c: var(--ptb-transition); --cb: var(--ptb-transition-b); }
+.ptb-c-post-transition-metal { --c: var(--ptb-post);       --cb: var(--ptb-post-b); }
+.ptb-c-metalloid             { --c: var(--ptb-metalloid);  --cb: var(--ptb-metalloid-b); }
+.ptb-c-nonmetal              { --c: var(--ptb-nonmetal);   --cb: var(--ptb-nonmetal-b); }
+.ptb-c-halogen               { --c: var(--ptb-halogen);    --cb: var(--ptb-halogen-b); }
+.ptb-c-noble-gas             { --c: var(--ptb-noble);      --cb: var(--ptb-noble-b); }
+.ptb-c-lanthanide            { --c: var(--ptb-lanthanide); --cb: var(--ptb-lanthanide-b); }
+.ptb-c-actinide              { --c: var(--ptb-actinide);   --cb: var(--ptb-actinide-b); }
+
+.ptb-sr {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+/* Tìm kiếm */
+.ptb-tools { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2, 8px) var(--space-4, 16px); }
+.ptb-search { flex: 1 1 280px; max-width: 460px; }
+.ptb-search input { width: 100%; }
+.ptb-status { margin: 0; font-size: var(--font-size-sm, 14px); color: var(--color-muted, #64748b); }
+.ptb-status:empty { display: none; }
+
+/* Chú thích – lọc */
+.ptb-legend { display: flex; flex-wrap: wrap; gap: var(--space-2, 8px); }
+.ptb-chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  min-height: 36px; padding: 0 var(--space-3, 12px);
+  border: 1px solid var(--color-border, #e2e8f0); border-radius: 999px;
+  background: var(--color-surface, #fff); color: inherit;
+  font: inherit; font-size: var(--font-size-sm, 14px); cursor: pointer;
+}
+.ptb-chip:hover { border-color: var(--ptb-accent); }
+.ptb-chip[aria-pressed="true"] { border-color: var(--ptb-accent); box-shadow: inset 0 0 0 1px var(--ptb-accent); font-weight: 700; }
+.ptb-chip[hidden] { display: none; }
+.ptb-chip:focus-visible { outline: 3px solid var(--ptb-accent); outline-offset: 2px; }
+.ptb-swatch { width: 14px; height: 14px; border-radius: 4px; background: var(--c); box-shadow: inset 0 0 0 2px var(--cb); }
+
+/* Bảng + chi tiết */
+.ptb-body { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: var(--space-4, 16px); align-items: start; }
+.ptb-scroll { position: relative; overflow-x: auto; padding-bottom: var(--space-2, 8px); overscroll-behavior-x: contain; container: ptb / inline-size; }
+.ptb-grid {
+  display: grid;
+  grid-template-columns: 20px repeat(18, minmax(var(--ptb-cell), 1fr));
+  grid-template-rows: 20px repeat(7, auto) 12px repeat(2, auto);
+  gap: 3px;
+  min-width: calc(20px + 18 * var(--ptb-cell) + 18 * 3px);
+}
+.ptb-axis { display: grid; place-items: center; font-size: 11px; color: var(--color-muted, #64748b); }
+.ptb-gap {
+  display: grid; place-items: center;
+  border: 1px dashed var(--cb); border-radius: 6px;
+  background: var(--c); font-size: 11px; color: var(--color-text, #1e293b);
+}
+
+.ptb-cell {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  justify-items: center;
+  min-height: 52px;
+  padding: 3px 2px;
+  border: 1px solid var(--cb);
+  border-radius: 6px;
+  background: var(--c);
+  color: var(--color-text, #1e293b);
+  font: inherit;
+  line-height: 1.1;
+  cursor: pointer;
+  transition: transform .12s, opacity .12s, box-shadow .12s;
+}
+.ptb-cell:hover { transform: translateY(-2px); box-shadow: 0 4px 10px rgba(15, 23, 42, .15); z-index: 1; }
+.ptb-cell:focus-visible { outline: 3px solid var(--ptb-accent); outline-offset: 2px; z-index: 2; }
+.ptb-z { justify-self: start; font-size: 10px; }
+.ptb-sym { align-self: center; font-size: 18px; }
+.ptb-name, .ptb-mass { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 9.5px; }
+.ptb-mass { font-variant-numeric: tabular-nums; }
+/* Ô hẹp: chỉ ký hiệu, số hiệu, nguyên tử khối. Tên tiếng Việt hiện khi bảng đủ rộng (≥ 62 px mỗi ô). */
+.ptb-name { display: none; }
+@container ptb (min-width: 1180px) {
+  .ptb-cell { grid-template-rows: auto 1fr auto auto; min-height: 66px; }
+  .ptb-name { display: block; }
+  .ptb-sym { font-size: 20px; }
+}
+.ptb-no-names .ptb-name { display: none !important; }
+
+.ptb-cell.is-dim { opacity: .22; }
+.ptb-cell.is-match { box-shadow: 0 0 0 2px var(--ptb-accent); }
+.ptb-cell.is-highlight::after {
+  content: ""; position: absolute; top: 3px; right: 3px;
+  width: 8px; height: 8px; border-radius: 50%; background: var(--ptb-accent);
+}
+.ptb-cell.is-selected { box-shadow: 0 0 0 3px var(--color-text, #1e293b); z-index: 1; }
+
+/* Khung chi tiết */
+.ptb-detail {
+  position: sticky; top: var(--space-4, 16px);
+  padding: var(--space-4, 16px);
+  border: 1px solid var(--color-border, #e2e8f0);
+  border-radius: var(--radius-lg, 16px);
+  background: var(--color-surface, #fff);
+}
+.ptb-detail-empty { margin: 0; color: var(--color-muted, #64748b); font-size: var(--font-size-sm, 14px); }
+.ptb-detail-head {
+  display: grid; width: 84px; height: 84px; padding: 6px 8px;
+  border: 2px solid var(--cb); border-radius: var(--radius-md, 10px); background: var(--c);
+}
+.ptb-detail-head span { font-size: 13px; }
+.ptb-detail-head strong { align-self: center; justify-self: center; font-size: 32px; line-height: 1; }
+.ptb-detail-title { margin: var(--space-3, 12px) 0 var(--space-2, 8px); font-size: 20px; }
+.ptb-detail-title small { color: var(--color-muted, #64748b); font-size: 14px; font-weight: 400; }
+.ptb-detail-list { display: grid; grid-template-columns: auto 1fr; gap: 6px var(--space-3, 12px); margin: 0; font-size: var(--font-size-sm, 14px); }
+.ptb-detail-list dt { color: var(--color-muted, #64748b); }
+.ptb-detail-list dd { margin: 0; text-align: right; font-weight: 600; }
+
+@media (max-width: 1360px) {
+  .ptb-body { grid-template-columns: minmax(0, 1fr); }
+  .ptb-detail { position: static; }
+}
+@media (max-width: 640px) {
+  .ptb { --ptb-cell: 42px; }
+  .ptb-sym { font-size: 15px; }
+  .ptb-name { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ptb-cell { transition: none; }
+  .ptb-cell:hover { transform: none; }
+}
