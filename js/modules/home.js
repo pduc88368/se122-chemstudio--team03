@@ -1,6 +1,9 @@
 "use strict";
 const byId = (id) => document.getElementById(id);
 const menu = byId("menu");
+// Keep the inline model as the fallback when JavaScript is unavailable.
+const libraryLink = byId("nav").querySelector('a[href="#phan-tu"]');
+if (libraryLink) libraryLink.href = "pages/molecule-library.html";
 function showNav(open) {
   menu.setAttribute("aria-expanded", String(open));
   byId("nav").classList.toggle("open", open);
