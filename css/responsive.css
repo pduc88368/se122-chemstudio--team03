@@ -1,1 +1,22 @@
-/* ChemStudio – responsive cho mobile / tablet / desktop (TASK-08 – SV3) */
+/* TASK-08: màn hình lớn dùng thanh bên, màn hình nhỏ dùng hộp thoại. */
+@media (max-width: 960px) {
+  .cs-layout { grid-template: "head" auto "body" 1fr "foot" auto / minmax(0,1fr); }
+  .cs-layout .cs-header button.cs-trigger { display: flex; }
+  .cs-side { display: none; }
+  .cs-header { padding: 10px 16px; gap: 8px; }
+  .cs-content, .cs-footer { padding: 20px 24px; }
+}
+@media (max-width: 640px) {
+  .cs-header { padding: 8px; gap: 4px; }
+  .cs-layout .cs-header a.cs-brand[href] { font-size: 18px; gap: 6px; }
+  .cs-brand svg { width: 30px; height: 30px; padding: 5px; }
+  .cs-tools { gap: 0; }
+  .cs-layout .cs-header .cs-tools > a, .cs-layout .cs-header .cs-tools summary {
+    width: 44px; height: 44px; overflow: hidden; font-size: 0; gap: 0;
+  }
+  .cs-tools summary::after { display: none; }
+  .cs-content, .cs-footer { padding: 16px; }
+  .cs-footer { flex-wrap: wrap; gap: 8px; }
+  .cs-crumb { margin-bottom: 16px; }
+  .cs-content img { max-width: 100%; height: auto; }
+}

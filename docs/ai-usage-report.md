@@ -5,10 +5,17 @@ Mỗi thành viên ghi lại theo mẫu dưới đây cho từng lần dùng AI 
 | Thành viên | Task | Công cụ | Prompt chính | Phần AI sinh | Phần tự chỉnh sửa | Lỗi gặp phải | Cách kiểm chứng | Điều học được |
 |---|---|---|---|---|---|---|---|---|
 | SV1 – Lã Anhduy | | | | | | | | |
+| SV2 – Đúc Phạm Minh | TASK-05 | OpenAI Codex | Dựng 4 mockup giảng viên và đưa lên GitHub | Bố cục S09–S12 trên máy tính và điện thoại, dữ liệu mẫu, tệp .fig, ảnh PNG và prototype HTML | | Không đọc được checklist Trello riêng | Đối chiếu bảng màn hình và luồng L3, L4 của nhóm, xem ảnh xuất. Chưa kiểm tra trong Figma. | |
 | SV2 – Đúc Phạm Minh | TASK-07 | Codex | Làm task tiếp theo theo thẻ Trello | Dữ liệu mẫu, API và hướng dẫn | | | JSON Server trong bộ nhớ, kiểm tra CRUD, lọc, lỗi 404, hủy và tải đồng thời | |
 | SV3 – Nguyễn Đức An | | | | | | | | |
 | Cả nhóm | TASK-01 | Claude Code | Khởi tạo repo, cấu trúc thư mục, README quy tắc Git | Cấu trúc thư mục, README, mẫu PR, các file docs khởi tạo | | | | |
 | Cả nhóm | TASK-02 | Claude Code | Lập bảng kiểm kê màn hình, sơ đồ trang, luồng người dùng từ đề bài | screen-list.md, sitemap.md, user-flows.md (sơ đồ Mermaid) | | | | |
+| SV2 | TASK-02 | OpenAI Codex | Bổ sung các điểm thiếu của Task 2 | Quyền xem trước, điều hướng, trạng thái lỗi, đăng ký khóa và tiến độ học tập | | | Đối chiếu bảng màn hình, sơ đồ trang, luồng và db.json | |
+| SV2 – Đúc Phạm Minh | TASK-09 | Claude Code | Làm module vẽ mô hình phân tử theo dữ liệu molecules của TASK-07, mockup S10 và design system TASK-03 | js/modules/molecule.js, css/molecule.css, pages/molecule-demo.html, docs/molecule-module.md | | Thứ tự nguyên tố trong thông báo hóa trị chưa theo công thức; vẽ lại vào cùng khung làm gắn trùng sự kiện nút phóng to | Kiểm thử góc liên kết, hóa trị, công thức bằng Node; chạy thử trang demo với json-server và ChemLayout | |
+
+## TASK-08 · Bố cục chung
+
+Theo yêu cầu làm và đồng bộ TASK-08, OpenAI Codex hỗ trợ viết khung điều hướng, CSS responsive, trang minh họa và hướng dẫn tích hợp. Đã chạy thử trên Chrome ở 320, 375, 768 và 1440 px với bốn vai trò. Chuyển vai trò chỉ mô phỏng trong trang xem thử. Thành viên phụ trách bổ sung phần tự chỉnh sửa và bài học sau khi kiểm tra.
 
 ## Tính năng mock và thật
 

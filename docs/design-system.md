@@ -1,52 +1,96 @@
+# Hệ thống thiết kế ChemStudio
 
-# ChemStudio Design System
+Tài liệu quy định các tiêu chuẩn thiết kế giao diện dùng chung cho dự án ChemStudio, bao gồm màu sắc, kiểu chữ, khoảng cách, thành phần giao diện và các trạng thái hiển thị.
 
-## 1. Color System
+## 1. Hệ thống màu sắc
 
-| Token | Purpose |
+Các biến CSS được sử dụng để quản lý màu sắc thống nhất trong toàn bộ dự án.
+
+| Tên biến CSS | Mục đích sử dụng |
 |---|---|
-| --color-primary | Primary actions |
-| --color-success | Success status |
-| --color-warning | Warning status |
-| --color-danger | Error status |
-| --color-bg | Page background |
-| --color-surface | Card background |
-| --color-text | Main text |
-| --color-muted | Secondary text |
+| `--color-primary` | Màu chủ đạo, sử dụng cho các thao tác chính |
+| `--color-success` | Màu biểu thị trạng thái thành công |
+| `--color-warning` | Màu biểu thị trạng thái cảnh báo |
+| `--color-danger` | Màu biểu thị trạng thái lỗi |
+| `--color-bg` | Màu nền chính của trang |
+| `--color-surface` | Màu nền của thẻ nội dung và các khu vực chứa thông tin |
+| `--color-text` | Màu chữ chính |
+| `--color-muted` | Màu chữ phụ, dùng cho nội dung ít nổi bật |
 
-## 2. Typography
+## 2. Quy chuẩn kiểu chữ
 
-- Small: 14px
-- Medium: 16px
-- Large: 20px
-- Font: Arial, sans-serif
+Sử dụng phông chữ Arial để đảm bảo khả năng hiển thị thống nhất trên các trình duyệt và thiết bị.
 
-## 3. Spacing
+| Kích thước | Giá trị | Mục đích |
+|---|---|---|
+| Nhỏ | 14px | Chú thích, nội dung phụ |
+| Trung bình | 16px | Nội dung văn bản thông thường |
+| Lớn | 20px | Tiêu đề và nội dung cần nhấn mạnh |
 
-- space-1: 4px
-- space-2: 8px
-- space-3: 12px
-- space-4: 16px
-- space-5: 24px
-- space-6: 32px
+**Phông chữ mặc định:**
 
-## 4. Components
+`Arial, sans-serif`
 
-- Button: .btn
-- Card: .card
-- Form: .form-control
-- Badge: .badge
-- Table: .table
-- Toast: .toast
+## 3. Quy chuẩn khoảng cách
 
-## 5. Theme
+Sử dụng hệ thống khoảng cách thống nhất để đảm bảo bố cục giao diện cân đối, dễ nhìn và đồng nhất.
 
-Default theme: Light
+| Tên khoảng cách | Giá trị |
+|---|---|
+| `space-1` | 4px |
+| `space-2` | 8px |
+| `space-3` | 12px |
+| `space-4` | 16px |
+| `space-5` | 24px |
+| `space-6` | 32px |
 
-Dark theme: [data-theme="dark"]
+Các giá trị trên được sử dụng cho khoảng cách giữa các thành phần, lề trong và lề ngoài của giao diện.
 
-## 6. Common States
+## 4. Các thành phần giao diện dùng chung
 
-- Loading: .loading
-- Empty: .empty-state
-- Error: .error-message
+Dự án sử dụng các thành phần giao diện có thể tái sử dụng nhằm giảm trùng lặp mã nguồn và đảm bảo tính nhất quán.
+
+| Thành phần | Tên lớp CSS | Chức năng |
+|---|---|---|
+| Nút bấm (Button) | `.btn` | Thực hiện các thao tác và chức năng |
+| Thẻ nội dung (Card) | `.card` | Hiển thị thông tin theo từng khối |
+| Biểu mẫu (Form) | `.form-control` | Quản lý các trường nhập liệu |
+| Nhãn trạng thái (Badge) | `.badge` | Hiển thị trạng thái hoặc phân loại thông tin |
+| Bảng dữ liệu (Table) | `.table` | Trình bày dữ liệu theo hàng và cột |
+| Thông báo (Toast) | `.toast` | Hiển thị thông báo kết quả thao tác |
+
+## 5. Chế độ giao diện sáng và tối
+
+Hệ thống hỗ trợ hai chế độ hiển thị nhằm nâng cao trải nghiệm sử dụng.
+
+- **Chế độ sáng (Light Mode):** Là chế độ giao diện mặc định.
+- **Chế độ tối (Dark Mode):** Được kích hoạt thông qua thuộc tính `data-theme="dark"`.
+
+Cách nhận diện chế độ tối trong CSS:
+
+`[data-theme="dark"]`
+
+Các thành phần giao diện cần đảm bảo khả năng hiển thị phù hợp với màu nền, màu chữ và màu sắc tương ứng của từng chế độ.
+
+## 6. Các trạng thái hiển thị dùng chung
+
+Hệ thống quy định các trạng thái hiển thị để đảm bảo giao diện phản hồi thống nhất trong quá trình sử dụng.
+
+| Trạng thái | Tên lớp CSS | Ý nghĩa |
+|---|---|---|
+| Đang tải (Loading) | `.loading` | Hiển thị khi hệ thống đang xử lý hoặc tải dữ liệu |
+| Trống (Empty) | `.empty-state` | Hiển thị khi không có dữ liệu để trình bày |
+| Lỗi (Error) | `.error-message` | Hiển thị thông báo khi xảy ra lỗi |
+
+## 7. Nguyên tắc sử dụng
+
+- Sử dụng các biến CSS chung thay vì khai báo màu sắc tùy ý tại từng thành phần.
+- Tuân thủ quy chuẩn kiểu chữ và khoảng cách đã thiết lập.
+- Ưu tiên tái sử dụng các thành phần giao diện có sẵn.
+- Đảm bảo các thành phần hoạt động phù hợp trong cả chế độ sáng và tối.
+- Sử dụng thống nhất các trạng thái Loading, Empty và Error.
+- Khi bổ sung hoặc thay đổi thành phần thiết kế, cần cập nhật tài liệu để đảm bảo tính đồng bộ trong toàn bộ dự án.
+
+---
+
+**Mục đích:** Xây dựng hệ thống giao diện thống nhất, dễ bảo trì, dễ mở rộng và đảm bảo trải nghiệm người dùng nhất quán cho dự án ChemStudio.

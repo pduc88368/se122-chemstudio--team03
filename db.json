@@ -110,6 +110,8 @@
       "status": "published"
     }
   ],
+  "enrollments": [],
+  "lessonProgress": [],
   "chapters": [
     {
       "id": 1,
