@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Hóa học đại cương",
+    "level": "Cơ bản",
+    "summary": "Từ cấu tạo nguyên tử đến cách các nguyên tử liên kết thành phân tử.",
+    "topics": ["Hạt nhân và electron", "Bảng tuần hoàn", "Liên kết hóa học"]
+  },
+  {
+    "name": "Hóa học hữu cơ",
+    "level": "Cơ sở",
+    "summary": "Nhận diện mạch carbon và dự đoán tính chất của các nhóm chức.",
+    "topics": ["Mạch carbon", "Hydrocarbon", "Alcohol và acid carboxylic"]
+  },
+  {
+    "name": "Hóa học dung dịch",
+    "level": "Ứng dụng",
+    "summary": "Tính nồng độ mol, tìm hiểu pH và giải thích sự đổi màu của chất chỉ thị.",
+    "topics": ["Dung môi và chất tan", "Nồng độ mol", "Acid, base và pH"]
+  }
+]

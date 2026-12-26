@@ -47,6 +47,15 @@ npm run api        # chạy mock API tại http://localhost:3000
 
 Sau đó mở `index.html` bằng Live Server.
 
+### Trang chủ TASK-11
+
+Mở [index.html](index.html) bằng Live Server từ thư mục gốc. Trang đọc [dữ liệu mẫu](assets/data/home.json) qua HTTP, độc lập với JSON Server. Mở trực tiếp bằng file:// có thể khiến trình duyệt chặn tải JSON.
+
+- Chọn H₂O, CO₂ hoặc O₂ để xem cấu trúc. Mở bài học thử, chọn đáp án và đọc phản hồi.
+- Tìm “huu co” để lọc không dấu. Tìm “xyz” rồi xóa bộ lọc để kiểm tra trạng thái rỗng. Nếu tải dữ liệu thất bại, chọn **Thử lại**.
+- Mở đề cương và chọn **Đăng ký học**. Biểu mẫu kiểm tra email và chỉ lưu tên khóa trong localStorage. Chức năng tạo tài khoản thuộc TASK-26.
+- [Thẻ Trello](https://trello.com/c/t8kLKzA9) · [Thiết kế](https://www.figma.com/design/VnnNO4kCYEaryOn7X02Eap?node-id=32-5)
+
 ## Quy tắc làm việc với Git
 
 ### Nhánh
