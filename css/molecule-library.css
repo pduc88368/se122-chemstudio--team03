@@ -1,0 +1,283 @@
+#library {
+  --line: 1px solid var(--color-border);
+  --blue: var(--cs-link);
+  --paper: var(--color-surface);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+#library :is(header, .row) {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+#library header {
+  margin: 24px 0;
+}
+#library .eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  color: var(--blue);
+}
+#library h1 {
+  font-size: clamp(28px, 4vw, 42px);
+  letter-spacing: -0.04em;
+  line-height: 1.2;
+  margin: 6px 0;
+}
+#library p {
+  color: var(--color-muted);
+  margin: 6px 0;
+}
+#library :where(button, input, select) {
+  border: var(--line);
+  border-radius: 10px;
+  background: var(--paper);
+  color: inherit;
+  font: inherit;
+  min-height: 44px;
+  min-width: 0;
+  padding: 10px 14px;
+}
+#library :where(button, summary) {
+  cursor: pointer;
+  font-weight: 600;
+}
+#library :where(button, summary):hover {
+  color: var(--blue);
+  border-color: var(--blue);
+}
+#library :focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+#library #filters {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(180px, 1fr) auto;
+  align-items: end;
+  gap: 16px;
+}
+#library label {
+  font-size: 15px;
+  font-weight: 600;
+  min-width: 0;
+}
+#library :is(input, select) {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  font-weight: 400;
+  height: 46px;
+}
+#library #summary {
+  margin: 18px 0;
+  font-size: 15px;
+}
+#library .panels {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+  gap: 24px;
+  align-items: start;
+}
+#library #models {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+#library #models button {
+  position: relative;
+  display: grid;
+  text-align: left;
+  gap: 4px;
+  border-radius: 16px;
+  padding: 14px;
+  align-content: start;
+}
+#library #models button[aria-pressed="true"] {
+  border-color: var(--color-primary);
+  box-shadow: inset 0 0 0 1px var(--color-primary);
+}
+#library .thumb {
+  height: 130px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(140deg, var(--cs-hover), var(--color-bg));
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
+#library .thumb svg {
+  height: 122px;
+  max-width: 100%;
+  pointer-events: none;
+  touch-action: auto;
+}
+#library .thumb {
+  pointer-events: none;
+}
+#library .tag {
+  position: absolute;
+  top: 22px;
+  left: 22px;
+  font-size: 14px;
+  color: var(--blue);
+  background: var(--paper);
+  border-radius: 7px;
+  padding: 2px 8px;
+}
+#library #models small {
+  color: var(--color-muted);
+  font-size: 14px;
+  font-weight: 400;
+}
+#library #detail {
+  background: var(--paper);
+  padding: 20px;
+  border: var(--line);
+  border-radius: 18px;
+  min-width: 0;
+  scroll-margin-top: 84px;
+}
+#library #formula {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--blue);
+}
+#library h2 {
+  font-size: 26px;
+  line-height: 1.2;
+  margin: 2px 0;
+}
+#library #modes {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  background: var(--color-bg);
+  border: var(--line);
+  border-radius: 14px;
+}
+#library #modes button {
+  border: none;
+  background: transparent;
+  padding: 8px 16px;
+}
+#library #modes button[aria-pressed="true"] {
+  background: var(--color-primary);
+  color: white;
+}
+#library #viewer {
+  margin: 16px 0;
+  min-width: 0;
+}
+#library .mol-stage {
+  min-width: 0;
+  width: 100%;
+}
+#library .mol-toolbar {
+  flex-wrap: wrap;
+}
+#library #help,
+#library dt,
+#library li {
+  font-size: 14px;
+  color: var(--color-muted);
+}
+#library dl {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 14px;
+  border-radius: 12px;
+  background: var(--color-bg);
+  justify-content: space-between;
+}
+#library dd {
+  margin: 0;
+  font-weight: 600;
+}
+#library details {
+  border-bottom: var(--line);
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+}
+#library #elements {
+  padding-left: 20px;
+}
+#library a {
+  color: var(--blue);
+  font-weight: 600;
+}
+#library .plan {
+  height: 100%;
+  width: 100%;
+  display: block;
+}
+#library .plan g {
+  cursor: pointer;
+}
+#library .plan g:is(:hover, :focus) circle {
+  stroke: var(--blue);
+  stroke-width: 6;
+}
+#library .plan g:focus {
+  outline: none;
+}
+#library .plan text {
+  font: bold 24px Arial;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+#library .atom-tip {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  right: 8px;
+  background: var(--color-text);
+  color: var(--paper);
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  text-align: center;
+  pointer-events: none;
+}
+@media (max-width: 1120px) {
+  #library .panels {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+    gap: 16px;
+  }
+  #library #models {
+    gap: 8px;
+  }
+  #library #models button {
+    padding: 9px;
+  }
+  #library .tag {
+    top: 13px;
+    left: 13px;
+  }
+}
+@media (max-width: 800px) {
+  #library .panels {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #library #models {
+    grid-template-columns: repeat(auto-fit, minmax(min(46%, 156px), 1fr));
+  }
+  #library #filters {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  #library #detail {
+    padding: 14px;
+  }
+  #library .thumb {
+    height: 110px;
+  }
+  #library .thumb svg {
+    height: 100px;
+  }
+  #library header {
+    margin: 14px 0;
+  }
+}
