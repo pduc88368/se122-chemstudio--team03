@@ -14,6 +14,11 @@
   --color-muted: #64748b;
   --color-border: #e2e8f0;
 
+  --atom-h: #ffffff;
+  --atom-o: #dc2626;
+  --atom-c: #475569;
+  --atom-n: #2563eb;
+
   /* Spacing */
   --space-1: 4px;
   --space-2: 8px;
@@ -41,6 +46,7 @@
   --color-text: #f1f5f9;
   --color-muted: #94a3b8;
   --color-border: #334155;
+  --color-danger: #fca5a5;
 }
 
 /* Global */

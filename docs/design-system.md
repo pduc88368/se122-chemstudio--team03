@@ -94,3 +94,31 @@ Hệ thống quy định các trạng thái hiển thị để đảm bảo giao
 ---
 
 **Mục đích:** Xây dựng hệ thống giao diện thống nhất, dễ bảo trì, dễ mở rộng và đảm bảo trải nghiệm người dùng nhất quán cho dự án ChemStudio.
+
+## 8. Ký hiệu nguyên tố
+
+[Bảng mẫu giao diện sáng và tối](../design/task-03.svg) có thể nhập vào Figma. Kéo tệp SVG vào trang thiết kế và dùng các biến dưới đây khi dựng mô hình SVG hoặc Canvas.
+
+| Nguyên tố | Biến CSS | Màu nền | Màu chữ |
+|---|---|---|---|
+| Hiđro (H) | --atom-h | #ffffff | #1e293b |
+| Oxi (O) | --atom-o | #dc2626 | #ffffff |
+| Cacbon (C) | --atom-c | #475569 | #ffffff |
+| Nitơ (N) | --atom-n | #2563eb | #ffffff |
+
+Luôn hiện ký hiệu nguyên tố. Dùng viền #64748b cho H trên nền sáng. Khi tải, báo trạng thái bằng role="status". Khi rỗng, cho phép tạo mới hoặc xóa bộ lọc. Khi lỗi, giữ dữ liệu đã nhập, thông báo bằng role="alert" và cho phép thử lại. Màu lỗi trên nền tối là #fca5a5.
+
+## 9. Tệp thiết kế
+
+[Mở thư viện TASK-03 trên Figma](https://www.figma.com/design/DhQTm7bmYsMsuelvJCQWWL/ChemStudio?node-id=2-116) · [Tệp .fig dự phòng](../design/ChemStudio-TASK-03.fig)
+
+Figma trực tuyến dùng Inter vì môi trường tạo tệp không cung cấp Arial. CSS và bản dự phòng dùng Arial. Khi chuyển sang HTML, kiểm tra ngắt dòng ở 14, 16 và 20 px. Tệp trực tuyến chứa các biến và thành phần dùng lại. Tệp dự phòng do OpenPencil xuất từ SVG, giữ các lớp chữ và hình để chỉnh sửa riêng.
+
+Ví dụ dùng màu nguyên tố trong SVG nội tuyến
+
+```html
+<svg viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Nguyên tử oxi">
+  <circle cx="32" cy="32" r="30" fill="var(--atom-o)" />
+  <text x="32" y="39" text-anchor="middle" fill="white" font-size="20">O</text>
+</svg>
+```

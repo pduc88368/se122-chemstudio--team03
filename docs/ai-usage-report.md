@@ -22,3 +22,7 @@ Theo yêu cầu làm và đồng bộ TASK-08, OpenAI Codex hỗ trợ viết kh
 | Tính năng | Mock (giả lập) | Thật |
 |---|---|---|
 | Dữ liệu | JSON Server (db.json) | |
+
+### TASK-03 · Bổ sung thư viện
+
+OpenAI Codex hỗ trợ bổ sung màu H, O, C, N, tài liệu và bản thiết kế Figma theo yêu cầu hoàn thiện TASK-03. Đã đối chiếu bảng màu với CSS, xem ảnh xuất từ Figma và mở lại tệp dự phòng bằng OpenPencil để kiểm tra 52 lớp chữ. Chưa thử nhập tệp dự phòng vào Figma. Thành viên phụ trách tự ghi nhận phần chỉnh sửa và kinh nghiệm sau khi kiểm tra.
