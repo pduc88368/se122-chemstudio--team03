@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Thư viện phân tử · ChemStudio</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/molecule.css" />
+    <link rel="stylesheet" href="../css/molecule-library.css" />
+    <script defer src="../js/main.js"></script>
+    <script defer src="../js/api.js"></script>
+    <script defer src="../js/modules/molecule.js"></script>
+    <script defer src="../js/modules/molecule-library.js"></script>
+  </head>
+  <body>
+    <main id="library">
+      <header>
+        <div>
+          <span class="eyebrow">HÓA HỌC · MÔ HÌNH</span>
+          <h1>Thư viện phân tử</h1>
+          <p>
+            Chọn một phân tử để xem liên kết và khám phá cấu trúc không gian.
+          </p>
+        </div>
+        <button id="theme" type="button">Chế độ tối</button>
+      </header>
+      <form role="search" id="filters" aria-label="Tìm phân tử">
+        <label
+          >Tên hoặc công thức<input
+            id="query"
+            type="search"
+            placeholder="Ví dụ: nước, CO₂, CH4"
+            maxlength="80"
+            autocomplete="off"
+        /></label>
+        <label
+          >Hình dạng<select id="shape">
+            <option value="">Tất cả hình dạng</option>
+          </select></label
+        >
+        <button type="reset">Xóa bộ lọc</button>
+      </form>
+      <p role="status" id="summary">Đang tải thư viện…</p>
+      <button hidden id="retry">Thử lại</button>
+      <div class="panels">
+        <section aria-label="Danh sách phân tử" id="models"></section>
+        <section aria-labelledby="name" id="detail" hidden>
+          <div class="row">
+            <div>
+              <span id="formula"></span>
+              <h2 id="name" tabindex="-1"></h2>
+            </div>
+            <div id="modes" role="group" aria-label="Kiểu mô hình">
+              <button id="flat" aria-pressed="false">2D</button>
+              <button id="space" aria-pressed="true">3D</button>
+            </div>
+          </div>
+          <div id="viewer"></div>
+          <p id="help"></p>
+          <dl>
+            <div>
+              <dt>Hình dạng</dt>
+              <dd id="geometry"></dd>
+            </div>
+            <div>
+              <dt>Nguyên tử</dt>
+              <dd id="atoms"></dd>
+            </div>
+            <div>
+              <dt>Liên kết</dt>
+              <dd id="bonds"></dd>
+            </div>
+          </dl>
+          <details>
+            <summary>Thông tin nguyên tố</summary>
+            <ul id="elements"></ul>
+          </details>
+          <div class="row">
+            <button id="back">Về danh sách</button
+            ><a id="continue" href="login.html">Đăng nhập để học →</a>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

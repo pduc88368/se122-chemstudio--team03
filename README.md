@@ -147,3 +147,13 @@ Ví dụ trong thư mục `pages/`
 - Mỗi hàm trả về Promise, nhận thêm tùy chọn cuối `{ signal }` để hủy. Sự kiện `api:loading` kết thúc khi mọi yêu cầu đã xong. `api:error` chứa `detail.error`, `method` và `path`, bỏ qua thao tác hủy.
 - ID dạng số. `correctIndex` và `optionIndex` tính từ 0. Điểm theo thang 10, `null` khi chờ chấm.
 - Tài khoản thử gồm `demo1@example.test` (admin), `demo2@example.test` (teacher), `demo3@example.test` (student), mật khẩu mẫu `Demo123!`. Chỉ dùng dữ liệu giả trên máy cá nhân vì JSON Server không kiểm soát quyền truy cập.
+
+### Thư viện phân tử TASK-13
+
+Chạy npm run api, mở [thư viện](pages/molecule-library.html) bằng Live Server hoặc chọn Thư viện phân tử trên trang chủ. Trang dùng API molecules và elements, ChemLayout và [module TASK-09](docs/molecule-module.md). Năm bản ghi mẫu chưa có trường công khai nên được hiển thị. Bộ lọc phía trình duyệt không thay cho kiểm soát quyền ở máy chủ.
+
+- Thử nước, nuoc, H2O hoặc H₂O. Chọn Thẳng để so sánh CO₂ và O₂. Xóa bộ lọc để xem đủ năm mẫu.
+- Chọn 2D để xem sơ đồ liên kết, dùng Tab hoặc chạm vào nguyên tử. Mô hình 3D hỗ trợ kéo, phím mũi tên, phóng to và đặt lại. Sơ đồ phẳng minh họa liên kết, không dùng để đo góc.
+- Thử từ khóa không khớp, tắt API rồi tải lại, bật lại và chọn Thử lại. Liên kết đăng nhập và bài học phụ thuộc TASK-26 và TASK-14.
+
+[Thẻ TASK-13](https://trello.com/c/c18OXbKB) · [Mockup S03](design/mockups/sv1/task-04.svg)
