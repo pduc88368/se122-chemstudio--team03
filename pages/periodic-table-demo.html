@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Module bảng tuần hoàn · ChemStudio</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/periodic-table.css">
+  <style>
+    /* Chỉ dùng cho trang xem thử TASK-10 */
+    .pd-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: var(--space-4); margin-bottom: var(--space-5); }
+    .pd-head h1 { margin: 0 0 var(--space-1); font-size: 28px; }
+    .pd-head p { margin: 0; color: var(--color-muted); }
+    .pd-source { margin: 0 0 var(--space-4); font-size: var(--font-size-sm); }
+    .pd-source[hidden] { display: none; }
+    .pd-tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--space-5); margin-top: var(--space-5); }
+    .pd-tools h2 { margin: 0 0 var(--space-2); font-size: var(--font-size-lg); }
+    .pd-tools p { margin: 0 0 var(--space-3); color: var(--color-muted); font-size: var(--font-size-sm); }
+    .pd-row { display: flex; gap: var(--space-2); }
+    .pd-row .form-control { flex: 1; }
+    .pd-result { margin-top: var(--space-3); }
+    .pd-result table { width: 100%; }
+    .pd-result td:not(:first-child), .pd-result th:not(:first-child) { text-align: right; }
+    .pd-total { margin: var(--space-3) 0 0; font-size: 20px; font-weight: 700; }
+    .btn-outline { background: var(--color-surface); color: var(--color-text); border: 1px solid var(--color-border); }
+  </style>
+  <script src="../js/main.js"></script>
+</head>
+<body>
+<main id="main">
+  <div class="pd-head">
+    <div>
+      <h1>Module bảng tuần hoàn</h1>
+      <p>TASK-10 · Trang xem thử <code>js/modules/periodic-table.js</code>, dùng cho học bài (S04), cân bằng phương trình (S05) và bài tập (S06).</p>
+    </div>
+    <button type="button" class="btn btn-outline" id="theme">Chế độ tối</button>
+  </div>
+
+  <p class="loading pd-source" id="source" role="status">Đang tải dữ liệu nguyên tố từ mock API…</p>
+  <div id="table"></div>
+
+  <div class="pd-tools">
+    <section class="card" aria-labelledby="mm-title">
+      <h2 id="mm-title">Khối lượng mol</h2>
+      <p>Nhập công thức, ví dụ H2SO4, Ca(OH)2, CuSO4·5H2O. Nguyên tử khối lấy từ db.json nếu có, còn lại lấy từ bảng 118 nguyên tố.</p>
+      <form class="pd-row" id="mm-form">
+        <label class="ptb-sr" for="mm-input">Công thức hóa học</label>
+        <input class="form-control" id="mm-input" value="H2SO4" autocomplete="off" spellcheck="false">
+        <button class="btn" type="submit">Tính</button>
+      </form>
+      <div class="pd-result" id="mm-result" aria-live="polite"></div>
+    </section>
+
+    <section class="card" aria-labelledby="hl-title">
+      <h2 id="hl-title">Nguyên tố trong phân tử</h2>
+      <p>Chọn một phân tử trong mock API để đánh dấu các nguyên tố của nó trên bảng (chấm xanh ở góc ô), giống khi bảng tuần hoàn đi kèm bài học.</p>
+      <label class="ptb-sr" for="hl-select">Phân tử</label>
+      <select class="form-control" id="hl-select" disabled>
+        <option value="">Đang tải phân tử…</option>
+      </select>
+      <p class="pd-result" id="hl-result" aria-live="polite"></p>
+    </section>
+  </div>
+</main>
+
+<script src="../js/api.js"></script>
+<script src="../assets/data/elements.js"></script>
+<script src="../js/modules/periodic-table.js"></script>
+<script>
+  // Trang xem thử: chỉ đọc dữ liệu, không ghi vào API.
+  const P = window.ChemPeriodicTable;
+  const $ = selector => document.querySelector(selector);
+  const notify = (message, kind) => (window.ChemLayout ? ChemLayout.toast(message, kind) : console.info(message));
+  if (window.ChemLayout) ChemLayout.mount({ role: 'student' });
+
+  const state = { elements: null, molecules: [] };
+  const table = P.render('#table', {
+    onSelect: el => notify(el.nameVi + ' (' + el.symbol + ') · nguyên tử khối ' + el.atomicMass.toLocaleString('vi-VN'), 'info')
+  });
+
+  async function load() {
+    const source = $('#source');
+    source.hidden = false;
+    source.className = 'loading pd-source';
+    source.textContent = 'Đang tải dữ liệu nguyên tố từ mock API…';
+    try {
+      if (!window.api) throw new Error('Chưa có js/api.js');
+      const [elements, molecules] = await Promise.all([api.get('elements'), api.get('molecules')]);
+      state.elements = elements;
+      state.molecules = molecules;
+      table.setElements(elements);
+      source.hidden = true;
+      fillMolecules();
+      calculate();
+    } catch (error) {
+      // Bảng vẫn dùng được nhờ dữ liệu 118 nguyên tố có sẵn; chỉ báo để người dùng biết.
+      source.className = 'error-message pd-source';
+      source.innerHTML = '';
+      source.append('Không tải được dữ liệu từ mock API, bảng đang dùng dữ liệu có sẵn. ');
+      const retry = document.createElement('button');
+      retry.type = 'button';
+      retry.className = 'btn btn-outline';
+      retry.textContent = 'Thử lại';
+      retry.onclick = load;
+      source.append(retry);
+      const select = $('#hl-select');
+      select.innerHTML = '<option value="">Cần mock API để lấy danh sách phân tử</option>';
+      select.disabled = true;
+    }
+  }
+
+  function fillMolecules() {
+    const select = $('#hl-select');
+    select.innerHTML = '<option value="">Không đánh dấu</option>' +
+      state.molecules.map(m => '<option value="' + m.id + '">' + m.formula + ' · ' + m.name + '</option>').join('');
+    select.disabled = !state.molecules.length;
+    if (!state.molecules.length) select.innerHTML = '<option value="">Chưa có phân tử nào trong db.json</option>';
+  }
+
+  $('#hl-select').onchange = event => {
+    const molecule = state.molecules.find(m => String(m.id) === event.target.value);
+    const symbols = molecule ? [...new Set((molecule.atoms || []).map(a => a.symbol))] : [];
+    table.highlight(symbols);
+    $('#hl-result').textContent = molecule
+      ? molecule.name + ' gồm: ' + symbols.map(s => P.get(s).nameVi + ' (' + s + ')').join(', ') + '.'
+      : '';
+  };
+
+  function calculate() {
+    const out = $('#mm-result');
+    try {
+      const r = P.molarMass($('#mm-input').value, state.elements);
+      const n = (v, d = 3) => v.toLocaleString('vi-VN', { maximumFractionDigits: d });
+      out.innerHTML =
+        '<table class="table"><thead><tr><th>Nguyên tố</th><th>Số nguyên tử</th><th>Nguyên tử khối</th><th>% khối lượng</th></tr></thead><tbody>' +
+        r.parts.map(p => '<tr><td>' + p.name + ' (' + p.symbol + ')</td><td>' + p.count + '</td><td>' + n(p.atomicMass) + (p.estimated ? '*' : '') + '</td><td>' + n(p.percent, 2) + '%</td></tr>').join('') +
+        '</tbody></table><p class="pd-total"></p>';
+      out.querySelector('.pd-total').textContent = 'M = ' + n(r.mass) + ' g/mol';
+      table.highlight(r.parts.map(p => p.symbol));
+      $('#hl-select').value = '';
+      $('#hl-result').textContent = '';
+    } catch (error) {
+      out.innerHTML = '<p class="error-message" role="alert"></p>';
+      out.firstChild.textContent = error.message;
+    }
+  }
+  $('#mm-form').onsubmit = event => { event.preventDefault(); calculate(); };
+
+  $('#theme').onclick = () => {
+    const dark = document.documentElement.dataset.theme !== 'dark';
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    $('#theme').textContent = dark ? 'Chế độ sáng' : 'Chế độ tối';
+  };
+
+  calculate();
+  load();
+</script>
+</body>
+</html>
