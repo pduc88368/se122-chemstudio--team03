@@ -4,3 +4,7 @@ https://www.figma.com/design/DhQTm7bmYsMsuelvJCQWWL/ChemStudio?node-id=2-116
 Bản dự phòng để nhập vào Figma · design/ChemStudio-TASK-03.fig
 Bảng mẫu SVG · design/task-03.svg
 Tài liệu · docs/design-system.md
+
+TASK-05 · SV2 · Giảng viên (S09–S12)
+Tệp thiết kế: design/mockups/sv2/ChemStudio-TASK-05.fig
+Ảnh và hướng dẫn: design/mockups/sv2/README.md

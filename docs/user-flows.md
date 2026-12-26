@@ -21,19 +21,30 @@ flowchart LR
     H -- Từ chối --> K([Thông báo: Bị từ chối])
 ```
 
+### Đăng ký khóa học tại S02
+
+S17 tạo tài khoản. Sau khi tài khoản được duyệt, sinh viên đăng nhập ở S16 rồi chọn khóa ở S02. Nếu chưa đăng ký khóa, chọn **Đăng ký** để tạo bản ghi `enrollments`. Khi lưu thành công hoặc đã đăng ký trước đó, chọn **Vào học** để mở S04. Nếu lưu lỗi, ở lại S02 và cho phép thử lại.
+
 ## L2. Sinh viên học bài và luyện tập
 
 ```mermaid
 flowchart LR
-    A([S16 Đăng nhập]) --> B[S04 Học bài<br/>chọn chương, bài]
+    A([S16 Đăng nhập]) --> K{Đã đăng ký khóa?}
+    K -- Chưa --> M[S02 Đăng ký khóa] --> B
+    K -- Rồi --> B[S04 Học bài<br/>chọn chương, bài]
     B --> C[Xem mô hình phân tử,<br/>bảng tuần hoàn, mô phỏng phản ứng]
     C --> D[Bấm 'Đã học']
-    D --> E{Luyện thêm?}
+    D --> SAVE{Lưu lessonProgress thành công?}
+    SAVE -- Không --> RETRY[Thông báo lỗi và thử lại] --> D
+    SAVE -- Có --> E{Luyện thêm?}
+    E -- Không --> J
     E -- Cân bằng PT --> F[S05 Cân bằng phương trình]
     E -- Bài tập --> G[S06 Làm bài tập]
-    F --> H{Đúng?}
-    G --> H
-    H -- Sai --> I[Xem lời giải / số nguyên tử 2 vế] --> G
+    F --> T{Đã cân bằng?}
+    T -- Chưa --> U[Xem số nguyên tử hai vế] --> F
+    T -- Rồi --> G
+    G --> H{Đúng?}
+    H -- Sai --> I[Xem lời giải] --> G
     H -- Đúng --> J([S08 Tiến độ được cập nhật])
 ```
 
@@ -47,6 +58,7 @@ sequenceDiagram
     participant S11 as S11 Quản lý bài & chấm
     participant API as Mock API (db.json)
     actor SV as Sinh viên
+    participant S12 as S12 Thống kê lớp
     participant S07 as S07 Làm đề
     participant S08 as S08 Tiến độ
 
@@ -60,8 +72,11 @@ sequenceDiagram
     S11->>API: PATCH /attempts/:id (status: graded)
     API-->>SV: Thông báo đã có điểm (S22)
     SV->>S08: Xem điểm và nhận xét
-    GV->>S11: Xem S12 Thống kê lớp để tìm câu khó, SV yếu
+    GV->>S12: Xem câu khó và sinh viên cần hỗ trợ
+    S12-->>S11: Quay lại chấm bài
 ```
+
+Nếu S11 không tải được danh sách, hiển thị lỗi và nút **Thử lại**. Nếu lưu điểm thất bại, giữ nguyên điểm và nhận xét đang nhập. Chỉ chuyển sang `graded` và thông báo cho sinh viên sau khi lưu thành công. Từ S12, chọn **Chấm bài** để quay lại S11.
 
 **Trạng thái của một bài làm (`attempts.status`):**
 
@@ -85,7 +100,7 @@ flowchart LR
     E --> F[Quay lại S09, nhúng mô hình]
     C -- Không --> F
     F --> G[Lưu nháp]
-    G --> H[Xem trước như sinh viên]
+    G --> H[Xem trước tại S09 bằng giao diện S04]
     H --> I{Ổn?}
     I -- Chưa --> B
     I -- Rồi --> J([Xuất bản → SV thấy ở S04])
