@@ -1,0 +1,213 @@
+#catalog {
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  --accent: var(--cs-link, #1d4ed8);
+  --paper: var(--color-surface);
+  --line: 1px solid var(--color-border);
+}
+#catalog header {
+  margin: 32px 0 24px;
+}
+#catalog small {
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+#catalog h1 {
+  font-size: clamp(28px, 4vw, 42px);
+  letter-spacing: -0.04em;
+  margin: 6px 0;
+  line-height: 1.2;
+}
+#catalog p {
+  margin: 6px 0 18px;
+  color: var(--color-muted);
+}
+#catalog :where(button, a, input, select) {
+  font: inherit;
+  color: inherit;
+}
+#catalog :where(button, select, input[type="search"], #links a) {
+  background: var(--paper);
+  border: var(--line);
+  border-radius: 10px;
+  padding: 10px 14px;
+  min-height: 44px;
+  min-width: 0;
+}
+#catalog :where(button, #links a) {
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+  font-weight: 600;
+}
+#catalog :where(button, #links a):hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+#catalog button.primary,
+#catalog #links a.primary {
+  background: var(--color-primary);
+  color: white;
+  border-color: transparent;
+}
+#catalog button.primary:hover,
+#catalog #links a.primary:hover {
+  background: var(--color-primary-hover);
+  color: white;
+}
+#catalog :focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+#catalog :disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+#filters {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(190px, 1fr) auto;
+  gap: 16px;
+  align-items: end;
+  margin-bottom: 24px;
+}
+#filters label {
+  font-size: 15px;
+  font-weight: 600;
+  min-width: 0;
+}
+#catalog #filters :is(input, select) {
+  display: block;
+  width: 100%;
+  font-weight: 400;
+  margin-top: 6px;
+  height: 46px;
+}
+#grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+  gap: 20px;
+}
+#grid article {
+  display: flex;
+  flex-direction: column;
+  border: var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--paper);
+  box-shadow: 0 5px 15px #0f172a06;
+  min-width: 0;
+  max-width: 540px;
+}
+#grid .art {
+  position: relative;
+  overflow: hidden;
+  padding: 22px;
+  min-height: 118px;
+  background: var(--tone);
+  color: white;
+}
+#grid .art svg {
+  position: absolute;
+  width: 172px;
+  right: -8px;
+  top: -10px;
+  opacity: 0.85;
+}
+#grid .art b {
+  font-size: 40px;
+  letter-spacing: -2px;
+  font-weight: 500;
+  position: relative;
+}
+#grid .art span {
+  display: block;
+  position: relative;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+#grid .body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px;
+}
+#catalog h2 {
+  font-size: 23px;
+  margin: 6px 0;
+}
+#grid .actions,
+#links {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: auto;
+}
+#catalog #grid button,
+#catalog #links a {
+  flex: auto;
+  font-size: 15px;
+  padding-inline: 10px;
+}
+#catalog #detail {
+  width: min(92vw, 500px);
+  padding: 26px;
+  border: var(--line);
+  background: var(--paper);
+  color: inherit;
+  border-radius: 16px;
+  max-height: 88vh;
+}
+#detail::backdrop {
+  background: #0f172a99;
+}
+#catalog #close {
+  float: right;
+  font-size: 24px;
+  line-height: 1;
+}
+#detail ol {
+  padding-left: 22px;
+}
+#detail h3 {
+  border-top: var(--line);
+  padding-top: 18px;
+  font-size: 17px;
+}
+#catalog #enroll button {
+  width: 100%;
+  margin-top: 18px;
+  display: block;
+  text-align: center;
+}
+#agree {
+  width: 18px;
+  height: 18px;
+  vertical-align: middle;
+  accent-color: var(--color-primary);
+}
+#catalog #feedback {
+  color: var(--color-danger);
+  margin: 10px 0 0;
+}
+#catalog #feedback:empty {
+  display: none;
+}
+#catalog #demo a {
+  color: var(--accent);
+}
+@media (max-width: 700px) {
+  #filters {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  #catalog header {
+    margin-top: 16px;
+  }
+  #catalog #detail {
+    padding: 18px;
+  }
+  #grid article {
+    max-width: none;
+  }
+}

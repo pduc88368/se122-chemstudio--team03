@@ -56,6 +56,16 @@ Mở [index.html](index.html) bằng Live Server từ thư mục gốc. Trang đ
 - Mở đề cương và chọn **Đăng ký học**. Biểu mẫu kiểm tra email và chỉ lưu tên khóa trong localStorage. Chức năng tạo tài khoản thuộc TASK-26.
 - [Thẻ Trello](https://trello.com/c/t8kLKzA9) · [Thiết kế](https://www.figma.com/design/VnnNO4kCYEaryOn7X02Eap?node-id=32-5)
 
+### Danh sách khóa học TASK-12
+
+Chạy npm run api rồi mở [Danh sách khóa học](pages/courses.html) bằng Live Server. Thử tìm “huu co”, chọn học kỳ và mở đề cương. Dữ liệu lấy từ courses và chapters. Khi thiếu semester, 5 khóa mẫu dùng học kỳ minh họa (1, 2, 5 thuộc kỳ 1, còn lại kỳ 2).
+
+Trên localhost, [thử vai trò sinh viên mẫu](pages/courses.html?demo=student) với ID 3. Đánh dấu xác nhận rồi đăng ký. JSON Server ghi vào enrollments trong db.json. Tải lại để kiểm tra nút Vào học. Dùng bản sao dữ liệu khi thử, không commit dữ liệu thử nghiệm.
+
+Tích hợp TASK-26 bằng cách cung cấp window.ChemSession gồm user (id, role, status) và logout trước courses.js. Khách đến login.html hoặc register.html, sinh viên đã đăng ký đến lesson-view.html?courseId=… (TASK-14). Các trang đích và xác thực do task riêng triển khai. JSON Server chỉ dùng để mô phỏng, chưa đảm bảo phân quyền hoặc tính duy nhất giữa các thiết bị.
+
+[Thẻ TASK-12](https://trello.com/c/1yiNMQvf) · [Mockup S02](design/mockups/sv1/task-04.svg)
+
 ## Quy tắc làm việc với Git
 
 ### Nhánh

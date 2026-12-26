@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Danh sách khóa học · ChemStudio</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/courses.css" />
+    <script defer src="../js/main.js"></script>
+    <script defer src="../js/api.js"></script>
+    <script defer src="../js/modules/courses.js"></script>
+  </head>
+  <body>
+    <main id="catalog">
+      <header>
+        <small>HÓA HỌC · HỌC PHẦN</small>
+        <h1>Danh sách khóa học</h1>
+        <p>Tìm khóa học và xem đề cương trước khi đăng ký.</p>
+        <p id="demo" hidden>
+          Chế độ thử nghiệm · Sinh viên mẫu #3 ·
+          <a href="courses.html">Trở về chế độ khách</a>
+        </p>
+      </header>
+      <form id="filters" role="search" aria-label="Lọc khóa học">
+        <label
+          >Tìm khóa học<input
+            type="search"
+            id="query"
+            placeholder="Tên khóa học hoặc mã lớp"
+            maxlength="120"
+        /></label>
+        <label
+          >Học kỳ<select id="term">
+            <option value="">Tất cả học kỳ</option>
+          </select></label
+        >
+        <button type="reset">Xóa bộ lọc</button>
+      </form>
+      <p id="result" role="status"></p>
+      <button id="retry" hidden>Thử lại</button>
+      <section id="grid" aria-label="Các khóa học"></section>
+      <dialog id="detail" aria-labelledby="title">
+        <button id="close" aria-label="Đóng" autofocus>×</button>
+        <small id="meta"></small>
+        <h2 id="title"></h2>
+        <h3>Đề cương học phần</h3>
+        <ol id="chapters"></ol>
+        <p id="hint"></p>
+        <form id="enroll" hidden>
+          <label
+            ><input type="checkbox" required id="agree" /> Tôi xác nhận đăng ký
+            học phần này.</label
+          >
+          <button class="primary">Xác nhận đăng ký</button>
+        </form>
+        <div id="links"></div>
+        <p id="feedback" role="alert"></p>
+      </dialog>
+    </main>
+  </body>
+</html>
