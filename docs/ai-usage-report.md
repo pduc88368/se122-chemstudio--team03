@@ -6,6 +6,7 @@ Mỗi thành viên ghi lại theo mẫu dưới đây cho từng lần dùng AI 
 |---|---|---|---|---|---|---|---|---|
 | SV1 – Lã Anhduy | | | | | | | | |
 | SV2 – Đúc Phạm Minh | TASK-05 | OpenAI Codex | Dựng 4 mockup giảng viên và đưa lên GitHub | Bố cục S09–S12 trên máy tính và điện thoại, dữ liệu mẫu, tệp .fig, ảnh PNG và prototype HTML | | Không đọc được checklist Trello riêng | Đối chiếu bảng màn hình và luồng L3, L4 của nhóm, xem ảnh xuất. Chưa kiểm tra trong Figma. | |
+| SV2 – Đúc Phạm Minh | TASK-07 | Codex | Làm task tiếp theo theo thẻ Trello | Dữ liệu mẫu, API và hướng dẫn | | | JSON Server trong bộ nhớ, kiểm tra CRUD, lọc, lỗi 404, hủy và tải đồng thời | |
 | SV3 – Nguyễn Đức An | | | | | | | | |
 | Cả nhóm | TASK-01 | Claude Code | Khởi tạo repo, cấu trúc thư mục, README quy tắc Git | Cấu trúc thư mục, README, mẫu PR, các file docs khởi tạo | | | | |
 | Cả nhóm | TASK-02 | Claude Code | Lập bảng kiểm kê màn hình, sơ đồ trang, luồng người dùng từ đề bài | screen-list.md, sitemap.md, user-flows.md (sơ đồ Mermaid) | | | | |

@@ -1,17 +1,742 @@
 {
-  "users": [],
-  "courses": [],
+  "users": [
+    {
+      "id": 1,
+      "name": "An Nguyễn",
+      "email": "demo1@example.test",
+      "password": "Demo123!",
+      "role": "admin",
+      "status": "active",
+      "classId": null
+    },
+    {
+      "id": 2,
+      "name": "Hà Trần",
+      "email": "demo2@example.test",
+      "password": "Demo123!",
+      "role": "teacher",
+      "status": "active",
+      "classId": null
+    },
+    {
+      "id": 3,
+      "name": "Mai Lê",
+      "email": "demo3@example.test",
+      "password": "Demo123!",
+      "role": "student",
+      "status": "active",
+      "classId": "HH01"
+    },
+    {
+      "id": 4,
+      "name": "Huy Đỗ",
+      "email": "demo4@example.test",
+      "password": "Demo123!",
+      "role": "student",
+      "status": "active",
+      "classId": "HH01"
+    },
+    {
+      "id": 5,
+      "name": "Lan Phạm",
+      "email": "demo5@example.test",
+      "password": "Demo123!",
+      "role": "student",
+      "status": "active",
+      "classId": "HH01"
+    },
+    {
+      "id": 6,
+      "name": "Minh Vũ",
+      "email": "demo6@example.test",
+      "password": "Demo123!",
+      "role": "student",
+      "status": "active",
+      "classId": "HH01"
+    },
+    {
+      "id": 7,
+      "name": "Tú Lý",
+      "email": "demo7@example.test",
+      "password": "Demo123!",
+      "role": "student",
+      "status": "pending",
+      "classId": "HH01"
+    },
+    {
+      "id": 8,
+      "name": "Vy Hồ",
+      "email": "demo8@example.test",
+      "password": "Demo123!",
+      "role": "student",
+      "status": "disabled",
+      "classId": "HH01"
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "Cấu tạo chất",
+      "teacherId": 2,
+      "classId": "HH01",
+      "status": "published"
+    },
+    {
+      "id": 2,
+      "title": "Liên kết hóa học",
+      "teacherId": 2,
+      "classId": "HH01",
+      "status": "published"
+    },
+    {
+      "id": 3,
+      "title": "Hóa hữu cơ",
+      "teacherId": 2,
+      "classId": "HH01",
+      "status": "published"
+    },
+    {
+      "id": 4,
+      "title": "Acid và base",
+      "teacherId": 2,
+      "classId": "HH01",
+      "status": "published"
+    },
+    {
+      "id": 5,
+      "title": "Hóa đại cương",
+      "teacherId": 2,
+      "classId": "HH01",
+      "status": "published"
+    }
+  ],
   "enrollments": [],
   "lessonProgress": [],
-  "chapters": [],
-  "lessons": [],
-  "elements": [],
-  "molecules": [],
-  "assignments": [],
-  "exams": [],
-  "questions": [],
-  "attempts": [],
-  "notifications": [],
+  "chapters": [
+    {
+      "id": 1,
+      "courseId": 1,
+      "title": "Hình học phân tử",
+      "order": 1
+    },
+    {
+      "id": 2,
+      "courseId": 2,
+      "title": "Phân cực",
+      "order": 1
+    },
+    {
+      "id": 3,
+      "courseId": 3,
+      "title": "Hydrocarbon",
+      "order": 1
+    },
+    {
+      "id": 4,
+      "courseId": 4,
+      "title": "Thuyết Brønsted",
+      "order": 1
+    },
+    {
+      "id": 5,
+      "courseId": 5,
+      "title": "Tính toán hóa học",
+      "order": 1
+    }
+  ],
+  "lessons": [
+    {
+      "id": 1,
+      "chapterId": 1,
+      "title": "Cấu trúc của nước",
+      "content": "Hai cặp electron tự do trên O làm phân tử nước có dạng gấp khúc.",
+      "moleculeId": 1,
+      "status": "published"
+    },
+    {
+      "id": 2,
+      "chapterId": 2,
+      "title": "Moment lưỡng cực của CO₂",
+      "content": "Hai moment liên kết C=O ngược chiều và triệt tiêu nhau.",
+      "moleculeId": 2,
+      "status": "published"
+    },
+    {
+      "id": 3,
+      "chapterId": 3,
+      "title": "Liên kết trong methane",
+      "content": "Mỗi nguyên tử H tạo một liên kết đơn với C.",
+      "moleculeId": 3,
+      "status": "published"
+    },
+    {
+      "id": 4,
+      "chapterId": 4,
+      "title": "Tính base của ammonia",
+      "content": "NH₃ nhận proton tạo ion ammonium.",
+      "moleculeId": 4,
+      "status": "published"
+    },
+    {
+      "id": 5,
+      "chapterId": 5,
+      "title": "Khối lượng mol của oxygen",
+      "content": "Phân tử O₂ có hai nguyên tử O, mỗi nguyên tử có khối lượng xấp xỉ 16 u.",
+      "moleculeId": 5,
+      "status": "published"
+    }
+  ],
+  "elements": [
+    {
+      "id": 1,
+      "symbol": "H",
+      "name": "Hydrogen",
+      "atomicNumber": 1,
+      "atomicMass": 1.008
+    },
+    {
+      "id": 2,
+      "symbol": "C",
+      "name": "Carbon",
+      "atomicNumber": 6,
+      "atomicMass": 12.011
+    },
+    {
+      "id": 3,
+      "symbol": "N",
+      "name": "Nitrogen",
+      "atomicNumber": 7,
+      "atomicMass": 14.007
+    },
+    {
+      "id": 4,
+      "symbol": "O",
+      "name": "Oxygen",
+      "atomicNumber": 8,
+      "atomicMass": 15.999
+    },
+    {
+      "id": 5,
+      "symbol": "Na",
+      "name": "Sodium",
+      "atomicNumber": 11,
+      "atomicMass": 22.99
+    },
+    {
+      "id": 6,
+      "symbol": "Cl",
+      "name": "Chlorine",
+      "atomicNumber": 17,
+      "atomicMass": 35.45
+    }
+  ],
+  "molecules": [
+    {
+      "id": 1,
+      "name": "Nước",
+      "formula": "H2O",
+      "shape": "Gấp khúc",
+      "atoms": [
+        {
+          "id": 1,
+          "symbol": "O"
+        },
+        {
+          "id": 2,
+          "symbol": "H"
+        },
+        {
+          "id": 3,
+          "symbol": "H"
+        }
+      ],
+      "bonds": [
+        {
+          "from": 1,
+          "to": 2,
+          "order": 1
+        },
+        {
+          "from": 1,
+          "to": 3,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Carbon dioxide",
+      "formula": "CO2",
+      "shape": "Thẳng",
+      "atoms": [
+        {
+          "id": 1,
+          "symbol": "C"
+        },
+        {
+          "id": 2,
+          "symbol": "O"
+        },
+        {
+          "id": 3,
+          "symbol": "O"
+        }
+      ],
+      "bonds": [
+        {
+          "from": 1,
+          "to": 2,
+          "order": 2
+        },
+        {
+          "from": 1,
+          "to": 3,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Methane",
+      "formula": "CH4",
+      "shape": "Tứ diện",
+      "atoms": [
+        {
+          "id": 1,
+          "symbol": "C"
+        },
+        {
+          "id": 2,
+          "symbol": "H"
+        },
+        {
+          "id": 3,
+          "symbol": "H"
+        },
+        {
+          "id": 4,
+          "symbol": "H"
+        },
+        {
+          "id": 5,
+          "symbol": "H"
+        }
+      ],
+      "bonds": [
+        {
+          "from": 1,
+          "to": 2,
+          "order": 1
+        },
+        {
+          "from": 1,
+          "to": 3,
+          "order": 1
+        },
+        {
+          "from": 1,
+          "to": 4,
+          "order": 1
+        },
+        {
+          "from": 1,
+          "to": 5,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Ammonia",
+      "formula": "NH3",
+      "shape": "Chóp tam giác",
+      "atoms": [
+        {
+          "id": 1,
+          "symbol": "N"
+        },
+        {
+          "id": 2,
+          "symbol": "H"
+        },
+        {
+          "id": 3,
+          "symbol": "H"
+        },
+        {
+          "id": 4,
+          "symbol": "H"
+        }
+      ],
+      "bonds": [
+        {
+          "from": 1,
+          "to": 2,
+          "order": 1
+        },
+        {
+          "from": 1,
+          "to": 3,
+          "order": 1
+        },
+        {
+          "from": 1,
+          "to": 4,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Oxygen",
+      "formula": "O2",
+      "shape": "Thẳng",
+      "atoms": [
+        {
+          "id": 1,
+          "symbol": "O"
+        },
+        {
+          "id": 2,
+          "symbol": "O"
+        }
+      ],
+      "bonds": [
+        {
+          "from": 1,
+          "to": 2,
+          "order": 2
+        }
+      ]
+    }
+  ],
+  "assignments": [
+    {
+      "id": 1,
+      "title": "Ôn tập – Cấu trúc của nước",
+      "chapterId": 1,
+      "questionIds": [
+        1
+      ],
+      "classId": "HH01",
+      "status": "published",
+      "dueAt": "2027-01-15T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Ôn tập – Moment lưỡng cực của CO₂",
+      "chapterId": 2,
+      "questionIds": [
+        2
+      ],
+      "classId": "HH01",
+      "status": "published",
+      "dueAt": "2027-01-15T10:00:00Z"
+    },
+    {
+      "id": 3,
+      "title": "Ôn tập – Liên kết trong methane",
+      "chapterId": 3,
+      "questionIds": [
+        3
+      ],
+      "classId": "HH01",
+      "status": "published",
+      "dueAt": "2027-01-15T10:00:00Z"
+    },
+    {
+      "id": 4,
+      "title": "Ôn tập – Tính base của ammonia",
+      "chapterId": 4,
+      "questionIds": [
+        4
+      ],
+      "classId": "HH01",
+      "status": "published",
+      "dueAt": "2027-01-15T10:00:00Z"
+    },
+    {
+      "id": 5,
+      "title": "Ôn tập – Khối lượng mol của oxygen",
+      "chapterId": 5,
+      "questionIds": [
+        5
+      ],
+      "classId": "HH01",
+      "status": "published",
+      "dueAt": "2027-01-15T10:00:00Z"
+    }
+  ],
+  "exams": [
+    {
+      "id": 1,
+      "title": "Kiểm tra – Cấu trúc của nước",
+      "chapterId": 1,
+      "questionIds": [
+        1
+      ],
+      "classId": "HH01",
+      "status": "published",
+      "durationMinutes": 15
+    },
+    {
+      "id": 2,
+      "title": "Kiểm tra – Moment lưỡng cực của CO₂",
+      "chapterId": 2,
+      "questionIds": [
+        2
+      ],
+      "classId": "HH01",
+      "status": "published",
+      "durationMinutes": 15
+    },
+    {
+      "id": 3,
+      "title": "Kiểm tra – Liên kết trong methane",
+      "chapterId": 3,
+      "questionIds": [
+        3
+      ],
+      "classId": "HH01",
+      "status": "published",
+      "durationMinutes": 15
+    },
+    {
+      "id": 4,
+      "title": "Kiểm tra – Tính base của ammonia",
+      "chapterId": 4,
+      "questionIds": [
+        4
+      ],
+      "classId": "HH01",
+      "status": "published",
+      "durationMinutes": 15
+    },
+    {
+      "id": 5,
+      "title": "Kiểm tra – Khối lượng mol của oxygen",
+      "chapterId": 5,
+      "questionIds": [
+        5
+      ],
+      "classId": "HH01",
+      "status": "published",
+      "durationMinutes": 15
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "chapterId": 1,
+      "prompt": "Góc H–O–H gần bằng bao nhiêu?",
+      "options": [
+        "104,5°",
+        "180°",
+        "90°"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hai cặp electron tự do trên O làm phân tử nước có dạng gấp khúc."
+    },
+    {
+      "id": 2,
+      "chapterId": 2,
+      "prompt": "Phân tử CO₂ có dạng nào?",
+      "options": [
+        "Gấp khúc",
+        "Thẳng",
+        "Chóp"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hai moment liên kết C=O ngược chiều và triệt tiêu nhau."
+    },
+    {
+      "id": 3,
+      "chapterId": 3,
+      "prompt": "CH₄ có bao nhiêu liên kết đơn?",
+      "options": [
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mỗi nguyên tử H tạo một liên kết đơn với C."
+    },
+    {
+      "id": 4,
+      "chapterId": 4,
+      "prompt": "NH₃ nhận một proton tạo thành ion nào?",
+      "options": [
+        "NH₄⁺",
+        "OH⁻",
+        "H₃O⁺"
+      ],
+      "correctIndex": 0,
+      "explanation": "NH₃ nhận proton tạo ion ammonium."
+    },
+    {
+      "id": 5,
+      "chapterId": 5,
+      "prompt": "Khối lượng mol O₂ gần bằng bao nhiêu?",
+      "options": [
+        "16 g/mol",
+        "32 g/mol",
+        "64 g/mol"
+      ],
+      "correctIndex": 1,
+      "explanation": "Phân tử O₂ có hai nguyên tử O, mỗi nguyên tử có khối lượng xấp xỉ 16 u."
+    }
+  ],
+  "attempts": [
+    {
+      "id": 1,
+      "studentId": 3,
+      "examId": 1,
+      "answers": [
+        {
+          "questionId": 1,
+          "optionIndex": 0
+        }
+      ],
+      "score": 10,
+      "status": "graded",
+      "submittedAt": "2026-12-21T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "studentId": 4,
+      "examId": 2,
+      "answers": [
+        {
+          "questionId": 2,
+          "optionIndex": 1
+        }
+      ],
+      "score": 10,
+      "status": "graded",
+      "submittedAt": "2026-12-22T08:00:00Z"
+    },
+    {
+      "id": 3,
+      "studentId": 5,
+      "examId": 3,
+      "answers": [
+        {
+          "questionId": 3,
+          "optionIndex": 0
+        }
+      ],
+      "score": 0,
+      "status": "graded",
+      "submittedAt": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": 4,
+      "studentId": 6,
+      "examId": 4,
+      "answers": [
+        {
+          "questionId": 4,
+          "optionIndex": 0
+        }
+      ],
+      "score": 10,
+      "status": "graded",
+      "submittedAt": "2026-12-21T08:00:00Z"
+    },
+    {
+      "id": 5,
+      "studentId": 3,
+      "examId": 5,
+      "answers": [
+        {
+          "questionId": 5,
+          "optionIndex": 1
+        }
+      ],
+      "score": null,
+      "status": "submitted",
+      "submittedAt": "2026-12-22T08:00:00Z"
+    },
+    {
+      "id": 6,
+      "studentId": 4,
+      "examId": 1,
+      "answers": [
+        {
+          "questionId": 1,
+          "optionIndex": 1
+        }
+      ],
+      "score": 0,
+      "status": "graded",
+      "submittedAt": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": 7,
+      "studentId": 5,
+      "examId": 2,
+      "answers": [
+        {
+          "questionId": 2,
+          "optionIndex": 1
+        }
+      ],
+      "score": 10,
+      "status": "graded",
+      "submittedAt": "2026-12-21T08:00:00Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "userId": 3,
+      "attemptId": 1,
+      "message": "Kiểm tra – Cấu trúc của nước đã có điểm.",
+      "read": true
+    },
+    {
+      "id": 2,
+      "userId": 4,
+      "attemptId": 2,
+      "message": "Kiểm tra – Moment lưỡng cực của CO₂ đã có điểm.",
+      "read": true
+    },
+    {
+      "id": 3,
+      "userId": 5,
+      "attemptId": 3,
+      "message": "Kiểm tra – Liên kết trong methane đã có điểm.",
+      "read": false
+    },
+    {
+      "id": 4,
+      "userId": 6,
+      "attemptId": 4,
+      "message": "Kiểm tra – Tính base của ammonia đã có điểm.",
+      "read": false
+    },
+    {
+      "id": 5,
+      "userId": 3,
+      "attemptId": 5,
+      "message": "Kiểm tra – Khối lượng mol của oxygen đã nhận bài nộp.",
+      "read": false
+    },
+    {
+      "id": 6,
+      "userId": 4,
+      "attemptId": 6,
+      "message": "Kiểm tra – Cấu trúc của nước đã có điểm.",
+      "read": false
+    },
+    {
+      "id": 7,
+      "userId": 5,
+      "attemptId": 7,
+      "message": "Kiểm tra – Moment lưỡng cực của CO₂ đã có điểm.",
+      "read": false
+    }
+  ],
   "balancerHistory": [],
   "settings": {}
 }
