@@ -490,8 +490,9 @@
     scene.positions.forEach((p, id) => {
       extent = Math.max(extent, length(p) + atomRadius(scene.atoms.get(id).symbol));
     });
-    // Hệ số 1,2: hình cầu bao luôn rộng hơn phần thật sự hiện ra, nên phóng thêm cho vừa khung.
-    const fit = ((Math.min(VIEW_W, VIEW_H) / 2 - 16) / extent) * 1.2 * view.zoom;
+    // Hình cầu bán kính "extent" (đã gồm bán kính quả cầu) nhân hệ số phối cảnh tối đa 1,12
+    // phải nằm gọn trong chiều cao khung, để xoay theo hướng nào cũng không bị cắt mép.
+    const fit = ((Math.min(VIEW_W, VIEW_H) / 2 - 12) / (extent * 1.12)) * view.zoom;
     const out = new Map();
     scene.positions.forEach((p, id) => {
       const x1 = p[0] * cy + p[2] * sy;
